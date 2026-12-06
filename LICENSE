@@ -1,0 +1,5 @@
+Code, workflow files, and MCP configuration manifests in this repository are licensed under the MIT License.
+
+Dataset reuse terms (data/clinics.csv, data/peptides.json, data/schema.json, llms.txt) are published at https://getpept.io/data/. Reuse terms for the full dataset are being finalized; please email hello@getpept.io before republishing the dataset in bulk.
+
+Copyright (c) 2026 Peptimonium, LLC (https://getpept.io)

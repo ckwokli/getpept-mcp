@@ -1,0 +1,35 @@
+name: sync-open-data
+
+on:
+  schedule:
+    - cron: "15 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch latest public getpept files
+        run: |
+          mkdir -p data
+          curl -fsSL https://getpept.io/skill.md -o SKILL.md
+          curl -fsSL https://getpept.io/llms.txt -o llms.txt
+          curl -fsSL https://getpept.io/openapi.json -o openapi.json
+          curl -fsSL https://getpept.io/data/clinics.csv -o data/clinics.csv
+          curl -fsSL https://getpept.io/data/peptides.json -o data/peptides.json
+          curl -fsSL https://getpept.io/data/schema.json -o data/schema.json
+      - name: Commit changes if any
+        run: |
+          if git diff --quiet; then
+            echo "No updates."
+            exit 0
+          fi
+          git config user.name "getpept-bot"
+          git config user.email "hello@getpept.io"
+          git add SKILL.md llms.txt openapi.json data/
+          git commit -m "Sync public getpept data and agent manifests ($(date -u +%F))"
+          git push

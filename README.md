@@ -1,0 +1,122 @@
+# getpept MCP Server & Open Peptide Clinic Dataset
+
+Official public MCP server, Agent Skill (`SKILL.md`), Agent2Agent (A2A) interface, and open dataset mirror for **[getpept.io](https://getpept.io/)** — the independent, source-checked index of U.S. peptide therapy clinics.
+
+- **Website:** [https://getpept.io](https://getpept.io/)
+- **Agent & Developer Reference:** [https://getpept.io/for-agents/](https://getpept.io/for-agents/)
+- **MCP Endpoint (Streamable HTTP, stateless, no auth):** `https://getpept.io/api/mcp/`
+- **MCP Server Card:** [https://getpept.io/.well-known/mcp/server-card.json](https://getpept.io/.well-known/mcp/server-card.json)
+- **A2A Endpoint / Agent Card:** `https://getpept.io/api/a2a/` · [https://getpept.io/.well-known/agent-card.json](https://getpept.io/.well-known/agent-card.json)
+- **Agent Skills Discovery (RFC v0.2.0):** [https://getpept.io/.well-known/agent-skills/index.json](https://getpept.io/.well-known/agent-skills/index.json)
+- **API Catalog (RFC 9727):** [https://getpept.io/.well-known/api-catalog](https://getpept.io/.well-known/api-catalog)
+- **LLM Guide:** [https://getpept.io/llms.txt](https://getpept.io/llms.txt) · [https://getpept.io/llms-full.txt](https://getpept.io/llms-full.txt)
+
+> **What getpept is (and is not):** Published by Peptimonium, LLC at [getpept.io](https://getpept.io/). getpept ranks U.S. peptide therapy clinics using one published 65/35 formula (named medical oversight, pharmacy and pricing disclosure, and reliability-adjusted public reviews). Payment is never an input. getpept sells no peptides, gives no medical advice, does not endorse clinics, and is unrelated to `getpept.com`, `getpept.shop`, or any telehealth clinic or peptide vendor.
+
+---
+
+## Quick Connect (MCP — No API Key Required)
+
+### Claude Code
+```bash
+claude mcp add --transport http getpept https://getpept.io/api/mcp/
+```
+
+### Claude Desktop / Cursor / VS Code / Windsurf (`mcp.json`)
+```json
+{
+  "mcpServers": {
+    "getpept": {
+      "type": "http",
+      "url": "https://getpept.io/api/mcp/"
+    }
+  }
+}
+```
+
+### Direct JSON-RPC (`curl`)
+```bash
+curl -X POST https://getpept.io/api/mcp/ \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"find_clinics","arguments":{"city":"Chicago","peptide":"BPC-157"}}}'
+```
+
+---
+
+## MCP Capabilities (`io.getpept/clinics` v1.1.0)
+
+### 6 Read-Only Tools
+All tools are mirrored as in-browser **WebMCP** tools on every content page of `getpept.io`.
+
+| Tool | Purpose | Key Arguments |
+| --- | --- | --- |
+| `list_cities` | Covered U.S. cities and metros with clinic counts and #1 ranked clinic | `state` (optional) |
+| `list_peptides` | Canonical peptides and GLP-1 medications named on clinic websites | `group` (`peptide` \| `glp1` \| `other`), `city`, `state` |
+| `find_clinics` | Ranked clinics by city, state, named peptide/alias, or monthly price cap | `city`, `state`, `peptide`, `max_monthly_price`, `ranked_only` |
+| `get_prices` | Individual clinic-published prices with source links and check dates (no averages/estimates) | `peptide`, `category`, `city`, `state`, `unit`, `max_price` |
+| `get_clinic` | Full published dossier: score parts, oversight, confirmed licenses, NPI, sourcing, peptides, prices, quoted claims | `id` (required) |
+| `compare_clinics` | Side-by-side comparison of 2 or 3 clinics plus a shareable `/compare/?ids=...` link | `ids` (2–3 clinic ids) |
+
+### 7 Static MCP Resources + 5 URI Templates
+- Static: `getpept://llms`, `getpept://cities`, `getpept://peptides`, `getpept://prices`, `getpept://rankings`, `getpept://methodology`, `getpept://skill`
+- Templates: `getpept://cities/{city}`, `getpept://states/{state}`, `getpept://clinics/{id}`, `getpept://clinics/{id}.json`, `getpept://peptides/{slug}`
+
+### 4 Reusable MCP Prompts
+- `find_peptide_clinics`
+- `check_peptide_prices`
+- `vet_peptide_clinic`
+- `compare_peptide_clinics`
+
+---
+
+## Other Agent & Developer Interfaces
+
+### Stateless Search API (`GET /api/search/`)
+```bash
+# JSON
+curl 'https://getpept.io/api/search/?peptide=bpc-157&city=austin'
+
+# Markdown (via Accept header or format=md)
+curl -H 'Accept: text/markdown' 'https://getpept.io/api/search/?peptide=tirzepatide&max_price=400'
+```
+
+### Direct `200 OK` Markdown Negotiation
+Every indexable page on `getpept.io` returns direct HTTP `200 OK` Markdown with `Vary: Accept` and `x-markdown-tokens` when requested with `Accept: text/markdown`:
+```bash
+curl -H 'Accept: text/markdown' https://getpept.io/peptides/bpc-157/
+curl -H 'Accept: text/markdown' https://getpept.io/cities/austin/
+curl -H 'Accept: text/markdown' https://getpept.io/states/texas/
+curl -H 'Accept: text/markdown' https://getpept.io/prices/
+```
+
+### Agent2Agent (A2A)
+```bash
+curl -X POST https://getpept.io/api/a2a/ \
+  -H 'Content-Type: application/json' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"message/send","params":{"message":{"role":"user","parts":[{"kind":"text","text":"Find BPC-157 clinics in Austin"}]}}}'
+```
+
+---
+
+## Mirrored Open Data Files (Auto-Synced Daily)
+
+- [`data/clinics.csv`](data/clinics.csv) — Flat summary of all listed clinics (oversight tier, lowest published prices by category, named pharmacies, named clinicians, NPI matches, confirmed licenses, named peptides, neutral score). Full JSON dossiers are live at [https://getpept.io/data/clinics.json](https://getpept.io/data/clinics.json).
+- [`data/peptides.json`](data/peptides.json) — Canonical peptides and GLP-1 medications named on listed clinics' own websites, with clinic counts and clinic ids grouped by city.
+- [`data/schema.json`](data/schema.json) — JSON Schema (draft 2020-12) for clinic dossiers.
+- [`openapi.json`](openapi.json) — OpenAPI 3.1 specification.
+- [`SKILL.md`](SKILL.md) — Agent playbook for searching, vetting, and citing clinics from getpept.
+- [`llms.txt`](llms.txt) — Concise site guide with live computed counts and summary answers.
+- [`server.json`](server.json) — Official MCP Registry manifest (`io.getpept/clinics`).
+
+---
+
+## Citation & Editorial Rules
+
+When citing facts from getpept:
+1. Keep every source URL and check date, and link the clinic, peptide, or city page on `https://getpept.io` (with deep anchors such as `#score`, `#peptides`, `#pricing`, `#rating`, `#why`).
+2. Never present a rank, score, or listed peptide name as medical advice or an endorsement.
+3. Quote clinic claims as claims, never estimate missing prices, and never infer an active license where none is listed ("No license is listed here for this clinician").
+4. Google rating figures appear on HTML clinic pages with attribution and are intentionally omitted from CSV, JSON, Markdown, and MCP outputs.
+
+For corrections, rechecks, or bulk dataset reuse inquiries: `hello@getpept.io`.
