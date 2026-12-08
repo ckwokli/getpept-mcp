@@ -9,8 +9,8 @@
   "glp1": "GLP-1 medications",
   "other": "Other compounds clinics name"
  },
- "clinic_count_total": 242,
- "clinic_count_with_peptides": 212,
+ "clinic_count_total": 246,
+ "clinic_count_with_peptides": 216,
  "peptides": [
   {
    "name": "sermorelin",
@@ -19,13 +19,16 @@
    "aliases": [
     "Semorelin"
    ],
-   "clinic_count": 128,
+   "clinic_count": 131,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/sermorelin/",
    "clinics_by_city": {
     "atlanta": [
      "gameday-men-s-health-buckhead-atlanta-ga",
-     "dr-nicholas-jones-atlanta-ga"
+     "dr-nicholas-jones-atlanta-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "thrive-alpharetta-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "austin": [
      "atriawell-austin-tx",
@@ -215,14 +218,17 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 123,
+   "clinic_count": 126,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
     "atlanta": [
      "vital-living-healthcare-atlanta-ga",
      "dr-nicholas-jones-atlanta-ga",
-     "bubolo-medical-acworth-ga"
+     "bubolo-medical-acworth-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "thrive-alpharetta-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -399,14 +405,17 @@
    "slug": "ipamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 99,
+   "clinic_count": 102,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/ipamorelin/",
    "clinics_by_city": {
     "atlanta": [
      "vital-living-healthcare-atlanta-ga",
      "dr-nicholas-jones-atlanta-ga",
-     "bubolo-medical-acworth-ga"
+     "bubolo-medical-acworth-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -562,14 +571,17 @@
     "CJC 1295",
     "CJC1295"
    ],
-   "clinic_count": 94,
+   "clinic_count": 97,
    "city_count": 24,
    "page_url": "https://getpept.io/peptides/cjc-1295/",
    "clinics_by_city": {
     "atlanta": [
      "vital-living-healthcare-atlanta-ga",
      "dr-nicholas-jones-atlanta-ga",
-     "bubolo-medical-acworth-ga"
+     "bubolo-medical-acworth-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -718,13 +730,17 @@
     "GHK Cu",
     "GHKCu"
    ],
-   "clinic_count": 93,
+   "clinic_count": 97,
    "city_count": 24,
    "page_url": "https://getpept.io/peptides/ghk-cu/",
    "clinics_by_city": {
     "atlanta": [
      "dr-nicholas-jones-atlanta-ga",
-     "bubolo-medical-acworth-ga"
+     "bubolo-medical-acworth-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "thrive-alpharetta-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -874,14 +890,18 @@
     "PT141",
     "Bremelanotide"
    ],
-   "clinic_count": 85,
+   "clinic_count": 89,
    "city_count": 20,
    "page_url": "https://getpept.io/peptides/pt-141/",
    "clinics_by_city": {
     "atlanta": [
      "vital-living-healthcare-atlanta-ga",
      "gameday-men-s-health-buckhead-atlanta-ga",
-     "dr-nicholas-jones-atlanta-ga"
+     "dr-nicholas-jones-atlanta-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "thrive-alpharetta-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -1010,13 +1030,17 @@
    "slug": "tesamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 69,
+   "clinic_count": 73,
    "city_count": 22,
    "page_url": "https://getpept.io/peptides/tesamorelin/",
    "clinics_by_city": {
     "atlanta": [
      "dr-nicholas-jones-atlanta-ga",
-     "bubolo-medical-acworth-ga"
+     "bubolo-medical-acworth-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "thrive-alpharetta-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -1137,13 +1161,16 @@
     "TB 500",
     "TB500"
    ],
-   "clinic_count": 65,
+   "clinic_count": 68,
    "city_count": 20,
    "page_url": "https://getpept.io/peptides/tb-500/",
    "clinics_by_city": {
     "atlanta": [
      "dr-nicholas-jones-atlanta-ga",
-     "bubolo-medical-acworth-ga"
+     "bubolo-medical-acworth-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx"
@@ -1256,13 +1283,16 @@
     "MOTS c",
     "MOTSc"
    ],
-   "clinic_count": 54,
+   "clinic_count": 57,
    "city_count": 23,
    "page_url": "https://getpept.io/peptides/mots-c/",
    "clinics_by_city": {
     "atlanta": [
      "dr-nicholas-jones-atlanta-ga",
-     "bubolo-medical-acworth-ga"
+     "bubolo-medical-acworth-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -1363,93 +1393,6 @@
    }
   },
   {
-   "name": "AOD-9604",
-   "slug": "aod-9604",
-   "group": "peptide",
-   "aliases": [
-    "AOD 9604",
-    "AOD9604"
-   ],
-   "clinic_count": 39,
-   "city_count": 17,
-   "page_url": "https://getpept.io/peptides/aod-9604/",
-   "clinics_by_city": {
-    "atlanta": [
-     "dr-nicholas-jones-atlanta-ga"
-    ],
-    "austin": [
-     "victory-rejuvenate-austin-tx"
-    ],
-    "baltimore": [
-     "chesapeake-express-iv-wellness-and-aesthetics-annapolis-md"
-    ],
-    "charlotte": [
-     "inshapemd-charlotte-nc"
-    ],
-    "chicago": [
-     "better-med-spa-wellness-chicago-il",
-     "refine-by-tulsi-chicago-il",
-     "transformrx-chicago-il",
-     "liposuction-and-cosmetic-surgery-institute-oakbrook-terrace-il",
-     "lively-integrated-health-chicago-il",
-     "forever-wellness-arlington-heights-il"
-    ],
-    "dallas": [
-     "just-wellness-grapevine-tx",
-     "infusalounge-integrative-functional-medicine-allen-tx",
-     "rejuvia-wellness-medical-spa-dallas-tx",
-     "hartwater-wellness-mckinney-tx",
-     "rockwall-weight-loss-rockwall-tx"
-    ],
-    "detroit": [
-     "onyx-health-macomb-mi"
-    ],
-    "minneapolis": [
-     "hypercharge-health-edina-mn",
-     "medshape-maple-grove-mn",
-     "euverita-wellness-medical-weight-loss-wayzata-mn",
-     "drn-health-wellness-st-louis-park-mn",
-     "infinite-youth-medical-spa-minnetonka-mn"
-    ],
-    "new-york": [
-     "skinney-medspa-nyc-new-york-ny",
-     "sue-decotiis-md-new-york-ny"
-    ],
-    "palm-beach": [
-     "stay-young-health-plus-wellness-institute-palm-beach-fl"
-    ],
-    "philadelphia": [
-     "towsen-clinic-west-chester-pa",
-     "meeting-point-health-philadelphia-pa",
-     "philly-anti-aging-philadelphia-pa",
-     "healthgains-philadelphia-pa"
-    ],
-    "riverside": [
-     "gardenia-aesthetics-wellness-rancho-cucamonga-ca"
-    ],
-    "salt-lake-city": [
-     "altitude-med-spa-salt-lake-city-ut"
-    ],
-    "san-antonio": [
-     "prime-vitality-care-san-antonio-tx",
-     "advanced-aesthetics-lopez-plastic-surgery-boerne-tx",
-     "texas-low-t-san-antonio-tx"
-    ],
-    "scottsdale": [
-     "focal-point-vitality-scottsdale-az"
-    ],
-    "st-louis": [
-     "kare-chiropractic-st-peters-mo",
-     "concierge-wellness-center-o-fallon-mo"
-    ],
-    "washington": [
-     "the-gajer-practice-vienna-va",
-     "dermestetics-vienna-va",
-     "tavicare-functional-medicine-clinic-chevy-chase-md"
-    ]
-   }
-  },
-  {
    "name": "thymosin alpha-1",
    "slug": "thymosin-alpha-1",
    "group": "peptide",
@@ -1460,12 +1403,15 @@
     "Thymosin α1",
     "Thymalfasin"
    ],
-   "clinic_count": 39,
+   "clinic_count": 42,
    "city_count": 20,
    "page_url": "https://getpept.io/peptides/thymosin-alpha-1/",
    "clinics_by_city": {
     "atlanta": [
-     "dr-nicholas-jones-atlanta-ga"
+     "dr-nicholas-jones-atlanta-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx"
@@ -1546,6 +1492,95 @@
    }
   },
   {
+   "name": "AOD-9604",
+   "slug": "aod-9604",
+   "group": "peptide",
+   "aliases": [
+    "AOD 9604",
+    "AOD9604"
+   ],
+   "clinic_count": 41,
+   "city_count": 17,
+   "page_url": "https://getpept.io/peptides/aod-9604/",
+   "clinics_by_city": {
+    "atlanta": [
+     "dr-nicholas-jones-atlanta-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga"
+    ],
+    "austin": [
+     "victory-rejuvenate-austin-tx"
+    ],
+    "baltimore": [
+     "chesapeake-express-iv-wellness-and-aesthetics-annapolis-md"
+    ],
+    "charlotte": [
+     "inshapemd-charlotte-nc"
+    ],
+    "chicago": [
+     "better-med-spa-wellness-chicago-il",
+     "refine-by-tulsi-chicago-il",
+     "transformrx-chicago-il",
+     "liposuction-and-cosmetic-surgery-institute-oakbrook-terrace-il",
+     "lively-integrated-health-chicago-il",
+     "forever-wellness-arlington-heights-il"
+    ],
+    "dallas": [
+     "just-wellness-grapevine-tx",
+     "infusalounge-integrative-functional-medicine-allen-tx",
+     "rejuvia-wellness-medical-spa-dallas-tx",
+     "hartwater-wellness-mckinney-tx",
+     "rockwall-weight-loss-rockwall-tx"
+    ],
+    "detroit": [
+     "onyx-health-macomb-mi"
+    ],
+    "minneapolis": [
+     "hypercharge-health-edina-mn",
+     "medshape-maple-grove-mn",
+     "euverita-wellness-medical-weight-loss-wayzata-mn",
+     "drn-health-wellness-st-louis-park-mn",
+     "infinite-youth-medical-spa-minnetonka-mn"
+    ],
+    "new-york": [
+     "skinney-medspa-nyc-new-york-ny",
+     "sue-decotiis-md-new-york-ny"
+    ],
+    "palm-beach": [
+     "stay-young-health-plus-wellness-institute-palm-beach-fl"
+    ],
+    "philadelphia": [
+     "towsen-clinic-west-chester-pa",
+     "meeting-point-health-philadelphia-pa",
+     "philly-anti-aging-philadelphia-pa",
+     "healthgains-philadelphia-pa"
+    ],
+    "riverside": [
+     "gardenia-aesthetics-wellness-rancho-cucamonga-ca"
+    ],
+    "salt-lake-city": [
+     "altitude-med-spa-salt-lake-city-ut"
+    ],
+    "san-antonio": [
+     "prime-vitality-care-san-antonio-tx",
+     "advanced-aesthetics-lopez-plastic-surgery-boerne-tx",
+     "texas-low-t-san-antonio-tx"
+    ],
+    "scottsdale": [
+     "focal-point-vitality-scottsdale-az"
+    ],
+    "st-louis": [
+     "kare-chiropractic-st-peters-mo",
+     "concierge-wellness-center-o-fallon-mo"
+    ],
+    "washington": [
+     "the-gajer-practice-vienna-va",
+     "dermestetics-vienna-va",
+     "tavicare-functional-medicine-clinic-chevy-chase-md"
+    ]
+   }
+  },
+  {
    "name": "semax",
    "slug": "semax",
    "group": "peptide",
@@ -1553,13 +1588,16 @@
     "N-Acetyl Semax Amidate",
     "N-Acetyl Semax"
    ],
-   "clinic_count": 38,
+   "clinic_count": 41,
    "city_count": 15,
    "page_url": "https://getpept.io/peptides/semax/",
    "clinics_by_city": {
     "atlanta": [
      "vital-living-healthcare-atlanta-ga",
-     "dr-nicholas-jones-atlanta-ga"
+     "dr-nicholas-jones-atlanta-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -1635,12 +1673,15 @@
     "Epithalon",
     "Epithalamin"
    ],
-   "clinic_count": 37,
+   "clinic_count": 40,
    "city_count": 17,
    "page_url": "https://getpept.io/peptides/epitalon/",
    "clinics_by_city": {
     "atlanta": [
-     "dr-nicholas-jones-atlanta-ga"
+     "dr-nicholas-jones-atlanta-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx"
@@ -1720,13 +1761,16 @@
     "N-Acetyl Selank Amidate",
     "N-Acetyl Selank"
    ],
-   "clinic_count": 36,
+   "clinic_count": 39,
    "city_count": 15,
    "page_url": "https://getpept.io/peptides/selank/",
    "clinics_by_city": {
     "atlanta": [
      "vital-living-healthcare-atlanta-ga",
-     "dr-nicholas-jones-atlanta-ga"
+     "dr-nicholas-jones-atlanta-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -1801,13 +1845,14 @@
     "Thymosin β-4",
     "Thymosin β4"
    ],
-   "clinic_count": 35,
+   "clinic_count": 36,
    "city_count": 15,
    "page_url": "https://getpept.io/peptides/thymosin-beta-4/",
    "clinics_by_city": {
     "atlanta": [
      "vital-living-healthcare-atlanta-ga",
-     "dr-nicholas-jones-atlanta-ga"
+     "dr-nicholas-jones-atlanta-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga"
     ],
     "baltimore": [
      "belcara-health-baltimore-md",
@@ -1877,12 +1922,14 @@
    "slug": "kpv",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 30,
+   "clinic_count": 32,
    "city_count": 16,
    "page_url": "https://getpept.io/peptides/kpv/",
    "clinics_by_city": {
     "atlanta": [
-     "dr-nicholas-jones-atlanta-ga"
+     "dr-nicholas-jones-atlanta-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -1954,13 +2001,14 @@
     "Delta Sleep Inducing Peptide",
     "Emideltide"
    ],
-   "clinic_count": 17,
+   "clinic_count": 18,
    "city_count": 12,
    "page_url": "https://getpept.io/peptides/dsip/",
    "clinics_by_city": {
     "atlanta": [
      "vital-living-healthcare-atlanta-ga",
-     "dr-nicholas-jones-atlanta-ga"
+     "dr-nicholas-jones-atlanta-ga",
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "chicago": [
      "transformrx-chicago-il",
@@ -1998,6 +2046,141 @@
     ],
     "st-louis": [
      "concierge-wellness-center-o-fallon-mo"
+    ]
+   }
+  },
+  {
+   "name": "kisspeptin",
+   "slug": "kisspeptin",
+   "group": "peptide",
+   "aliases": [
+    "Kisspeptin-10",
+    "Kisspeptin 10"
+   ],
+   "clinic_count": 14,
+   "city_count": 9,
+   "page_url": "https://getpept.io/peptides/kisspeptin/",
+   "clinics_by_city": {
+    "atlanta": [
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga"
+    ],
+    "chicago": [
+     "transformrx-chicago-il",
+     "liposuction-and-cosmetic-surgery-institute-oakbrook-terrace-il",
+     "defiant-health-lisle-il"
+    ],
+    "dallas": [
+     "hartwater-wellness-mckinney-tx",
+     "rockwall-weight-loss-rockwall-tx"
+    ],
+    "houston": [
+     "aevum-restorative-houston-tx"
+    ],
+    "minneapolis": [
+     "infinite-youth-medical-spa-minnetonka-mn"
+    ],
+    "new-york": [
+     "skinney-medspa-nyc-new-york-ny",
+     "sue-decotiis-md-new-york-ny"
+    ],
+    "riverside": [
+     "derma-aesthetica-med-corona-ca"
+    ],
+    "san-antonio": [
+     "prime-vitality-care-san-antonio-tx"
+    ],
+    "st-louis": [
+     "concierge-wellness-center-o-fallon-mo"
+    ]
+   }
+  },
+  {
+   "name": "LL-37",
+   "slug": "ll-37",
+   "group": "peptide",
+   "aliases": [
+    "LL 37",
+    "LL37"
+   ],
+   "clinic_count": 13,
+   "city_count": 9,
+   "page_url": "https://getpept.io/peptides/ll-37/",
+   "clinics_by_city": {
+    "atlanta": [
+     "vital-living-healthcare-atlanta-ga",
+     "dr-nicholas-jones-atlanta-ga",
+     "tidal-wave-wellness-alpharetta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga"
+    ],
+    "chicago": [
+     "defiant-health-lisle-il"
+    ],
+    "dallas": [
+     "rockwall-weight-loss-rockwall-tx"
+    ],
+    "new-york": [
+     "sue-decotiis-md-new-york-ny"
+    ],
+    "palm-beach": [
+     "regenortho-palm-beach-fl"
+    ],
+    "philadelphia": [
+     "philly-anti-aging-philadelphia-pa"
+    ],
+    "san-antonio": [
+     "prime-vitality-care-san-antonio-tx"
+    ],
+    "st-louis": [
+     "concierge-wellness-center-o-fallon-mo"
+    ],
+    "washington": [
+     "dermestetics-vienna-va",
+     "tavicare-functional-medicine-clinic-chevy-chase-md"
+    ]
+   }
+  },
+  {
+   "name": "SS-31",
+   "slug": "ss-31",
+   "group": "peptide",
+   "aliases": [
+    "SS 31",
+    "SS31",
+    "Elamipretide"
+   ],
+   "clinic_count": 13,
+   "city_count": 8,
+   "page_url": "https://getpept.io/peptides/ss-31/",
+   "clinics_by_city": {
+    "atlanta": [
+     "dr-nicholas-jones-atlanta-ga",
+     "thrive-alpharetta-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga"
+    ],
+    "chicago": [
+     "refine-by-tulsi-chicago-il",
+     "transformrx-chicago-il",
+     "defiant-health-lisle-il"
+    ],
+    "houston": [
+     "aevum-restorative-houston-tx"
+    ],
+    "new-york": [
+     "michael-aziz-md-and-associates-new-york-ny"
+    ],
+    "philadelphia": [
+     "youngermemd-conshohocken-pa",
+     "meeting-point-health-philadelphia-pa"
+    ],
+    "san-antonio": [
+     "advanced-aesthetics-lopez-plastic-surgery-boerne-tx"
+    ],
+    "st-louis": [
+     "concierge-wellness-center-o-fallon-mo"
+    ],
+    "washington": [
+     "center-for-plastic-surgery-tysons-corner-va"
     ]
    }
   },
@@ -2041,101 +2224,17 @@
    }
   },
   {
-   "name": "kisspeptin",
-   "slug": "kisspeptin",
-   "group": "peptide",
-   "aliases": [
-    "Kisspeptin-10",
-    "Kisspeptin 10"
-   ],
-   "clinic_count": 12,
-   "city_count": 8,
-   "page_url": "https://getpept.io/peptides/kisspeptin/",
-   "clinics_by_city": {
-    "chicago": [
-     "transformrx-chicago-il",
-     "liposuction-and-cosmetic-surgery-institute-oakbrook-terrace-il",
-     "defiant-health-lisle-il"
-    ],
-    "dallas": [
-     "hartwater-wellness-mckinney-tx",
-     "rockwall-weight-loss-rockwall-tx"
-    ],
-    "houston": [
-     "aevum-restorative-houston-tx"
-    ],
-    "minneapolis": [
-     "infinite-youth-medical-spa-minnetonka-mn"
-    ],
-    "new-york": [
-     "skinney-medspa-nyc-new-york-ny",
-     "sue-decotiis-md-new-york-ny"
-    ],
-    "riverside": [
-     "derma-aesthetica-med-corona-ca"
-    ],
-    "san-antonio": [
-     "prime-vitality-care-san-antonio-tx"
-    ],
-    "st-louis": [
-     "concierge-wellness-center-o-fallon-mo"
-    ]
-   }
-  },
-  {
-   "name": "LL-37",
-   "slug": "ll-37",
-   "group": "peptide",
-   "aliases": [
-    "LL 37",
-    "LL37"
-   ],
-   "clinic_count": 11,
-   "city_count": 9,
-   "page_url": "https://getpept.io/peptides/ll-37/",
-   "clinics_by_city": {
-    "atlanta": [
-     "vital-living-healthcare-atlanta-ga",
-     "dr-nicholas-jones-atlanta-ga"
-    ],
-    "chicago": [
-     "defiant-health-lisle-il"
-    ],
-    "dallas": [
-     "rockwall-weight-loss-rockwall-tx"
-    ],
-    "new-york": [
-     "sue-decotiis-md-new-york-ny"
-    ],
-    "palm-beach": [
-     "regenortho-palm-beach-fl"
-    ],
-    "philadelphia": [
-     "philly-anti-aging-philadelphia-pa"
-    ],
-    "san-antonio": [
-     "prime-vitality-care-san-antonio-tx"
-    ],
-    "st-louis": [
-     "concierge-wellness-center-o-fallon-mo"
-    ],
-    "washington": [
-     "dermestetics-vienna-va",
-     "tavicare-functional-medicine-clinic-chevy-chase-md"
-    ]
-   }
-  },
-  {
    "name": "oxytocin",
    "slug": "oxytocin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 11,
+   "clinic_count": 12,
    "city_count": 10,
    "page_url": "https://getpept.io/peptides/oxytocin/",
    "clinics_by_city": {
     "atlanta": [
-     "vital-living-healthcare-atlanta-ga"
+     "vital-living-healthcare-atlanta-ga",
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "chicago": [
      "chicagoland-men-s-health-chicago-il",
@@ -2164,48 +2263,6 @@
     ],
     "washington": [
      "thrive-medical-spa-haymarket-va"
-    ]
-   }
-  },
-  {
-   "name": "SS-31",
-   "slug": "ss-31",
-   "group": "peptide",
-   "aliases": [
-    "SS 31",
-    "SS31",
-    "Elamipretide"
-   ],
-   "clinic_count": 11,
-   "city_count": 8,
-   "page_url": "https://getpept.io/peptides/ss-31/",
-   "clinics_by_city": {
-    "atlanta": [
-     "dr-nicholas-jones-atlanta-ga"
-    ],
-    "chicago": [
-     "refine-by-tulsi-chicago-il",
-     "transformrx-chicago-il",
-     "defiant-health-lisle-il"
-    ],
-    "houston": [
-     "aevum-restorative-houston-tx"
-    ],
-    "new-york": [
-     "michael-aziz-md-and-associates-new-york-ny"
-    ],
-    "philadelphia": [
-     "youngermemd-conshohocken-pa",
-     "meeting-point-health-philadelphia-pa"
-    ],
-    "san-antonio": [
-     "advanced-aesthetics-lopez-plastic-surgery-boerne-tx"
-    ],
-    "st-louis": [
-     "concierge-wellness-center-o-fallon-mo"
-    ],
-    "washington": [
-     "center-for-plastic-surgery-tysons-corner-va"
     ]
    }
   },
@@ -2362,6 +2419,27 @@
    }
   },
   {
+   "name": "melanotan II",
+   "slug": "melanotan-ii",
+   "group": "peptide",
+   "aliases": [
+    "Melanotan-II",
+    "Melanotan 2",
+    "Melanotan-2"
+   ],
+   "clinic_count": 2,
+   "city_count": 2,
+   "page_url": null,
+   "clinics_by_city": {
+    "atlanta": [
+     "tidal-wave-wellness-alpharetta-ga"
+    ],
+    "chicago": [
+     "defiant-health-lisle-il"
+    ]
+   }
+  },
+  {
    "name": "thymalin",
    "slug": "thymalin",
    "group": "peptide",
@@ -2412,24 +2490,6 @@
    }
   },
   {
-   "name": "melanotan II",
-   "slug": "melanotan-ii",
-   "group": "peptide",
-   "aliases": [
-    "Melanotan-II",
-    "Melanotan 2",
-    "Melanotan-2"
-   ],
-   "clinic_count": 1,
-   "city_count": 1,
-   "page_url": null,
-   "clinics_by_city": {
-    "chicago": [
-     "defiant-health-lisle-il"
-    ]
-   }
-  },
-  {
    "name": "pentadecapeptide arginate",
    "slug": "pentadecapeptide-arginate",
    "group": "peptide",
@@ -2466,14 +2526,18 @@
     "Wegovy",
     "Rybelsus"
    ],
-   "clinic_count": 155,
+   "clinic_count": 159,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/semaglutide/",
    "clinics_by_city": {
     "atlanta": [
      "gameday-men-s-health-buckhead-atlanta-ga",
      "dr-nicholas-jones-atlanta-ga",
-     "bubolo-medical-acworth-ga"
+     "bubolo-medical-acworth-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "thrive-alpharetta-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga"
     ],
     "austin": [
      "atriawell-austin-tx",
@@ -2687,7 +2751,7 @@
     "Mounjaro",
     "Zepbound"
    ],
-   "clinic_count": 150,
+   "clinic_count": 154,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/tirzepatide/",
    "clinics_by_city": {
@@ -2695,7 +2759,11 @@
      "vital-living-healthcare-atlanta-ga",
      "gameday-men-s-health-buckhead-atlanta-ga",
      "dr-nicholas-jones-atlanta-ga",
-     "bubolo-medical-acworth-ga"
+     "bubolo-medical-acworth-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "thrive-alpharetta-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga"
     ],
     "austin": [
      "atriawell-austin-tx",
@@ -2939,6 +3007,27 @@
    }
   },
   {
+   "name": "5-Amino-1MQ",
+   "slug": "5-amino-1mq",
+   "group": "other",
+   "aliases": [
+    "5 Amino 1MQ",
+    "5-Amino 1MQ",
+    "5-Amino-1-MQ"
+   ],
+   "clinic_count": 2,
+   "city_count": 2,
+   "page_url": null,
+   "clinics_by_city": {
+    "atlanta": [
+     "tidal-wave-wellness-alpharetta-ga"
+    ],
+    "washington": [
+     "dermestetics-vienna-va"
+    ]
+   }
+  },
+  {
    "name": "MK-677",
    "slug": "mk-677",
    "group": "other",
@@ -2956,24 +3045,6 @@
     ],
     "chicago": [
      "defiant-health-lisle-il"
-    ]
-   }
-  },
-  {
-   "name": "5-Amino-1MQ",
-   "slug": "5-amino-1mq",
-   "group": "other",
-   "aliases": [
-    "5 Amino 1MQ",
-    "5-Amino 1MQ",
-    "5-Amino-1-MQ"
-   ],
-   "clinic_count": 1,
-   "city_count": 1,
-   "page_url": null,
-   "clinics_by_city": {
-    "washington": [
-     "dermestetics-vienna-va"
     ]
    }
   }
