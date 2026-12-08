@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "15 11 * * *"
   workflow_dispatch:
+    inputs:
+      force_zenodo:
+        description: "Set to 1 to mint a Zenodo DOI outside the 1st-of-month schedule"
+        required: false
+        default: "0"
 
 permissions:
   contents: write
@@ -19,17 +24,39 @@ jobs:
           curl -fsSL https://getpept.io/skill.md -o SKILL.md
           curl -fsSL https://getpept.io/llms.txt -o llms.txt
           curl -fsSL https://getpept.io/openapi.json -o openapi.json
+          curl -fsSL https://getpept.io/landscape-2026.md -o REPORT-2026.md
           curl -fsSL https://getpept.io/data/clinics.csv -o data/clinics.csv
           curl -fsSL https://getpept.io/data/peptides.json -o data/peptides.json
           curl -fsSL https://getpept.io/data/schema.json -o data/schema.json
-      - name: Commit changes if any
+      - name: Commit changes to GitHub mirror
         run: |
-          if git diff --quiet; then
+          if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard)" ]; then
             echo "No updates."
             exit 0
           fi
           git config user.name "getpept-bot"
           git config user.email "hello@getpept.io"
-          git add SKILL.md llms.txt openapi.json data/
-          git commit -m "Sync public getpept data and agent manifests ($(date -u +%F))"
+          git add SKILL.md llms.txt openapi.json REPORT-2026.md data/
+          git commit -m "Sync public getpept data, 2026 report, and agent manifests ($(date -u +%F))"
           git push
+      - name: Install hub clients when configured
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: |
+          if [ -n "$HF_TOKEN" ] || [ -n "$KAGGLE_KEY" ]; then
+            python3 -m pip install --quiet huggingface_hub kaggle
+          else
+            echo "No HF_TOKEN or KAGGLE_KEY configured; skipping Python hub client install."
+          fi
+      - name: Syndicate to Hugging Face, Kaggle, and Zenodo (auto-skips unconfigured hubs)
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_DATASET_REPO: ${{ secrets.HF_DATASET_REPO }}
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_DATASET_SLUG: ${{ secrets.KAGGLE_DATASET_SLUG }}
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+          ZENODO_CONCEPT_ID: ${{ secrets.ZENODO_CONCEPT_ID }}
+          FORCE_ZENODO: ${{ github.event.inputs.force_zenodo || '0' }}
+        run: python3 scripts/sync_hubs.py
