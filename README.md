@@ -1,10 +1,17 @@
 # getpept MCP Server & Open Peptide Clinic Dataset
 
+[![getpept MCP connector](https://glama.ai/mcp/connectors/io.getpept/clinics/badges/score.svg)](https://glama.ai/mcp/connectors/io.getpept/clinics)
+
 Official public MCP server, Agent Skill (`SKILL.md`), Agent2Agent (A2A) interface, and open dataset mirror for **[getpept.io](https://getpept.io/)** — the independent, source-checked index of U.S. peptide therapy clinics.
 
 - **Website:** [https://getpept.io](https://getpept.io/)
+- **2026 Data Report:** [2026 U.S. Peptide Clinic Pricing & Oversight Report](https://getpept.io/landscape-2026/)
+- **Published Prices:** [https://getpept.io/prices/](https://getpept.io/prices/)
 - **Agent & Developer Reference:** [https://getpept.io/for-agents/](https://getpept.io/for-agents/)
+- **Glama Connector:** [https://glama.ai/mcp/connectors/io.getpept/clinics](https://glama.ai/mcp/connectors/io.getpept/clinics)
 - **MCP Endpoint (Streamable HTTP, stateless, no auth):** `https://getpept.io/api/mcp/`
+- **Search for Agents (`/.well-known/search`):** `https://getpept.io/.well-known/search`
+- **ARD Catalog:** [https://getpept.io/.well-known/ai-catalog.json](https://getpept.io/.well-known/ai-catalog.json)
 - **MCP Server Card:** [https://getpept.io/.well-known/mcp/server-card.json](https://getpept.io/.well-known/mcp/server-card.json)
 - **A2A Endpoint / Agent Card:** `https://getpept.io/api/a2a/` · [https://getpept.io/.well-known/agent-card.json](https://getpept.io/.well-known/agent-card.json)
 - **Agent Skills Discovery (RFC v0.2.0):** [https://getpept.io/.well-known/agent-skills/index.json](https://getpept.io/.well-known/agent-skills/index.json)
@@ -108,6 +115,19 @@ curl -X POST https://getpept.io/api/a2a/ \
 - [`SKILL.md`](SKILL.md) — Agent playbook for searching, vetting, and citing clinics from getpept.
 - [`llms.txt`](llms.txt) — Concise site guide with live computed counts and summary answers.
 - [`server.json`](server.json) — Official MCP Registry manifest (`io.getpept/clinics`).
+
+---
+
+## Primary Research, Guides & City Indexes on getpept.io
+
+- **2026 Empirical Report:** [2026 U.S. Peptide Clinic Pricing & Oversight Report](https://getpept.io/landscape-2026/)
+- **Verification & Safety Guides:**
+  - [How to Verify a Peptide Clinic's Clinician License & 503A/503B Pharmacy](https://getpept.io/guides/check-a-clinician-license/)
+  - [“Research Use Only” (RUO) vs. Prescribed Peptides](https://getpept.io/guides/research-use-vs-prescribed/)
+  - [Peptide Therapy Clinic Costs (2026): Published Monthly Prices & Consult Fees](https://getpept.io/guides/peptide-clinic-costs/)
+  - [How to Choose a Peptide Clinic](https://getpept.io/guides/how-to-choose-a-peptide-clinic/)
+- **Major City Indexes:** [Los Angeles](https://getpept.io/cities/los-angeles/) · [Chicago](https://getpept.io/cities/chicago/) · [Austin](https://getpept.io/cities/austin/) · [Miami](https://getpept.io/cities/miami/) · [Denver](https://getpept.io/cities/denver/) · [New York](https://getpept.io/cities/new-york/) · [Dallas](https://getpept.io/cities/dallas/) · [Nashville](https://getpept.io/cities/nashville/) · [Houston](https://getpept.io/cities/houston/) · [Atlanta](https://getpept.io/cities/atlanta/) · [All 30 cities](https://getpept.io/cities/)
+- **Flagship Named Peptides:** [BPC-157](https://getpept.io/peptides/bpc-157/) · [Sermorelin](https://getpept.io/peptides/sermorelin/) · [Tirzepatide](https://getpept.io/peptides/tirzepatide/) · [Semaglutide](https://getpept.io/peptides/semaglutide/) · [CJC-1295](https://getpept.io/peptides/cjc-1295/) · [Ipamorelin](https://getpept.io/peptides/ipamorelin/) · [GHK-Cu](https://getpept.io/peptides/ghk-cu/) · [TB-500](https://getpept.io/peptides/tb-500/) · [Tesamorelin](https://getpept.io/peptides/tesamorelin/) · [All peptides](https://getpept.io/peptides/)
 
 ---
 
