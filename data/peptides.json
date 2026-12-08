@@ -19,7 +19,7 @@
    "aliases": [
     "Semorelin"
    ],
-   "clinic_count": 130,
+   "clinic_count": 128,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/sermorelin/",
    "clinics_by_city": {
@@ -78,8 +78,8 @@
     "dallas": [
      "just-wellness-grapevine-tx",
      "infusalounge-integrative-functional-medicine-allen-tx",
-     "hartwater-wellness-mckinney-tx",
      "rejuvia-wellness-medical-spa-dallas-tx",
+     "hartwater-wellness-mckinney-tx",
      "denton-family-practice-clinic-denton-tx",
      "agewait-dallas-tx",
      "rockwall-weight-loss-rockwall-tx",
@@ -104,8 +104,7 @@
     ],
     "los-angeles": [
      "naya-wellness-chatsworth-ca",
-     "radiant-sun-medical-irvine-ca",
-     "rejuvalife-vitality-institute-los-angeles-ca"
+     "radiant-sun-medical-irvine-ca"
     ],
     "miami": [
      "nexsis-biohealth-miami-fl",
@@ -172,8 +171,7 @@
      "synergenx-southwest-san-antonio-tx"
     ],
     "san-diego": [
-     "vedanu-wellness-san-diego-ca",
-     "aesthetica-medical-spa-san-diego-ca"
+     "vedanu-wellness-san-diego-ca"
     ],
     "scottsdale": [
      "focal-point-vitality-scottsdale-az"
@@ -217,7 +215,7 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 124,
+   "clinic_count": 123,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
@@ -272,9 +270,9 @@
     "dallas": [
      "just-wellness-grapevine-tx",
      "infusalounge-integrative-functional-medicine-allen-tx",
+     "rejuvia-wellness-medical-spa-dallas-tx",
      "hartwater-wellness-mckinney-tx",
      "core-rejuvenation-wellness-and-medspa-mansfield-tx",
-     "rejuvia-wellness-medical-spa-dallas-tx",
      "denton-family-practice-clinic-denton-tx",
      "le-beau-visage-medical-spa-frisco-tx",
      "youthful-infusion-med-spa-allen-tx",
@@ -352,8 +350,7 @@
      "bff-health-temecula-temecula-ca"
     ],
     "salt-lake-city": [
-     "altitude-med-spa-salt-lake-city-ut",
-     "foothill-wellness-salt-lake-city-ut"
+     "altitude-med-spa-salt-lake-city-ut"
     ],
     "san-antonio": [
      "prime-vitality-care-san-antonio-tx",
@@ -402,7 +399,7 @@
    "slug": "ipamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 101,
+   "clinic_count": 99,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/ipamorelin/",
    "clinics_by_city": {
@@ -452,9 +449,9 @@
     "dallas": [
      "just-wellness-grapevine-tx",
      "infusalounge-integrative-functional-medicine-allen-tx",
+     "rejuvia-wellness-medical-spa-dallas-tx",
      "hartwater-wellness-mckinney-tx",
      "core-rejuvenation-wellness-and-medspa-mansfield-tx",
-     "rejuvia-wellness-medical-spa-dallas-tx",
      "denton-family-practice-clinic-denton-tx",
      "youthful-infusion-med-spa-allen-tx",
      "wellness-at-the-spa-plano-tx",
@@ -503,7 +500,6 @@
      "aspire-rejuvenation-orlando-fl"
     ],
     "palm-beach": [
-     "stay-young-health-plus-wellness-institute-palm-beach-fl",
      "regenortho-palm-beach-fl"
     ],
     "philadelphia": [
@@ -520,8 +516,7 @@
      "so-cal-slim-riverside-ca"
     ],
     "salt-lake-city": [
-     "altitude-med-spa-salt-lake-city-ut",
-     "foothill-wellness-salt-lake-city-ut"
+     "altitude-med-spa-salt-lake-city-ut"
     ],
     "san-antonio": [
      "prime-vitality-care-san-antonio-tx",
@@ -723,8 +718,8 @@
     "GHK Cu",
     "GHKCu"
    ],
-   "clinic_count": 94,
-   "city_count": 25,
+   "clinic_count": 93,
+   "city_count": 24,
    "page_url": "https://getpept.io/peptides/ghk-cu/",
    "clinics_by_city": {
     "atlanta": [
@@ -775,8 +770,8 @@
     "dallas": [
      "just-wellness-grapevine-tx",
      "infusalounge-integrative-functional-medicine-allen-tx",
-     "hartwater-wellness-mckinney-tx",
      "rejuvia-wellness-medical-spa-dallas-tx",
+     "hartwater-wellness-mckinney-tx",
      "denton-family-practice-clinic-denton-tx",
      "le-beau-visage-medical-spa-frisco-tx",
      "youthful-infusion-med-spa-allen-tx",
@@ -835,9 +830,6 @@
      "gardenia-aesthetics-wellness-rancho-cucamonga-ca",
      "bff-health-temecula-temecula-ca"
     ],
-    "salt-lake-city": [
-     "foothill-wellness-salt-lake-city-ut"
-    ],
     "san-antonio": [
      "prime-vitality-care-san-antonio-tx",
      "sa-iv-center-san-antonio-tx",
@@ -882,8 +874,8 @@
     "PT141",
     "Bremelanotide"
    ],
-   "clinic_count": 87,
-   "city_count": 21,
+   "clinic_count": 85,
+   "city_count": 20,
    "page_url": "https://getpept.io/peptides/pt-141/",
    "clinics_by_city": {
     "atlanta": [
@@ -960,11 +952,7 @@
      "michael-aziz-md-and-associates-new-york-ny",
      "atlas-men-s-health-clinic-new-york-ny"
     ],
-    "orlando": [
-     "aspire-rejuvenation-orlando-fl"
-    ],
     "palm-beach": [
-     "stay-young-health-plus-wellness-institute-palm-beach-fl",
      "regenortho-palm-beach-fl"
     ],
     "philadelphia": [
@@ -1022,8 +1010,8 @@
    "slug": "tesamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 70,
-   "city_count": 23,
+   "clinic_count": 69,
+   "city_count": 22,
    "page_url": "https://getpept.io/peptides/tesamorelin/",
    "clinics_by_city": {
     "atlanta": [
@@ -1057,8 +1045,8 @@
     ],
     "dallas": [
      "infusalounge-integrative-functional-medicine-allen-tx",
-     "hartwater-wellness-mckinney-tx",
      "rejuvia-wellness-medical-spa-dallas-tx",
+     "hartwater-wellness-mckinney-tx",
      "denton-family-practice-clinic-denton-tx",
      "rockwall-weight-loss-rockwall-tx",
      "md-specialty-group-irving-tx",
@@ -1114,9 +1102,6 @@
      "rvive-men-s-health-wellness-rancho-cucamonga-ca",
      "bff-health-temecula-temecula-ca"
     ],
-    "salt-lake-city": [
-     "foothill-wellness-salt-lake-city-ut"
-    ],
     "san-antonio": [
      "prime-vitality-care-san-antonio-tx",
      "gruene-house-med-spa-new-braunfels-tx",
@@ -1152,8 +1137,8 @@
     "TB 500",
     "TB500"
    ],
-   "clinic_count": 66,
-   "city_count": 21,
+   "clinic_count": 65,
+   "city_count": 20,
    "page_url": "https://getpept.io/peptides/tb-500/",
    "clinics_by_city": {
     "atlanta": [
@@ -1193,9 +1178,9 @@
     ],
     "dallas": [
      "infusalounge-integrative-functional-medicine-allen-tx",
+     "rejuvia-wellness-medical-spa-dallas-tx",
      "hartwater-wellness-mckinney-tx",
      "core-rejuvenation-wellness-and-medspa-mansfield-tx",
-     "rejuvia-wellness-medical-spa-dallas-tx",
      "le-beau-visage-medical-spa-frisco-tx",
      "youthful-infusion-med-spa-allen-tx",
      "rockwall-weight-loss-rockwall-tx",
@@ -1244,9 +1229,6 @@
      "derma-aesthetica-med-corona-ca",
      "bff-health-temecula-temecula-ca"
     ],
-    "salt-lake-city": [
-     "foothill-wellness-salt-lake-city-ut"
-    ],
     "san-antonio": [
      "prime-vitality-care-san-antonio-tx",
      "gruene-house-med-spa-new-braunfels-tx",
@@ -1274,8 +1256,8 @@
     "MOTS c",
     "MOTSc"
    ],
-   "clinic_count": 55,
-   "city_count": 24,
+   "clinic_count": 54,
+   "city_count": 23,
    "page_url": "https://getpept.io/peptides/mots-c/",
    "clinics_by_city": {
     "atlanta": [
@@ -1307,8 +1289,8 @@
     "dallas": [
      "just-wellness-grapevine-tx",
      "infusalounge-integrative-functional-medicine-allen-tx",
-     "hartwater-wellness-mckinney-tx",
      "rejuvia-wellness-medical-spa-dallas-tx",
+     "hartwater-wellness-mckinney-tx",
      "the-riegel-center-plano-tx",
      "rockwall-weight-loss-rockwall-tx",
      "md-specialty-group-irving-tx"
@@ -1357,9 +1339,6 @@
      "derma-aesthetica-med-corona-ca",
      "bff-health-temecula-temecula-ca"
     ],
-    "salt-lake-city": [
-     "foothill-wellness-salt-lake-city-ut"
-    ],
     "san-antonio": [
      "advanced-aesthetics-lopez-plastic-surgery-boerne-tx",
      "sweat-equity-san-antonio-tx"
@@ -1384,6 +1363,93 @@
    }
   },
   {
+   "name": "AOD-9604",
+   "slug": "aod-9604",
+   "group": "peptide",
+   "aliases": [
+    "AOD 9604",
+    "AOD9604"
+   ],
+   "clinic_count": 39,
+   "city_count": 17,
+   "page_url": "https://getpept.io/peptides/aod-9604/",
+   "clinics_by_city": {
+    "atlanta": [
+     "dr-nicholas-jones-atlanta-ga"
+    ],
+    "austin": [
+     "victory-rejuvenate-austin-tx"
+    ],
+    "baltimore": [
+     "chesapeake-express-iv-wellness-and-aesthetics-annapolis-md"
+    ],
+    "charlotte": [
+     "inshapemd-charlotte-nc"
+    ],
+    "chicago": [
+     "better-med-spa-wellness-chicago-il",
+     "refine-by-tulsi-chicago-il",
+     "transformrx-chicago-il",
+     "liposuction-and-cosmetic-surgery-institute-oakbrook-terrace-il",
+     "lively-integrated-health-chicago-il",
+     "forever-wellness-arlington-heights-il"
+    ],
+    "dallas": [
+     "just-wellness-grapevine-tx",
+     "infusalounge-integrative-functional-medicine-allen-tx",
+     "rejuvia-wellness-medical-spa-dallas-tx",
+     "hartwater-wellness-mckinney-tx",
+     "rockwall-weight-loss-rockwall-tx"
+    ],
+    "detroit": [
+     "onyx-health-macomb-mi"
+    ],
+    "minneapolis": [
+     "hypercharge-health-edina-mn",
+     "medshape-maple-grove-mn",
+     "euverita-wellness-medical-weight-loss-wayzata-mn",
+     "drn-health-wellness-st-louis-park-mn",
+     "infinite-youth-medical-spa-minnetonka-mn"
+    ],
+    "new-york": [
+     "skinney-medspa-nyc-new-york-ny",
+     "sue-decotiis-md-new-york-ny"
+    ],
+    "palm-beach": [
+     "stay-young-health-plus-wellness-institute-palm-beach-fl"
+    ],
+    "philadelphia": [
+     "towsen-clinic-west-chester-pa",
+     "meeting-point-health-philadelphia-pa",
+     "philly-anti-aging-philadelphia-pa",
+     "healthgains-philadelphia-pa"
+    ],
+    "riverside": [
+     "gardenia-aesthetics-wellness-rancho-cucamonga-ca"
+    ],
+    "salt-lake-city": [
+     "altitude-med-spa-salt-lake-city-ut"
+    ],
+    "san-antonio": [
+     "prime-vitality-care-san-antonio-tx",
+     "advanced-aesthetics-lopez-plastic-surgery-boerne-tx",
+     "texas-low-t-san-antonio-tx"
+    ],
+    "scottsdale": [
+     "focal-point-vitality-scottsdale-az"
+    ],
+    "st-louis": [
+     "kare-chiropractic-st-peters-mo",
+     "concierge-wellness-center-o-fallon-mo"
+    ],
+    "washington": [
+     "the-gajer-practice-vienna-va",
+     "dermestetics-vienna-va",
+     "tavicare-functional-medicine-clinic-chevy-chase-md"
+    ]
+   }
+  },
+  {
    "name": "thymosin alpha-1",
    "slug": "thymosin-alpha-1",
    "group": "peptide",
@@ -1394,8 +1460,8 @@
     "Thymosin α1",
     "Thymalfasin"
    ],
-   "clinic_count": 41,
-   "city_count": 21,
+   "clinic_count": 39,
+   "city_count": 20,
    "page_url": "https://getpept.io/peptides/thymosin-alpha-1/",
    "clinics_by_city": {
     "atlanta": [
@@ -1446,7 +1512,6 @@
      "michael-aziz-md-and-associates-new-york-ny"
     ],
     "orlando": [
-     "aspire-rejuvenation-orlando-fl",
      "dr-kalidas-orlando-fl"
     ],
     "palm-beach": [
@@ -1462,9 +1527,6 @@
     "riverside": [
      "derma-aesthetica-med-corona-ca",
      "so-cal-slim-riverside-ca"
-    ],
-    "salt-lake-city": [
-     "foothill-wellness-salt-lake-city-ut"
     ],
     "san-antonio": [
      "prime-vitality-care-san-antonio-tx",
@@ -1484,96 +1546,6 @@
    }
   },
   {
-   "name": "AOD-9604",
-   "slug": "aod-9604",
-   "group": "peptide",
-   "aliases": [
-    "AOD 9604",
-    "AOD9604"
-   ],
-   "clinic_count": 40,
-   "city_count": 18,
-   "page_url": "https://getpept.io/peptides/aod-9604/",
-   "clinics_by_city": {
-    "atlanta": [
-     "dr-nicholas-jones-atlanta-ga"
-    ],
-    "austin": [
-     "victory-rejuvenate-austin-tx"
-    ],
-    "baltimore": [
-     "chesapeake-express-iv-wellness-and-aesthetics-annapolis-md"
-    ],
-    "charlotte": [
-     "inshapemd-charlotte-nc"
-    ],
-    "chicago": [
-     "better-med-spa-wellness-chicago-il",
-     "refine-by-tulsi-chicago-il",
-     "transformrx-chicago-il",
-     "liposuction-and-cosmetic-surgery-institute-oakbrook-terrace-il",
-     "lively-integrated-health-chicago-il",
-     "forever-wellness-arlington-heights-il"
-    ],
-    "dallas": [
-     "just-wellness-grapevine-tx",
-     "infusalounge-integrative-functional-medicine-allen-tx",
-     "hartwater-wellness-mckinney-tx",
-     "rejuvia-wellness-medical-spa-dallas-tx",
-     "rockwall-weight-loss-rockwall-tx"
-    ],
-    "detroit": [
-     "onyx-health-macomb-mi"
-    ],
-    "minneapolis": [
-     "hypercharge-health-edina-mn",
-     "medshape-maple-grove-mn",
-     "euverita-wellness-medical-weight-loss-wayzata-mn",
-     "drn-health-wellness-st-louis-park-mn",
-     "infinite-youth-medical-spa-minnetonka-mn"
-    ],
-    "new-york": [
-     "skinney-medspa-nyc-new-york-ny",
-     "sue-decotiis-md-new-york-ny"
-    ],
-    "orlando": [
-     "aspire-rejuvenation-orlando-fl"
-    ],
-    "palm-beach": [
-     "stay-young-health-plus-wellness-institute-palm-beach-fl"
-    ],
-    "philadelphia": [
-     "towsen-clinic-west-chester-pa",
-     "meeting-point-health-philadelphia-pa",
-     "philly-anti-aging-philadelphia-pa",
-     "healthgains-philadelphia-pa"
-    ],
-    "riverside": [
-     "gardenia-aesthetics-wellness-rancho-cucamonga-ca"
-    ],
-    "salt-lake-city": [
-     "altitude-med-spa-salt-lake-city-ut"
-    ],
-    "san-antonio": [
-     "prime-vitality-care-san-antonio-tx",
-     "advanced-aesthetics-lopez-plastic-surgery-boerne-tx",
-     "texas-low-t-san-antonio-tx"
-    ],
-    "scottsdale": [
-     "focal-point-vitality-scottsdale-az"
-    ],
-    "st-louis": [
-     "kare-chiropractic-st-peters-mo",
-     "concierge-wellness-center-o-fallon-mo"
-    ],
-    "washington": [
-     "the-gajer-practice-vienna-va",
-     "dermestetics-vienna-va",
-     "tavicare-functional-medicine-clinic-chevy-chase-md"
-    ]
-   }
-  },
-  {
    "name": "semax",
    "slug": "semax",
    "group": "peptide",
@@ -1581,7 +1553,7 @@
     "N-Acetyl Semax Amidate",
     "N-Acetyl Semax"
    ],
-   "clinic_count": 39,
+   "clinic_count": 38,
    "city_count": 15,
    "page_url": "https://getpept.io/peptides/semax/",
    "clinics_by_city": {
@@ -1604,9 +1576,9 @@
     ],
     "dallas": [
      "infusalounge-integrative-functional-medicine-allen-tx",
+     "rejuvia-wellness-medical-spa-dallas-tx",
      "hartwater-wellness-mckinney-tx",
      "core-rejuvenation-wellness-and-medspa-mansfield-tx",
-     "rejuvia-wellness-medical-spa-dallas-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
      "rockwall-weight-loss-rockwall-tx",
      "md-specialty-group-irving-tx"
@@ -1626,7 +1598,6 @@
      "michael-aziz-md-and-associates-new-york-ny"
     ],
     "orlando": [
-     "aspire-rejuvenation-orlando-fl",
      "dr-kalidas-orlando-fl"
     ],
     "philadelphia": [
@@ -1749,8 +1720,8 @@
     "N-Acetyl Selank Amidate",
     "N-Acetyl Selank"
    ],
-   "clinic_count": 37,
-   "city_count": 16,
+   "clinic_count": 36,
+   "city_count": 15,
    "page_url": "https://getpept.io/peptides/selank/",
    "clinics_by_city": {
     "atlanta": [
@@ -1773,8 +1744,8 @@
     ],
     "dallas": [
      "infusalounge-integrative-functional-medicine-allen-tx",
-     "core-rejuvenation-wellness-and-medspa-mansfield-tx",
      "rejuvia-wellness-medical-spa-dallas-tx",
+     "core-rejuvenation-wellness-and-medspa-mansfield-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
      "rockwall-weight-loss-rockwall-tx"
     ],
@@ -1791,9 +1762,6 @@
      "skinney-medspa-nyc-new-york-ny",
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny"
-    ],
-    "orlando": [
-     "aspire-rejuvenation-orlando-fl"
     ],
     "philadelphia": [
      "youngermemd-conshohocken-pa",
@@ -1909,7 +1877,7 @@
    "slug": "kpv",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 31,
+   "clinic_count": 30,
    "city_count": 16,
    "page_url": "https://getpept.io/peptides/kpv/",
    "clinics_by_city": {
@@ -1954,7 +1922,6 @@
      "sue-decotiis-md-new-york-ny"
     ],
     "orlando": [
-     "aspire-rejuvenation-orlando-fl",
      "dr-kalidas-orlando-fl"
     ],
     "palm-beach": [
@@ -1987,8 +1954,8 @@
     "Delta Sleep Inducing Peptide",
     "Emideltide"
    ],
-   "clinic_count": 19,
-   "city_count": 14,
+   "clinic_count": 17,
+   "city_count": 12,
    "page_url": "https://getpept.io/peptides/dsip/",
    "clinics_by_city": {
     "atlanta": [
@@ -2017,17 +1984,11 @@
     "new-york": [
      "skinney-medspa-nyc-new-york-ny"
     ],
-    "orlando": [
-     "aspire-rejuvenation-orlando-fl"
-    ],
     "palm-beach": [
      "regenortho-palm-beach-fl"
     ],
     "philadelphia": [
      "philly-anti-aging-philadelphia-pa"
-    ],
-    "salt-lake-city": [
-     "foothill-wellness-salt-lake-city-ut"
     ],
     "san-antonio": [
      "advanced-aesthetics-lopez-plastic-surgery-boerne-tx"
@@ -2037,54 +1998,6 @@
     ],
     "st-louis": [
      "concierge-wellness-center-o-fallon-mo"
-    ]
-   }
-  },
-  {
-   "name": "SS-31",
-   "slug": "ss-31",
-   "group": "peptide",
-   "aliases": [
-    "SS 31",
-    "SS31",
-    "Elamipretide"
-   ],
-   "clinic_count": 13,
-   "city_count": 10,
-   "page_url": "https://getpept.io/peptides/ss-31/",
-   "clinics_by_city": {
-    "atlanta": [
-     "dr-nicholas-jones-atlanta-ga"
-    ],
-    "chicago": [
-     "refine-by-tulsi-chicago-il",
-     "transformrx-chicago-il",
-     "defiant-health-lisle-il"
-    ],
-    "houston": [
-     "aevum-restorative-houston-tx"
-    ],
-    "new-york": [
-     "michael-aziz-md-and-associates-new-york-ny"
-    ],
-    "orlando": [
-     "aspire-rejuvenation-orlando-fl"
-    ],
-    "palm-beach": [
-     "stay-young-health-plus-wellness-institute-palm-beach-fl"
-    ],
-    "philadelphia": [
-     "youngermemd-conshohocken-pa",
-     "meeting-point-health-philadelphia-pa"
-    ],
-    "san-antonio": [
-     "advanced-aesthetics-lopez-plastic-surgery-boerne-tx"
-    ],
-    "st-louis": [
-     "concierge-wellness-center-o-fallon-mo"
-    ],
-    "washington": [
-     "center-for-plastic-surgery-tysons-corner-va"
     ]
    }
   },
@@ -2177,8 +2090,8 @@
     "LL 37",
     "LL37"
    ],
-   "clinic_count": 12,
-   "city_count": 10,
+   "clinic_count": 11,
+   "city_count": 9,
    "page_url": "https://getpept.io/peptides/ll-37/",
    "clinics_by_city": {
     "atlanta": [
@@ -2193,9 +2106,6 @@
     ],
     "new-york": [
      "sue-decotiis-md-new-york-ny"
-    ],
-    "orlando": [
-     "aspire-rejuvenation-orlando-fl"
     ],
     "palm-beach": [
      "regenortho-palm-beach-fl"
@@ -2258,20 +2168,59 @@
    }
   },
   {
+   "name": "SS-31",
+   "slug": "ss-31",
+   "group": "peptide",
+   "aliases": [
+    "SS 31",
+    "SS31",
+    "Elamipretide"
+   ],
+   "clinic_count": 11,
+   "city_count": 8,
+   "page_url": "https://getpept.io/peptides/ss-31/",
+   "clinics_by_city": {
+    "atlanta": [
+     "dr-nicholas-jones-atlanta-ga"
+    ],
+    "chicago": [
+     "refine-by-tulsi-chicago-il",
+     "transformrx-chicago-il",
+     "defiant-health-lisle-il"
+    ],
+    "houston": [
+     "aevum-restorative-houston-tx"
+    ],
+    "new-york": [
+     "michael-aziz-md-and-associates-new-york-ny"
+    ],
+    "philadelphia": [
+     "youngermemd-conshohocken-pa",
+     "meeting-point-health-philadelphia-pa"
+    ],
+    "san-antonio": [
+     "advanced-aesthetics-lopez-plastic-surgery-boerne-tx"
+    ],
+    "st-louis": [
+     "concierge-wellness-center-o-fallon-mo"
+    ],
+    "washington": [
+     "center-for-plastic-surgery-tysons-corner-va"
+    ]
+   }
+  },
+  {
    "name": "hexarelin",
    "slug": "hexarelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 7,
-   "city_count": 5,
+   "clinic_count": 6,
+   "city_count": 4,
    "page_url": "https://getpept.io/peptides/hexarelin/",
    "clinics_by_city": {
     "new-york": [
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny"
-    ],
-    "orlando": [
-     "aspire-rejuvenation-orlando-fl"
     ],
     "palm-beach": [
      "stay-young-health-plus-wellness-institute-palm-beach-fl"
@@ -2579,9 +2528,9 @@
     "dallas": [
      "just-wellness-grapevine-tx",
      "infusalounge-integrative-functional-medicine-allen-tx",
+     "rejuvia-wellness-medical-spa-dallas-tx",
      "hartwater-wellness-mckinney-tx",
      "core-rejuvenation-wellness-and-medspa-mansfield-tx",
-     "rejuvia-wellness-medical-spa-dallas-tx",
      "denton-family-practice-clinic-denton-tx",
      "le-beau-visage-medical-spa-frisco-tx",
      "wellness-at-the-spa-plano-tx",
@@ -2614,8 +2563,8 @@
     ],
     "los-angeles": [
      "naya-wellness-chatsworth-ca",
-     "radiant-sun-medical-irvine-ca",
-     "rejuvalife-vitality-institute-los-angeles-ca"
+     "rejuvalife-vitality-institute-los-angeles-ca",
+     "radiant-sun-medical-irvine-ca"
     ],
     "miami": [
      "nexsis-biohealth-miami-fl",
@@ -2801,9 +2750,9 @@
     "dallas": [
      "just-wellness-grapevine-tx",
      "infusalounge-integrative-functional-medicine-allen-tx",
+     "rejuvia-wellness-medical-spa-dallas-tx",
      "hartwater-wellness-mckinney-tx",
      "core-rejuvenation-wellness-and-medspa-mansfield-tx",
-     "rejuvia-wellness-medical-spa-dallas-tx",
      "denton-family-practice-clinic-denton-tx",
      "le-beau-visage-medical-spa-frisco-tx",
      "wellness-at-the-spa-plano-tx",
@@ -2834,8 +2783,8 @@
     ],
     "los-angeles": [
      "naya-wellness-chatsworth-ca",
-     "modmd-wellness-medspa-los-angeles-ca",
-     "rejuvalife-vitality-institute-los-angeles-ca"
+     "rejuvalife-vitality-institute-los-angeles-ca",
+     "modmd-wellness-medspa-los-angeles-ca"
     ],
     "miami": [
      "nexsis-biohealth-miami-fl",
