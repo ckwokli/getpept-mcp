@@ -140,3 +140,12 @@ When citing facts from getpept:
 4. Google rating figures appear on HTML clinic pages with attribution and are intentionally omitted from CSV, JSON, Markdown, and MCP outputs.
 
 For corrections, rechecks, or bulk dataset reuse inquiries: `hello@getpept.io`.
+
+## Open-Data Mirrors & Live Endpoints
+
+- **Live REST Search API (no auth, CORS `*`):** `GET https://getpept.io/api/search/?city=chicago&peptide=bpc-157&max_price=300` ([REST Docs](https://getpept.io/for-agents/#rest-api) · [OpenAPI 3.1](https://getpept.io/openapi.json))
+- **Hugging Face Dataset (daily auto-sync):** [huggingface.co/datasets/getpeptides/us-peptide-therapy-clinics](https://huggingface.co/datasets/getpeptides/us-peptide-therapy-clinics)
+- **Kaggle Dataset (daily auto-sync):** [kaggle.com/datasets/getpept/us-peptide-therapy-clinics-and-prices](https://www.kaggle.com/datasets/getpept/us-peptide-therapy-clinics-and-prices)
+- **2026 U.S. Peptide Clinic Pricing & Oversight Report:** [getpept.io/landscape-2026/](https://getpept.io/landscape-2026/) (`REPORT-2026.md` mirrored daily)
+- **Published Prices by Compound & City:** [getpept.io/prices/](https://getpept.io/prices/) (plus per-city cost guides at `/cities/{slug}/cost/` and city x peptide pages at `/cities/{slug}/{peptide}/`)
+- **State License & Pharmacy Checker:** [getpept.io/check-a-clinic/](https://getpept.io/check-a-clinic/) · [Compounding Pharmacies Index](https://getpept.io/pharmacies/)
