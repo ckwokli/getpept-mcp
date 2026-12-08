@@ -150,16 +150,17 @@ def sync_huggingface(bundle_dir):
 def sync_kaggle(bundle_dir, n_clinics, n_cities, n_states, n_priced):
     user = (os.environ.get('KAGGLE_USERNAME') or '').strip()
     key = (os.environ.get('KAGGLE_KEY') or '').strip()
-    if not user or not key:
-        print('kaggle: SKIP (KAGGLE_USERNAME or KAGGLE_KEY not set)')
+    api_token = (os.environ.get('KAGGLE_API_TOKEN') or '').strip()
+    if not user or (not key and not api_token):
+        print('kaggle: SKIP (KAGGLE_USERNAME and KAGGLE_API_TOKEN/KAGGLE_KEY not set)')
         return
     slug = (os.environ.get('KAGGLE_DATASET_SLUG') or 'us-peptide-therapy-clinics-and-prices').strip()
     readme_body = build_hf_readme(n_clinics, n_cities, n_states, n_priced).split('---\n', 2)[-1].strip()
     meta = {
-        'title': 'U.S. Peptide Therapy Clinics, Prices & Oversight (getpept.io)',
+        'title': 'U.S. Peptide Therapy Clinics & Prices (getpept)',
         'id': f'{user}/{slug}',
         'licenses': [{'name': 'other'}],
-        'subtitle': f'Source-checked index of {n_clinics} U.S. peptide clinics across {n_cities} cities in {n_states} states',
+        'subtitle': f'Source-checked index of {n_clinics} U.S. peptide clinics in {n_cities} cities ({n_states} states)',
         'description': readme_body,
         'keywords': ['healthcare', 'medical', 'pricing', 'united states', 'public health'],
     }
@@ -173,7 +174,7 @@ def sync_kaggle(bundle_dir, n_clinics, n_cities, n_states, n_priced):
         json.dump(meta, f, indent=2)
 
     check = subprocess.run(['kaggle', 'datasets', 'status', f'{user}/{slug}'], capture_output=True, text=True)
-    if check.returncode == 0:
+    if check.returncode == 0 and '404' not in (check.stdout + check.stderr):
         res = subprocess.run(
             ['kaggle', 'datasets', 'version', '-p', kdir, '-m', f'Sync getpept dataset ({TODAY})', '--dir-mode', 'zip'],
             capture_output=True, text=True,
@@ -258,11 +259,21 @@ def sync_zenodo(bundle_dir, n_clinics, n_cities, n_states):
 def main():
     n_clinics, n_cities, n_states, n_priced = count_clinics_and_cities()
     print(f'Loaded getpept snapshot: {n_clinics} clinics, {n_cities} cities, {n_states} states, {n_priced} priced')
+    failures = []
     with tempfile.TemporaryDirectory() as tmp:
         stage_bundle(tmp, n_clinics, n_cities, n_states, n_priced)
-        sync_huggingface(tmp)
-        sync_kaggle(tmp, n_clinics, n_cities, n_states, n_priced)
-        sync_zenodo(tmp, n_clinics, n_cities, n_states)
+        for name, fn in [
+            ('huggingface', lambda: sync_huggingface(tmp)),
+            ('kaggle', lambda: sync_kaggle(tmp, n_clinics, n_cities, n_states, n_priced)),
+            ('zenodo', lambda: sync_zenodo(tmp, n_clinics, n_cities, n_states)),
+        ]:
+            try:
+                fn()
+            except Exception as exc:
+                print(f'{name}: ERROR -> {exc}')
+                failures.append((name, str(exc)))
+    if failures:
+        raise SystemExit('One or more hub syncs failed: ' + ', '.join(n for n, _ in failures))
 
 
 if __name__ == '__main__':

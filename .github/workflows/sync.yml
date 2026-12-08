@@ -43,11 +43,12 @@ jobs:
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
         run: |
-          if [ -n "$HF_TOKEN" ] || [ -n "$KAGGLE_KEY" ]; then
-            python3 -m pip install --quiet huggingface_hub kaggle
+          if [ -n "$HF_TOKEN" ] || [ -n "$KAGGLE_KEY" ] || [ -n "$KAGGLE_API_TOKEN" ]; then
+            python3 -m pip install --quiet --upgrade huggingface_hub kaggle
           else
-            echo "No HF_TOKEN or KAGGLE_KEY configured; skipping Python hub client install."
+            echo "No HF_TOKEN or Kaggle token configured; skipping Python hub client install."
           fi
       - name: Syndicate to Hugging Face, Kaggle, and Zenodo (auto-skips unconfigured hubs)
         env:
@@ -55,6 +56,7 @@ jobs:
           HF_DATASET_REPO: ${{ secrets.HF_DATASET_REPO }}
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
           KAGGLE_DATASET_SLUG: ${{ secrets.KAGGLE_DATASET_SLUG }}
           ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
           ZENODO_CONCEPT_ID: ${{ secrets.ZENODO_CONCEPT_ID }}
