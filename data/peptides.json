@@ -1,7 +1,7 @@
 {
  "name": "getpept — Peptides named on U.S. clinic websites",
  "version": "2026.12.09",
- "generated_at": "2026-12-09T05:21:53+00:00",
+ "generated_at": "2026-12-09T06:39:32+00:00",
  "checked_date": "2026-12-09",
  "note": "getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See https://getpept.io/guides/research-use-vs-prescribed/.",
  "groups": {
@@ -9,8 +9,8 @@
   "glp1": "GLP-1 medications",
   "other": "Other compounds clinics name"
  },
- "clinic_count_total": 284,
- "clinic_count_with_peptides": 249,
+ "clinic_count_total": 288,
+ "clinic_count_with_peptides": 253,
  "peptides": [
   {
    "name": "BPC-157",
@@ -22,7 +22,7 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 155,
+   "clinic_count": 157,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
@@ -148,7 +148,9 @@
      "core-wellness-longevity-nashville-tn",
      "belcourt-aesthetics-nashville-tn",
      "care-nashville-brentwood-tn",
-     "nashville-plastic-surgery-institute-nashville-tn"
+     "nashville-plastic-surgery-institute-nashville-tn",
+     "shaw-chiropractic-medical-center-hendersonville-tn",
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
     "new-york": [
      "extension-health-new-york-ny",
@@ -240,7 +242,7 @@
    "aliases": [
     "Semorelin"
    ],
-   "clinic_count": 148,
+   "clinic_count": 150,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/sermorelin/",
    "clinics_by_city": {
@@ -358,7 +360,9 @@
      "renew-vitality-woodbury-woodbury-mn"
     ],
     "nashville": [
-     "core-wellness-longevity-nashville-tn"
+     "core-wellness-longevity-nashville-tn",
+     "shaw-chiropractic-medical-center-hendersonville-tn",
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
@@ -451,7 +455,7 @@
    "slug": "ipamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 127,
+   "clinic_count": 129,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/ipamorelin/",
    "clinics_by_city": {
@@ -562,7 +566,9 @@
     ],
     "nashville": [
      "sovereignty-beauty-wellness-nashville-tn",
-     "belcourt-aesthetics-nashville-tn"
+     "belcourt-aesthetics-nashville-tn",
+     "shaw-chiropractic-medical-center-hendersonville-tn",
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
@@ -642,7 +648,7 @@
     "CJC 1295",
     "CJC1295"
    ],
-   "clinic_count": 116,
+   "clinic_count": 117,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/cjc-1295/",
    "clinics_by_city": {
@@ -745,7 +751,8 @@
      "relive-health-minnetonka-mn"
     ],
     "nashville": [
-     "belcourt-aesthetics-nashville-tn"
+     "belcourt-aesthetics-nashville-tn",
+     "shaw-chiropractic-medical-center-hendersonville-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
@@ -822,7 +829,7 @@
     "GHK Cu",
     "GHKCu"
    ],
-   "clinic_count": 115,
+   "clinic_count": 116,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/ghk-cu/",
    "clinics_by_city": {
@@ -931,7 +938,8 @@
     "nashville": [
      "sovereignty-beauty-wellness-nashville-tn",
      "care-nashville-brentwood-tn",
-     "nashville-plastic-surgery-institute-nashville-tn"
+     "nashville-plastic-surgery-institute-nashville-tn",
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
@@ -1002,7 +1010,7 @@
     "PT141",
     "Bremelanotide"
    ],
-   "clinic_count": 98,
+   "clinic_count": 100,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/pt-141/",
    "clinics_by_city": {
@@ -1083,7 +1091,9 @@
      "renew-vitality-woodbury-woodbury-mn"
     ],
     "nashville": [
-     "care-nashville-brentwood-tn"
+     "care-nashville-brentwood-tn",
+     "shaw-chiropractic-medical-center-hendersonville-tn",
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
@@ -1153,7 +1163,7 @@
    "slug": "tesamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 91,
+   "clinic_count": 93,
    "city_count": 23,
    "page_url": "https://getpept.io/peptides/tesamorelin/",
    "clinics_by_city": {
@@ -1239,7 +1249,9 @@
     "nashville": [
      "sovereignty-beauty-wellness-nashville-tn",
      "belcourt-aesthetics-nashville-tn",
-     "nashville-plastic-surgery-institute-nashville-tn"
+     "nashville-plastic-surgery-institute-nashville-tn",
+     "shaw-chiropractic-medical-center-hendersonville-tn",
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
@@ -1304,7 +1316,7 @@
     "TB 500",
     "TB500"
    ],
-   "clinic_count": 83,
+   "clinic_count": 85,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/tb-500/",
    "clinics_by_city": {
@@ -1390,7 +1402,9 @@
     ],
     "nashville": [
      "care-nashville-brentwood-tn",
-     "nashville-plastic-surgery-institute-nashville-tn"
+     "nashville-plastic-surgery-institute-nashville-tn",
+     "shaw-chiropractic-medical-center-hendersonville-tn",
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
     "new-york": [
      "sue-decotiis-md-new-york-ny",
@@ -1443,7 +1457,7 @@
     "MOTS c",
     "MOTSc"
    ],
-   "clinic_count": 70,
+   "clinic_count": 72,
    "city_count": 23,
    "page_url": "https://getpept.io/peptides/mots-c/",
    "clinics_by_city": {
@@ -1518,7 +1532,9 @@
     "nashville": [
      "sovereignty-beauty-wellness-nashville-tn",
      "belcourt-aesthetics-nashville-tn",
-     "nashville-plastic-surgery-institute-nashville-tn"
+     "nashville-plastic-surgery-institute-nashville-tn",
+     "shaw-chiropractic-medical-center-hendersonville-tn",
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
     "new-york": [
      "sue-decotiis-md-new-york-ny",
@@ -1562,6 +1578,114 @@
      "osteopathic-center-for-healing-rockville-md",
      "tavicare-functional-medicine-clinic-chevy-chase-md",
      "glow-aesthetics-medical-center-silver-spring-md"
+    ]
+   }
+  },
+  {
+   "name": "AOD-9604",
+   "slug": "aod-9604",
+   "group": "peptide",
+   "aliases": [
+    "AOD 9604",
+    "AOD9604"
+   ],
+   "clinic_count": 52,
+   "city_count": 21,
+   "page_url": "https://getpept.io/peptides/aod-9604/",
+   "clinics_by_city": {
+    "atlanta": [
+     "dr-nicholas-jones-atlanta-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga"
+    ],
+    "austin": [
+     "victory-rejuvenate-austin-tx",
+     "p-r-life-medical-austin-tx"
+    ],
+    "baltimore": [
+     "chesapeake-express-iv-wellness-and-aesthetics-annapolis-md"
+    ],
+    "charlotte": [
+     "inshapemd-charlotte-nc"
+    ],
+    "chicago": [
+     "better-med-spa-wellness-chicago-il",
+     "refine-by-tulsi-chicago-il",
+     "transformrx-chicago-il",
+     "liposuction-and-cosmetic-surgery-institute-oakbrook-terrace-il",
+     "lively-integrated-health-chicago-il",
+     "forever-wellness-arlington-heights-il"
+    ],
+    "dallas": [
+     "just-wellness-grapevine-tx",
+     "infusalounge-integrative-functional-medicine-allen-tx",
+     "rejuvia-wellness-medical-spa-dallas-tx",
+     "hartwater-wellness-mckinney-tx",
+     "rockwall-weight-loss-rockwall-tx"
+    ],
+    "denver": [
+     "dr-jones-dc-denver-co",
+     "gleam-medical-spa-denver-co",
+     "invigorate-advanced-aesthetics-centennial-co"
+    ],
+    "detroit": [
+     "onyx-health-macomb-mi"
+    ],
+    "los-angeles": [
+     "biomd-balance-solutions-los-angeles-ca",
+     "novus-center-studio-city-ca"
+    ],
+    "miami": [
+     "alchemized-biohealing-institute-miami-fl",
+     "dynamink-health-miami-fl"
+    ],
+    "minneapolis": [
+     "hypercharge-health-edina-mn",
+     "medshape-maple-grove-mn",
+     "euverita-wellness-medical-weight-loss-wayzata-mn",
+     "drn-health-wellness-st-louis-park-mn",
+     "infinite-youth-medical-spa-minnetonka-mn"
+    ],
+    "nashville": [
+     "nashville-plastic-surgery-institute-nashville-tn",
+     "shaw-chiropractic-medical-center-hendersonville-tn",
+     "sieveking-plastic-surgery-franklin-tn"
+    ],
+    "new-york": [
+     "skinney-medspa-nyc-new-york-ny",
+     "sue-decotiis-md-new-york-ny"
+    ],
+    "palm-beach": [
+     "stay-young-health-plus-wellness-institute-palm-beach-fl"
+    ],
+    "philadelphia": [
+     "towsen-clinic-west-chester-pa",
+     "meeting-point-health-philadelphia-pa",
+     "philly-anti-aging-philadelphia-pa",
+     "healthgains-philadelphia-pa"
+    ],
+    "riverside": [
+     "gardenia-aesthetics-wellness-rancho-cucamonga-ca"
+    ],
+    "salt-lake-city": [
+     "altitude-med-spa-salt-lake-city-ut"
+    ],
+    "san-antonio": [
+     "prime-vitality-care-san-antonio-tx",
+     "advanced-aesthetics-lopez-plastic-surgery-boerne-tx",
+     "texas-low-t-san-antonio-tx"
+    ],
+    "scottsdale": [
+     "focal-point-vitality-scottsdale-az"
+    ],
+    "st-louis": [
+     "kare-chiropractic-st-peters-mo",
+     "concierge-wellness-center-o-fallon-mo"
+    ],
+    "washington": [
+     "the-gajer-practice-vienna-va",
+     "dermestetics-vienna-va",
+     "tavicare-functional-medicine-clinic-chevy-chase-md"
     ]
    }
   },
@@ -1676,112 +1800,6 @@
    }
   },
   {
-   "name": "AOD-9604",
-   "slug": "aod-9604",
-   "group": "peptide",
-   "aliases": [
-    "AOD 9604",
-    "AOD9604"
-   ],
-   "clinic_count": 50,
-   "city_count": 21,
-   "page_url": "https://getpept.io/peptides/aod-9604/",
-   "clinics_by_city": {
-    "atlanta": [
-     "dr-nicholas-jones-atlanta-ga",
-     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
-     "tidal-wave-wellness-alpharetta-ga"
-    ],
-    "austin": [
-     "victory-rejuvenate-austin-tx",
-     "p-r-life-medical-austin-tx"
-    ],
-    "baltimore": [
-     "chesapeake-express-iv-wellness-and-aesthetics-annapolis-md"
-    ],
-    "charlotte": [
-     "inshapemd-charlotte-nc"
-    ],
-    "chicago": [
-     "better-med-spa-wellness-chicago-il",
-     "refine-by-tulsi-chicago-il",
-     "transformrx-chicago-il",
-     "liposuction-and-cosmetic-surgery-institute-oakbrook-terrace-il",
-     "lively-integrated-health-chicago-il",
-     "forever-wellness-arlington-heights-il"
-    ],
-    "dallas": [
-     "just-wellness-grapevine-tx",
-     "infusalounge-integrative-functional-medicine-allen-tx",
-     "rejuvia-wellness-medical-spa-dallas-tx",
-     "hartwater-wellness-mckinney-tx",
-     "rockwall-weight-loss-rockwall-tx"
-    ],
-    "denver": [
-     "dr-jones-dc-denver-co",
-     "gleam-medical-spa-denver-co",
-     "invigorate-advanced-aesthetics-centennial-co"
-    ],
-    "detroit": [
-     "onyx-health-macomb-mi"
-    ],
-    "los-angeles": [
-     "biomd-balance-solutions-los-angeles-ca",
-     "novus-center-studio-city-ca"
-    ],
-    "miami": [
-     "alchemized-biohealing-institute-miami-fl",
-     "dynamink-health-miami-fl"
-    ],
-    "minneapolis": [
-     "hypercharge-health-edina-mn",
-     "medshape-maple-grove-mn",
-     "euverita-wellness-medical-weight-loss-wayzata-mn",
-     "drn-health-wellness-st-louis-park-mn",
-     "infinite-youth-medical-spa-minnetonka-mn"
-    ],
-    "nashville": [
-     "nashville-plastic-surgery-institute-nashville-tn"
-    ],
-    "new-york": [
-     "skinney-medspa-nyc-new-york-ny",
-     "sue-decotiis-md-new-york-ny"
-    ],
-    "palm-beach": [
-     "stay-young-health-plus-wellness-institute-palm-beach-fl"
-    ],
-    "philadelphia": [
-     "towsen-clinic-west-chester-pa",
-     "meeting-point-health-philadelphia-pa",
-     "philly-anti-aging-philadelphia-pa",
-     "healthgains-philadelphia-pa"
-    ],
-    "riverside": [
-     "gardenia-aesthetics-wellness-rancho-cucamonga-ca"
-    ],
-    "salt-lake-city": [
-     "altitude-med-spa-salt-lake-city-ut"
-    ],
-    "san-antonio": [
-     "prime-vitality-care-san-antonio-tx",
-     "advanced-aesthetics-lopez-plastic-surgery-boerne-tx",
-     "texas-low-t-san-antonio-tx"
-    ],
-    "scottsdale": [
-     "focal-point-vitality-scottsdale-az"
-    ],
-    "st-louis": [
-     "kare-chiropractic-st-peters-mo",
-     "concierge-wellness-center-o-fallon-mo"
-    ],
-    "washington": [
-     "the-gajer-practice-vienna-va",
-     "dermestetics-vienna-va",
-     "tavicare-functional-medicine-clinic-chevy-chase-md"
-    ]
-   }
-  },
-  {
    "name": "selank",
    "slug": "selank",
    "group": "peptide",
@@ -1789,8 +1807,8 @@
     "N-Acetyl Selank Amidate",
     "N-Acetyl Selank"
    ],
-   "clinic_count": 47,
-   "city_count": 17,
+   "clinic_count": 49,
+   "city_count": 18,
    "page_url": "https://getpept.io/peptides/selank/",
    "clinics_by_city": {
     "atlanta": [
@@ -1841,6 +1859,10 @@
     "minneapolis": [
      "euverita-wellness-medical-weight-loss-wayzata-mn"
     ],
+    "nashville": [
+     "shaw-chiropractic-medical-center-hendersonville-tn",
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
+    ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
      "sue-decotiis-md-new-york-ny",
@@ -1884,8 +1906,8 @@
     "N-Acetyl Semax Amidate",
     "N-Acetyl Semax"
    ],
-   "clinic_count": 47,
-   "city_count": 17,
+   "clinic_count": 49,
+   "city_count": 18,
    "page_url": "https://getpept.io/peptides/semax/",
    "clinics_by_city": {
     "atlanta": [
@@ -1935,6 +1957,10 @@
     "minneapolis": [
      "euverita-wellness-medical-weight-loss-wayzata-mn"
     ],
+    "nashville": [
+     "shaw-chiropractic-medical-center-hendersonville-tn",
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
+    ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
      "sue-decotiis-md-new-york-ny",
@@ -1979,7 +2005,7 @@
     "Epithalon",
     "Epithalamin"
    ],
-   "clinic_count": 45,
+   "clinic_count": 46,
    "city_count": 19,
    "page_url": "https://getpept.io/peptides/epitalon/",
    "clinics_by_city": {
@@ -2023,7 +2049,8 @@
      "relive-health-minnetonka-mn"
     ],
     "nashville": [
-     "sovereignty-beauty-wellness-nashville-tn"
+     "sovereignty-beauty-wellness-nashville-tn",
+     "shaw-chiropractic-medical-center-hendersonville-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
@@ -2167,7 +2194,7 @@
    "slug": "kpv",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 38,
+   "clinic_count": 39,
    "city_count": 18,
    "page_url": "https://getpept.io/peptides/kpv/",
    "clinics_by_city": {
@@ -2216,7 +2243,8 @@
     ],
     "nashville": [
      "care-nashville-brentwood-tn",
-     "nashville-plastic-surgery-institute-nashville-tn"
+     "nashville-plastic-surgery-institute-nashville-tn",
+     "shaw-chiropractic-medical-center-hendersonville-tn"
     ],
     "new-york": [
      "sue-decotiis-md-new-york-ny",
@@ -2316,8 +2344,8 @@
     "Kisspeptin-10",
     "Kisspeptin 10"
    ],
-   "clinic_count": 17,
-   "city_count": 12,
+   "clinic_count": 18,
+   "city_count": 13,
    "page_url": "https://getpept.io/peptides/kisspeptin/",
    "clinics_by_city": {
     "atlanta": [
@@ -2348,6 +2376,9 @@
     "minneapolis": [
      "infinite-youth-medical-spa-minnetonka-mn"
     ],
+    "nashville": [
+     "shaw-chiropractic-medical-center-hendersonville-tn"
+    ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
      "sue-decotiis-md-new-york-ny"
@@ -2368,8 +2399,8 @@
    "slug": "oxytocin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 16,
-   "city_count": 12,
+   "clinic_count": 17,
+   "city_count": 13,
    "page_url": "https://getpept.io/peptides/oxytocin/",
    "clinics_by_city": {
     "atlanta": [
@@ -2400,6 +2431,9 @@
     "minneapolis": [
      "infinite-youth-medical-spa-minnetonka-mn"
     ],
+    "nashville": [
+     "shaw-chiropractic-medical-center-hendersonville-tn"
+    ],
     "orlando": [
      "dr-kalidas-orlando-fl"
     ],
@@ -2423,8 +2457,8 @@
     "SS31",
     "Elamipretide"
    ],
-   "clinic_count": 14,
-   "city_count": 9,
+   "clinic_count": 15,
+   "city_count": 10,
    "page_url": "https://getpept.io/peptides/ss-31/",
    "clinics_by_city": {
     "atlanta": [
@@ -2442,6 +2476,9 @@
     ],
     "houston": [
      "aevum-restorative-houston-tx"
+    ],
+    "nashville": [
+     "shaw-chiropractic-medical-center-hendersonville-tn"
     ],
     "new-york": [
      "michael-aziz-md-and-associates-new-york-ny"
@@ -2553,10 +2590,13 @@
    "slug": "hexarelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 6,
-   "city_count": 4,
+   "clinic_count": 7,
+   "city_count": 5,
    "page_url": "https://getpept.io/peptides/hexarelin/",
    "clinics_by_city": {
+    "nashville": [
+     "shaw-chiropractic-medical-center-hendersonville-tn"
+    ],
     "new-york": [
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny"
@@ -2584,8 +2624,8 @@
     "IGF-1-LR3",
     "Long R3 IGF-1"
    ],
-   "clinic_count": 5,
-   "city_count": 4,
+   "clinic_count": 6,
+   "city_count": 5,
    "page_url": "https://getpept.io/peptides/igf-1-lr3/",
    "clinics_by_city": {
     "chicago": [
@@ -2593,6 +2633,9 @@
     ],
     "denver": [
      "invigorate-advanced-aesthetics-centennial-co"
+    ],
+    "nashville": [
+     "shaw-chiropractic-medical-center-hendersonville-tn"
     ],
     "scottsdale": [
      "focal-point-vitality-scottsdale-az"
@@ -2818,7 +2861,7 @@
     "Wegovy",
     "Rybelsus"
    ],
-   "clinic_count": 182,
+   "clinic_count": 185,
    "city_count": 27,
    "page_url": "https://getpept.io/peptides/semaglutide/",
    "clinics_by_city": {
@@ -2959,7 +3002,10 @@
     ],
     "nashville": [
      "belcourt-aesthetics-nashville-tn",
-     "care-nashville-brentwood-tn"
+     "care-nashville-brentwood-tn",
+     "outreach-wellness-murfreesboro-tn",
+     "shaw-chiropractic-medical-center-hendersonville-tn",
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
@@ -3068,7 +3114,7 @@
     "Mounjaro",
     "Zepbound"
    ],
-   "clinic_count": 176,
+   "clinic_count": 180,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/tirzepatide/",
    "clinics_by_city": {
@@ -3208,7 +3254,11 @@
      "sovereignty-beauty-wellness-nashville-tn",
      "core-wellness-longevity-nashville-tn",
      "belcourt-aesthetics-nashville-tn",
-     "care-nashville-brentwood-tn"
+     "care-nashville-brentwood-tn",
+     "outreach-wellness-murfreesboro-tn",
+     "shaw-chiropractic-medical-center-hendersonville-tn",
+     "sieveking-plastic-surgery-franklin-tn",
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
@@ -3354,6 +3404,30 @@
    }
   },
   {
+   "name": "5-Amino-1MQ",
+   "slug": "5-amino-1mq",
+   "group": "other",
+   "aliases": [
+    "5 Amino 1MQ",
+    "5-Amino 1MQ",
+    "5-Amino-1-MQ"
+   ],
+   "clinic_count": 3,
+   "city_count": 3,
+   "page_url": null,
+   "clinics_by_city": {
+    "atlanta": [
+     "tidal-wave-wellness-alpharetta-ga"
+    ],
+    "nashville": [
+     "shaw-chiropractic-medical-center-hendersonville-tn"
+    ],
+    "washington": [
+     "dermestetics-vienna-va"
+    ]
+   }
+  },
+  {
    "name": "retatrutide",
    "slug": "retatrutide",
    "group": "other",
@@ -3374,23 +3448,16 @@
    }
   },
   {
-   "name": "5-Amino-1MQ",
-   "slug": "5-amino-1mq",
+   "name": "cagrilintide",
+   "slug": "cagrilintide",
    "group": "other",
-   "aliases": [
-    "5 Amino 1MQ",
-    "5-Amino 1MQ",
-    "5-Amino-1-MQ"
-   ],
-   "clinic_count": 2,
-   "city_count": 2,
+   "aliases": [],
+   "clinic_count": 1,
+   "city_count": 1,
    "page_url": null,
    "clinics_by_city": {
-    "atlanta": [
-     "tidal-wave-wellness-alpharetta-ga"
-    ],
-    "washington": [
-     "dermestetics-vienna-va"
+    "nashville": [
+     "shaw-chiropractic-medical-center-hendersonville-tn"
     ]
    }
   }
