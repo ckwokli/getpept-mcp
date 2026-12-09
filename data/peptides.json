@@ -39,8 +39,8 @@
      "victory-rejuvenate-austin-tx",
      "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
      "gonstead-chiropractic-wellness-atx-austin-tx",
-     "skin-by-deep-roots-cedar-park-tx",
      "p-r-life-medical-austin-tx",
+     "skin-by-deep-roots-cedar-park-tx",
      "forever-glow-aesthetics-wellness-leander-tx"
     ],
     "baltimore": [
@@ -53,8 +53,8 @@
      "renew-vitality-annapolis-annapolis-md"
     ],
     "boston": [
-     "renew-iv-therapy-and-wellness-andover-ma-andover-ma",
-     "neem-medical-spa-winchester-ma"
+     "neem-medical-spa-winchester-ma",
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma"
     ],
     "charlotte": [
      "omni-medspa-huntersville-nc",
@@ -109,10 +109,10 @@
     "denver": [
      "invigorate-advanced-aesthetics-centennial-co",
      "juventas-wellness-denver-co",
+     "original-glam-denver-co",
      "restorative-health-of-colorado-golden-co",
      "gleam-medical-spa-denver-co",
      "dr-jones-dc-denver-co",
-     "original-glam-denver-co",
      "r2-medical-clinic-castle-rock-co"
     ],
     "detroit": [
@@ -124,8 +124,8 @@
     ],
     "houston": [
      "aevum-restorative-houston-tx",
-     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx",
-     "ricardo-m-bonnor-md-facs-houston-tx"
+     "ricardo-m-bonnor-md-facs-houston-tx",
+     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx"
     ],
     "los-angeles": [
      "radiant-sun-medical-irvine-ca",
@@ -141,17 +141,17 @@
     ],
     "miami": [
      "florida-men-s-health-center-fort-lauderdale-fl",
+     "south-florida-face-and-body-miami-beach-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "amma-aesthetics-miami-fl",
+     "amado-clinic-doral-fl",
      "apollo-wellness-coral-gables-fl",
+     "aviva-medical-spa-miami-fl",
      "vitaflow-longevity-miami-beach-fl",
+     "dynamink-health-miami-fl",
      "apprize-medical-llc-miami-beach-fl",
      "alchemized-biohealing-institute-miami-fl",
-     "amado-clinic-doral-fl",
-     "aviva-medical-spa-miami-fl",
      "demigod-health-and-wellness-fort-lauderdale-fl",
-     "dynamink-health-miami-fl",
-     "south-florida-face-and-body-miami-beach-fl",
      "strong-health-miami-miami-fl"
     ],
     "minneapolis": [
@@ -167,14 +167,14 @@
     "nashville": [
      "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
      "nashville-plastic-surgery-institute-nashville-tn",
-     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "care-nashville-brentwood-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
      "relive-health-nashville-tn",
      "radiant-health-wellness-murfreesboro-tn",
+     "belcourt-aesthetics-nashville-tn",
      "core-wellness-longevity-nashville-tn",
-     "aps-aesthetics-and-wellness-medical-spa-franklin-tn",
-     "belcourt-aesthetics-nashville-tn"
+     "aps-aesthetics-and-wellness-medical-spa-franklin-tn"
     ],
     "new-york": [
      "goalbmi-wellness-brooklyn-ny",
@@ -183,18 +183,18 @@
      "soho-men-s-health-new-york-ny",
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
-     "erectile-dysfunction-center-of-nyc-new-york-ny",
      "labiaplasty-vaginal-surgery-nyc-new-york-ny",
+     "erectile-dysfunction-center-of-nyc-new-york-ny",
+     "prefusion-health-new-york-ny",
      "shore-parkway-wellness-brooklyn-brooklyn-ny",
      "hrt-center-aberdeen-nj",
-     "manhattan-primary-care-new-york-ny",
-     "prefusion-health-new-york-ny"
+     "manhattan-primary-care-new-york-ny"
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl",
+     "you-just-better-medspa-orlando-fl",
      "dr-kalidas-orlando-fl",
-     "choiceone-medspa-orlando-orlando-fl",
-     "you-just-better-medspa-orlando-fl"
+     "choiceone-medspa-orlando-orlando-fl"
     ],
     "palm-beach": [
      "stay-young-health-plus-wellness-institute-palm-beach-fl",
@@ -298,8 +298,8 @@
      "atriawell-austin-tx",
      "victory-rejuvenate-austin-tx",
      "gonstead-chiropractic-wellness-atx-austin-tx",
-     "p-r-life-medical-austin-tx",
      "austin-preferred-integrative-medicine-austin-tx",
+     "p-r-life-medical-austin-tx",
      "forever-glow-aesthetics-wellness-leander-tx",
      "regenhealth-wellness-austin-tx"
     ],
@@ -314,8 +314,8 @@
      "reflections-health-and-wellness-bel-air-md"
     ],
     "boston": [
-     "renew-iv-therapy-and-wellness-andover-ma-andover-ma",
-     "neem-medical-spa-winchester-ma"
+     "neem-medical-spa-winchester-ma",
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma"
     ],
     "boulder": [
      "onus-iv-plus-longevity-boulder-boulder-co"
@@ -368,10 +368,10 @@
     "denver": [
      "onus-iv-plus-longevity-denver-co",
      "invigorate-advanced-aesthetics-centennial-co",
+     "original-glam-denver-co",
      "restorative-health-of-colorado-golden-co",
      "apex-hormone-health-parker-co",
      "dr-jones-dc-denver-co",
-     "original-glam-denver-co",
      "r2-medical-clinic-castle-rock-co"
     ],
     "detroit": [
@@ -396,6 +396,7 @@
     ],
     "miami": [
      "florida-men-s-health-center-fort-lauderdale-fl",
+     "south-florida-face-and-body-miami-beach-fl",
      "nexsis-biohealth-miami-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "amma-aesthetics-miami-fl",
@@ -404,8 +405,7 @@
      "vitaflow-longevity-miami-beach-fl",
      "apprize-medical-llc-miami-beach-fl",
      "alchemized-biohealing-institute-miami-fl",
-     "demigod-health-and-wellness-fort-lauderdale-fl",
-     "south-florida-face-and-body-miami-beach-fl"
+     "demigod-health-and-wellness-fort-lauderdale-fl"
     ],
     "minneapolis": [
      "remedy-medical-aesthetics-wellness-maple-grove-mn",
@@ -434,16 +434,16 @@
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
      "erectile-dysfunction-center-of-nyc-new-york-ny",
+     "prefusion-health-new-york-ny",
      "shore-parkway-wellness-brooklyn-brooklyn-ny",
      "atlas-men-s-health-clinic-new-york-ny",
      "port-md-wellness-center-east-islip-ny",
-     "hrt-center-aberdeen-nj",
-     "prefusion-health-new-york-ny"
+     "hrt-center-aberdeen-nj"
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl",
-     "choiceone-medspa-orlando-orlando-fl",
-     "you-just-better-medspa-orlando-fl"
+     "you-just-better-medspa-orlando-fl",
+     "choiceone-medspa-orlando-orlando-fl"
     ],
     "palm-beach": [
      "stay-young-health-plus-wellness-institute-palm-beach-fl"
@@ -542,10 +542,10 @@
     "atlanta": [
      "vital-living-healthcare-atlanta-ga",
      "dr-nicholas-jones-atlanta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga",
      "bubolo-medical-acworth-ga",
      "sculpt-zone-alpharetta-georgia-alpharetta-ga",
-     "tidal-wave-wellness-alpharetta-ga",
-     "windward-healthcare-aesthetics-alpharetta-ga"
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -554,9 +554,9 @@
      "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
      "blur-med-spa-austin-tx",
      "gonstead-chiropractic-wellness-atx-austin-tx",
-     "skin-by-deep-roots-cedar-park-tx",
-     "p-r-life-medical-austin-tx",
      "austin-preferred-integrative-medicine-austin-tx",
+     "p-r-life-medical-austin-tx",
+     "skin-by-deep-roots-cedar-park-tx",
      "forever-glow-aesthetics-wellness-leander-tx"
     ],
     "baltimore": [
@@ -613,10 +613,10 @@
     "denver": [
      "invigorate-advanced-aesthetics-centennial-co",
      "juventas-wellness-denver-co",
+     "original-glam-denver-co",
      "restorative-health-of-colorado-golden-co",
      "gleam-medical-spa-denver-co",
      "dr-jones-dc-denver-co",
-     "original-glam-denver-co",
      "r2-medical-clinic-castle-rock-co"
     ],
     "detroit": [
@@ -625,8 +625,8 @@
     ],
     "houston": [
      "aevum-restorative-houston-tx",
-     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx",
-     "ricardo-m-bonnor-md-facs-houston-tx"
+     "ricardo-m-bonnor-md-facs-houston-tx",
+     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx"
     ],
     "los-angeles": [
      "radiant-sun-medical-irvine-ca",
@@ -637,17 +637,17 @@
      "touch-of-vitality-los-angeles-ca"
     ],
     "miami": [
+     "south-florida-face-and-body-miami-beach-fl",
      "nexsis-biohealth-miami-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "amma-aesthetics-miami-fl",
+     "amado-clinic-doral-fl",
      "apollo-wellness-coral-gables-fl",
      "vitaflow-longevity-miami-beach-fl",
+     "dynamink-health-miami-fl",
      "apprize-medical-llc-miami-beach-fl",
      "alchemized-biohealing-institute-miami-fl",
-     "amado-clinic-doral-fl",
      "demigod-health-and-wellness-fort-lauderdale-fl",
-     "dynamink-health-miami-fl",
-     "south-florida-face-and-body-miami-beach-fl",
      "strong-health-miami-miami-fl"
     ],
     "minneapolis": [
@@ -665,8 +665,8 @@
      "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
      "relive-health-nashville-tn",
-     "aps-aesthetics-and-wellness-medical-spa-franklin-tn",
-     "belcourt-aesthetics-nashville-tn"
+     "belcourt-aesthetics-nashville-tn",
+     "aps-aesthetics-and-wellness-medical-spa-franklin-tn"
     ],
     "new-york": [
      "goalbmi-wellness-brooklyn-ny",
@@ -675,13 +675,13 @@
      "soho-men-s-health-new-york-ny",
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
-     "erectile-dysfunction-center-of-nyc-new-york-ny",
      "labiaplasty-vaginal-surgery-nyc-new-york-ny",
+     "erectile-dysfunction-center-of-nyc-new-york-ny",
+     "prefusion-health-new-york-ny",
      "shore-parkway-wellness-brooklyn-brooklyn-ny",
      "port-md-wellness-center-east-islip-ny",
      "hrt-center-aberdeen-nj",
-     "manhattan-primary-care-new-york-ny",
-     "prefusion-health-new-york-ny"
+     "manhattan-primary-care-new-york-ny"
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl",
@@ -768,11 +768,11 @@
    "clinics_by_city": {
     "atlanta": [
      "dr-nicholas-jones-atlanta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga",
      "bubolo-medical-acworth-ga",
      "sculpt-zone-alpharetta-georgia-alpharetta-ga",
      "thrive-alpharetta-alpharetta-ga",
-     "tidal-wave-wellness-alpharetta-ga",
-     "windward-healthcare-aesthetics-alpharetta-ga"
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -853,8 +853,8 @@
     ],
     "houston": [
      "aevum-restorative-houston-tx",
-     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx",
-     "ricardo-m-bonnor-md-facs-houston-tx"
+     "ricardo-m-bonnor-md-facs-houston-tx",
+     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx"
     ],
     "los-angeles": [
      "honemd-torrance-ca",
@@ -868,13 +868,13 @@
      "ortali-wellness-los-angeles-ca"
     ],
     "miami": [
+     "south-florida-face-and-body-miami-beach-fl",
      "amma-aesthetics-miami-fl",
-     "apollo-wellness-coral-gables-fl",
-     "alchemized-biohealing-institute-miami-fl",
      "amado-clinic-doral-fl",
+     "apollo-wellness-coral-gables-fl",
      "aviva-medical-spa-miami-fl",
      "dynamink-health-miami-fl",
-     "south-florida-face-and-body-miami-beach-fl"
+     "alchemized-biohealing-institute-miami-fl"
     ],
     "minneapolis": [
      "hypercharge-health-edina-mn",
@@ -888,8 +888,8 @@
      "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
      "sovereignty-beauty-wellness-nashville-tn",
      "nashville-plastic-surgery-institute-nashville-tn",
-     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "care-nashville-brentwood-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "relive-health-nashville-tn",
      "radiant-health-wellness-murfreesboro-tn"
     ],
@@ -903,9 +903,9 @@
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl",
+     "you-just-better-medspa-orlando-fl",
      "dr-kalidas-orlando-fl",
-     "choiceone-medspa-orlando-orlando-fl",
-     "you-just-better-medspa-orlando-fl"
+     "choiceone-medspa-orlando-orlando-fl"
     ],
     "palm-beach": [
      "regenortho-palm-beach-fl"
@@ -986,10 +986,10 @@
     "atlanta": [
      "vital-living-healthcare-atlanta-ga",
      "dr-nicholas-jones-atlanta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga",
      "bubolo-medical-acworth-ga",
      "sculpt-zone-alpharetta-georgia-alpharetta-ga",
-     "tidal-wave-wellness-alpharetta-ga",
-     "windward-healthcare-aesthetics-alpharetta-ga"
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -1007,8 +1007,8 @@
      "pure360-spa-and-aesthetics-westminster-md"
     ],
     "boston": [
-     "renew-iv-therapy-and-wellness-andover-ma-andover-ma",
-     "neem-medical-spa-winchester-ma"
+     "neem-medical-spa-winchester-ma",
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma"
     ],
     "charlotte": [
      "inshapemd-charlotte-nc",
@@ -1062,8 +1062,8 @@
     ],
     "houston": [
      "aevum-restorative-houston-tx",
-     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx",
-     "ricardo-m-bonnor-md-facs-houston-tx"
+     "ricardo-m-bonnor-md-facs-houston-tx",
+     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx"
     ],
     "los-angeles": [
      "radiant-sun-medical-irvine-ca",
@@ -1074,17 +1074,17 @@
      "touch-of-vitality-los-angeles-ca"
     ],
     "miami": [
+     "south-florida-face-and-body-miami-beach-fl",
      "nexsis-biohealth-miami-fl",
      "rewind-anti-aging-of-miami-miami-fl",
+     "amado-clinic-doral-fl",
      "apollo-wellness-coral-gables-fl",
+     "aviva-medical-spa-miami-fl",
      "vitaflow-longevity-miami-beach-fl",
+     "dynamink-health-miami-fl",
      "apprize-medical-llc-miami-beach-fl",
      "alchemized-biohealing-institute-miami-fl",
-     "amado-clinic-doral-fl",
-     "aviva-medical-spa-miami-fl",
      "demigod-health-and-wellness-fort-lauderdale-fl",
-     "dynamink-health-miami-fl",
-     "south-florida-face-and-body-miami-beach-fl",
      "strong-health-miami-miami-fl"
     ],
     "minneapolis": [
@@ -1101,8 +1101,8 @@
      "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
      "relive-health-nashville-tn",
-     "aps-aesthetics-and-wellness-medical-spa-franklin-tn",
-     "belcourt-aesthetics-nashville-tn"
+     "belcourt-aesthetics-nashville-tn",
+     "aps-aesthetics-and-wellness-medical-spa-franklin-tn"
     ],
     "new-york": [
      "goalbmi-wellness-brooklyn-ny",
@@ -1112,9 +1112,9 @@
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
      "erectile-dysfunction-center-of-nyc-new-york-ny",
+     "prefusion-health-new-york-ny",
      "hrt-center-aberdeen-nj",
-     "manhattan-primary-care-new-york-ny",
-     "prefusion-health-new-york-ny"
+     "manhattan-primary-care-new-york-ny"
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl"
@@ -1200,10 +1200,10 @@
      "vital-living-healthcare-atlanta-ga",
      "gameday-men-s-health-buckhead-atlanta-ga",
      "dr-nicholas-jones-atlanta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga",
      "sculpt-zone-alpharetta-georgia-alpharetta-ga",
      "thrive-alpharetta-alpharetta-ga",
-     "tidal-wave-wellness-alpharetta-ga",
-     "windward-healthcare-aesthetics-alpharetta-ga"
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -1390,11 +1390,11 @@
    "clinics_by_city": {
     "atlanta": [
      "dr-nicholas-jones-atlanta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga",
      "bubolo-medical-acworth-ga",
      "sculpt-zone-alpharetta-georgia-alpharetta-ga",
      "thrive-alpharetta-alpharetta-ga",
-     "tidal-wave-wellness-alpharetta-ga",
-     "windward-healthcare-aesthetics-alpharetta-ga"
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -1443,10 +1443,10 @@
     "denver": [
      "invigorate-advanced-aesthetics-centennial-co",
      "redbud-medical-spa-denver-co",
-     "gleam-medical-spa-denver-co",
-     "castle-rock-regenerative-healthcare-castle-rock-co",
-     "dr-jones-dc-denver-co",
      "original-glam-denver-co",
+     "castle-rock-regenerative-healthcare-castle-rock-co",
+     "gleam-medical-spa-denver-co",
+     "dr-jones-dc-denver-co",
      "r2-medical-clinic-castle-rock-co"
     ],
     "detroit": [
@@ -1456,23 +1456,23 @@
     ],
     "houston": [
      "aevum-restorative-houston-tx",
-     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx",
-     "ricardo-m-bonnor-md-facs-houston-tx"
+     "ricardo-m-bonnor-md-facs-houston-tx",
+     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx"
     ],
     "los-angeles": [
      "beauty-body-by-flora-woodland-hills-ca",
      "biomd-balance-solutions-los-angeles-ca"
     ],
     "miami": [
+     "south-florida-face-and-body-miami-beach-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "amma-aesthetics-miami-fl",
+     "amado-clinic-doral-fl",
      "apollo-wellness-coral-gables-fl",
      "vitaflow-longevity-miami-beach-fl",
-     "apprize-medical-llc-miami-beach-fl",
-     "amado-clinic-doral-fl",
-     "demigod-health-and-wellness-fort-lauderdale-fl",
      "dynamink-health-miami-fl",
-     "south-florida-face-and-body-miami-beach-fl",
+     "apprize-medical-llc-miami-beach-fl",
+     "demigod-health-and-wellness-fort-lauderdale-fl",
      "strong-health-miami-miami-fl"
     ],
     "minneapolis": [
@@ -1496,14 +1496,14 @@
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
      "erectile-dysfunction-center-of-nyc-new-york-ny",
+     "prefusion-health-new-york-ny",
      "shore-parkway-wellness-brooklyn-brooklyn-ny",
-     "atlas-men-s-health-clinic-new-york-ny",
-     "prefusion-health-new-york-ny"
+     "atlas-men-s-health-clinic-new-york-ny"
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl",
-     "choiceone-medspa-orlando-orlando-fl",
-     "you-just-better-medspa-orlando-fl"
+     "you-just-better-medspa-orlando-fl",
+     "choiceone-medspa-orlando-orlando-fl"
     ],
     "palm-beach": [
      "stay-young-health-plus-wellness-institute-palm-beach-fl",
@@ -1566,16 +1566,16 @@
    "clinics_by_city": {
     "atlanta": [
      "dr-nicholas-jones-atlanta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga",
      "bubolo-medical-acworth-ga",
      "sculpt-zone-alpharetta-georgia-alpharetta-ga",
-     "tidal-wave-wellness-alpharetta-ga",
-     "windward-healthcare-aesthetics-alpharetta-ga"
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
      "gonstead-chiropractic-wellness-atx-austin-tx",
-     "skin-by-deep-roots-cedar-park-tx",
      "p-r-life-medical-austin-tx",
+     "skin-by-deep-roots-cedar-park-tx",
      "forever-glow-aesthetics-wellness-leander-tx"
     ],
     "baltimore": [
@@ -1644,14 +1644,14 @@
     ],
     "miami": [
      "florida-men-s-health-center-fort-lauderdale-fl",
+     "south-florida-face-and-body-miami-beach-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "amma-aesthetics-miami-fl",
+     "amado-clinic-doral-fl",
      "vitaflow-longevity-miami-beach-fl",
+     "dynamink-health-miami-fl",
      "apprize-medical-llc-miami-beach-fl",
      "alchemized-biohealing-institute-miami-fl",
-     "amado-clinic-doral-fl",
-     "dynamink-health-miami-fl",
-     "south-florida-face-and-body-miami-beach-fl",
      "strong-health-miami-miami-fl"
     ],
     "minneapolis": [
@@ -1661,8 +1661,8 @@
     "nashville": [
      "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
      "nashville-plastic-surgery-institute-nashville-tn",
-     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "care-nashville-brentwood-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
      "relive-health-nashville-tn",
      "radiant-health-wellness-murfreesboro-tn"
@@ -1671,14 +1671,14 @@
      "goalbmi-wellness-brooklyn-ny",
      "dr-alexander-golberg-md-do-functional-aesthetic-medicine-new-york-ny",
      "sue-decotiis-md-new-york-ny",
+     "prefusion-health-new-york-ny",
      "shore-parkway-wellness-brooklyn-brooklyn-ny",
-     "manhattan-primary-care-new-york-ny",
-     "prefusion-health-new-york-ny"
+     "manhattan-primary-care-new-york-ny"
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl",
-     "choiceone-medspa-orlando-orlando-fl",
-     "you-just-better-medspa-orlando-fl"
+     "you-just-better-medspa-orlando-fl",
+     "choiceone-medspa-orlando-orlando-fl"
     ],
     "palm-beach": [
      "regenortho-palm-beach-fl"
@@ -1743,10 +1743,10 @@
    "clinics_by_city": {
     "atlanta": [
      "dr-nicholas-jones-atlanta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga",
      "bubolo-medical-acworth-ga",
      "sculpt-zone-alpharetta-georgia-alpharetta-ga",
-     "tidal-wave-wellness-alpharetta-ga",
-     "windward-healthcare-aesthetics-alpharetta-ga"
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -1787,10 +1787,10 @@
     "denver": [
      "invigorate-advanced-aesthetics-centennial-co",
      "juventas-wellness-denver-co",
+     "original-glam-denver-co",
      "restorative-health-of-colorado-golden-co",
      "gleam-medical-spa-denver-co",
-     "revive-md-greenwood-village-co",
-     "original-glam-denver-co"
+     "revive-md-greenwood-village-co"
     ],
     "detroit": [
      "elevate-health-grosse-pointe-mi"
@@ -1806,10 +1806,10 @@
     "miami": [
      "rewind-anti-aging-of-miami-miami-fl",
      "amma-aesthetics-miami-fl",
-     "vitaflow-longevity-miami-beach-fl",
-     "alchemized-biohealing-institute-miami-fl",
      "amado-clinic-doral-fl",
-     "dynamink-health-miami-fl"
+     "vitaflow-longevity-miami-beach-fl",
+     "dynamink-health-miami-fl",
+     "alchemized-biohealing-institute-miami-fl"
     ],
     "minneapolis": [
      "beautox-bar-white-bear-lake-mn",
@@ -1933,10 +1933,10 @@
      "novus-center-studio-city-ca"
     ],
     "miami": [
-     "alchemized-biohealing-institute-miami-fl",
-     "demigod-health-and-wellness-fort-lauderdale-fl",
+     "south-florida-face-and-body-miami-beach-fl",
      "dynamink-health-miami-fl",
-     "south-florida-face-and-body-miami-beach-fl"
+     "alchemized-biohealing-institute-miami-fl",
+     "demigod-health-and-wellness-fort-lauderdale-fl"
     ],
     "minneapolis": [
      "hypercharge-health-edina-mn",
@@ -2011,9 +2011,9 @@
    "clinics_by_city": {
     "atlanta": [
      "dr-nicholas-jones-atlanta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga",
      "sculpt-zone-alpharetta-georgia-alpharetta-ga",
-     "tidal-wave-wellness-alpharetta-ga",
-     "windward-healthcare-aesthetics-alpharetta-ga"
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -2057,16 +2057,16 @@
      "novus-center-studio-city-ca"
     ],
     "miami": [
-     "vitaflow-longevity-miami-beach-fl",
-     "south-florida-face-and-body-miami-beach-fl"
+     "south-florida-face-and-body-miami-beach-fl",
+     "vitaflow-longevity-miami-beach-fl"
     ],
     "minneapolis": [
      "beautox-bar-white-bear-lake-mn",
      "relive-health-minnetonka-mn"
     ],
     "nashville": [
-     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "care-nashville-brentwood-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "relive-health-nashville-tn"
     ],
     "new-york": [
@@ -2132,9 +2132,9 @@
    "clinics_by_city": {
     "atlanta": [
      "dr-nicholas-jones-atlanta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga",
      "sculpt-zone-alpharetta-georgia-alpharetta-ga",
-     "tidal-wave-wellness-alpharetta-ga",
-     "windward-healthcare-aesthetics-alpharetta-ga"
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -2172,8 +2172,8 @@
     ],
     "miami": [
      "vitaflow-longevity-miami-beach-fl",
-     "alchemized-biohealing-institute-miami-fl",
-     "dynamink-health-miami-fl"
+     "dynamink-health-miami-fl",
+     "alchemized-biohealing-institute-miami-fl"
     ],
     "minneapolis": [
      "infinite-youth-medical-spa-minnetonka-mn",
@@ -2252,9 +2252,9 @@
     "atlanta": [
      "vital-living-healthcare-atlanta-ga",
      "dr-nicholas-jones-atlanta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga",
      "sculpt-zone-alpharetta-georgia-alpharetta-ga",
-     "tidal-wave-wellness-alpharetta-ga",
-     "windward-healthcare-aesthetics-alpharetta-ga"
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -2284,10 +2284,10 @@
     ],
     "denver": [
      "juventas-wellness-denver-co",
+     "original-glam-denver-co",
      "restorative-health-of-colorado-golden-co",
      "gleam-medical-spa-denver-co",
-     "dr-jones-dc-denver-co",
-     "original-glam-denver-co"
+     "dr-jones-dc-denver-co"
     ],
     "houston": [
      "aevum-restorative-houston-tx"
@@ -2367,9 +2367,9 @@
     "atlanta": [
      "vital-living-healthcare-atlanta-ga",
      "dr-nicholas-jones-atlanta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga",
      "sculpt-zone-alpharetta-georgia-alpharetta-ga",
-     "tidal-wave-wellness-alpharetta-ga",
-     "windward-healthcare-aesthetics-alpharetta-ga"
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "austin": [
      "saving-face-austin-tx",
@@ -2400,9 +2400,9 @@
     ],
     "denver": [
      "juventas-wellness-denver-co",
+     "original-glam-denver-co",
      "restorative-health-of-colorado-golden-co",
-     "gleam-medical-spa-denver-co",
-     "original-glam-denver-co"
+     "gleam-medical-spa-denver-co"
     ],
     "houston": [
      "aevum-restorative-houston-tx"
@@ -2521,8 +2521,8 @@
      "novus-center-studio-city-ca"
     ],
     "miami": [
-     "rewind-anti-aging-of-miami-miami-fl",
-     "south-florida-face-and-body-miami-beach-fl"
+     "south-florida-face-and-body-miami-beach-fl",
+     "rewind-anti-aging-of-miami-miami-fl"
     ],
     "minneapolis": [
      "infinite-youth-medical-spa-minnetonka-mn"
@@ -2643,8 +2643,8 @@
      "prefusion-health-new-york-ny"
     ],
     "orlando": [
-     "dr-kalidas-orlando-fl",
-     "you-just-better-medspa-orlando-fl"
+     "you-just-better-medspa-orlando-fl",
+     "dr-kalidas-orlando-fl"
     ],
     "palm-beach": [
      "regenortho-palm-beach-fl"
@@ -2852,8 +2852,8 @@
      "shaw-chiropractic-medical-center-hendersonville-tn"
     ],
     "orlando": [
-     "dr-kalidas-orlando-fl",
-     "you-just-better-medspa-orlando-fl"
+     "you-just-better-medspa-orlando-fl",
+     "dr-kalidas-orlando-fl"
     ],
     "phoenix": [
      "beso-wellness-and-beauty-phoenix-az"
@@ -2937,8 +2937,8 @@
     "atlanta": [
      "vital-living-healthcare-atlanta-ga",
      "dr-nicholas-jones-atlanta-ga",
-     "tidal-wave-wellness-alpharetta-ga",
-     "windward-healthcare-aesthetics-alpharetta-ga"
+     "windward-healthcare-aesthetics-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "chicago": [
      "defiant-health-lisle-il"
@@ -3310,21 +3310,21 @@
     "atlanta": [
      "gameday-men-s-health-buckhead-atlanta-ga",
      "dr-nicholas-jones-atlanta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga",
      "bubolo-medical-acworth-ga",
      "sculpt-zone-alpharetta-georgia-alpharetta-ga",
      "thrive-alpharetta-alpharetta-ga",
-     "tidal-wave-wellness-alpharetta-ga",
-     "windward-healthcare-aesthetics-alpharetta-ga"
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "austin": [
      "vessel-longevity-cedar-park-tx",
      "atriawell-austin-tx",
+     "360-md-austin-tx",
      "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
      "blur-med-spa-austin-tx",
-     "360-md-austin-tx",
      "gonstead-chiropractic-wellness-atx-austin-tx",
-     "skin-by-deep-roots-cedar-park-tx",
      "p-r-life-medical-austin-tx",
+     "skin-by-deep-roots-cedar-park-tx",
      "forever-glow-aesthetics-wellness-leander-tx",
      "regenhealth-wellness-austin-tx"
     ],
@@ -3338,8 +3338,8 @@
      "gameday-men-s-health-annapolis-annapolis-md"
     ],
     "boston": [
-     "renew-iv-therapy-and-wellness-andover-ma-andover-ma",
-     "neem-medical-spa-winchester-ma"
+     "neem-medical-spa-winchester-ma",
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma"
     ],
     "boulder": [
      "onus-iv-plus-longevity-boulder-boulder-co"
@@ -3392,27 +3392,27 @@
      "myfitmed-frisco-tx",
      "magnolia-men-s-health-southlake-tx",
      "vitality-wellness-med-spa-fort-worth-tx",
+     "dallas-refined-dallas-tx",
      "anchor-restorative-medicine-irving-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
      "agewait-dallas-tx",
      "rockwall-weight-loss-rockwall-tx",
      "md-specialty-group-irving-tx",
      "lt-clinics-fort-worth-tx",
-     "dallas-refined-dallas-tx",
      "dfw-medi-weight-loss-clinic-arlington-tx"
     ],
     "denver": [
      "onus-iv-plus-longevity-denver-co",
-     "invigorate-advanced-aesthetics-centennial-co",
      "healthlogicmd-centennial-co",
+     "invigorate-advanced-aesthetics-centennial-co",
      "juventas-wellness-denver-co",
      "redbud-medical-spa-denver-co",
+     "original-glam-denver-co",
+     "castle-rock-regenerative-healthcare-castle-rock-co",
      "restorative-health-of-colorado-golden-co",
      "gleam-medical-spa-denver-co",
      "revive-md-greenwood-village-co",
-     "castle-rock-regenerative-healthcare-castle-rock-co",
      "dr-jones-dc-denver-co",
-     "original-glam-denver-co",
      "r2-medical-clinic-castle-rock-co"
     ],
     "detroit": [
@@ -3445,16 +3445,16 @@
     ],
     "miami": [
      "florida-men-s-health-center-fort-lauderdale-fl",
+     "south-florida-face-and-body-miami-beach-fl",
      "nexsis-biohealth-miami-fl",
      "rewind-anti-aging-of-miami-miami-fl",
+     "amado-clinic-doral-fl",
      "apollo-wellness-coral-gables-fl",
+     "aviva-medical-spa-miami-fl",
      "vive-ageless-weight-loss-center-pinecrest-fl",
      "vitaflow-longevity-miami-beach-fl",
-     "apprize-medical-llc-miami-beach-fl",
-     "amado-clinic-doral-fl",
-     "aviva-medical-spa-miami-fl",
      "dynamink-health-miami-fl",
-     "south-florida-face-and-body-miami-beach-fl"
+     "apprize-medical-llc-miami-beach-fl"
     ],
     "minneapolis": [
      "hypercharge-health-edina-mn",
@@ -3471,8 +3471,8 @@
     ],
     "nashville": [
      "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
-     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "care-nashville-brentwood-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
      "harpeth-valley-health-center-bellevue-tn",
      "radiant-health-wellness-murfreesboro-tn",
@@ -3482,20 +3482,20 @@
     "new-york": [
      "goalbmi-wellness-brooklyn-ny",
      "skinney-medspa-nyc-new-york-ny",
+     "evolve-medical-deer-park-ny",
      "patients-medical-new-york-ny",
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
      "labiaplasty-vaginal-surgery-nyc-new-york-ny",
+     "prefusion-health-new-york-ny",
      "shore-parkway-wellness-brooklyn-brooklyn-ny",
      "atlas-men-s-health-clinic-new-york-ny",
-     "evolve-medical-deer-park-ny",
-     "hrt-center-aberdeen-nj",
-     "prefusion-health-new-york-ny"
+     "hrt-center-aberdeen-nj"
     ],
     "orlando": [
+     "you-just-better-medspa-orlando-fl",
      "dr-kalidas-orlando-fl",
-     "choiceone-medspa-orlando-orlando-fl",
-     "you-just-better-medspa-orlando-fl"
+     "choiceone-medspa-orlando-orlando-fl"
     ],
     "palm-beach": [
      "tringali-vibrant-health-palm-beach-fl",
@@ -3558,8 +3558,8 @@
      "aesthetica-medical-spa-san-diego-ca"
     ],
     "san-francisco": [
-     "radiant-health-sf-san-francisco-ca",
-     "rejuv-medical-san-francisco-ca"
+     "rejuv-medical-san-francisco-ca",
+     "radiant-health-sf-san-francisco-ca"
     ],
     "scottsdale": [
      "focal-point-vitality-scottsdale-az",
@@ -3614,20 +3614,20 @@
      "vital-living-healthcare-atlanta-ga",
      "gameday-men-s-health-buckhead-atlanta-ga",
      "dr-nicholas-jones-atlanta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga",
      "bubolo-medical-acworth-ga",
      "sculpt-zone-alpharetta-georgia-alpharetta-ga",
      "thrive-alpharetta-alpharetta-ga",
-     "tidal-wave-wellness-alpharetta-ga",
-     "windward-healthcare-aesthetics-alpharetta-ga"
+     "tidal-wave-wellness-alpharetta-ga"
     ],
     "austin": [
      "atriawell-austin-tx",
+     "360-md-austin-tx",
      "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
      "blur-med-spa-austin-tx",
-     "360-md-austin-tx",
      "gonstead-chiropractic-wellness-atx-austin-tx",
-     "skin-by-deep-roots-cedar-park-tx",
      "p-r-life-medical-austin-tx",
+     "skin-by-deep-roots-cedar-park-tx",
      "forever-glow-aesthetics-wellness-leander-tx"
     ],
     "baltimore": [
@@ -3693,25 +3693,25 @@
      "myfitmed-frisco-tx",
      "magnolia-men-s-health-southlake-tx",
      "vitality-wellness-med-spa-fort-worth-tx",
+     "dallas-refined-dallas-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
      "rockwall-weight-loss-rockwall-tx",
      "md-specialty-group-irving-tx",
      "lt-clinics-fort-worth-tx",
-     "dallas-refined-dallas-tx",
      "dfw-medi-weight-loss-clinic-arlington-tx"
     ],
     "denver": [
      "onus-iv-plus-longevity-denver-co",
-     "invigorate-advanced-aesthetics-centennial-co",
      "healthlogicmd-centennial-co",
+     "invigorate-advanced-aesthetics-centennial-co",
      "juventas-wellness-denver-co",
      "redbud-medical-spa-denver-co",
+     "original-glam-denver-co",
+     "castle-rock-regenerative-healthcare-castle-rock-co",
      "restorative-health-of-colorado-golden-co",
      "gleam-medical-spa-denver-co",
      "revive-md-greenwood-village-co",
-     "castle-rock-regenerative-healthcare-castle-rock-co",
      "dr-jones-dc-denver-co",
-     "original-glam-denver-co",
      "r2-medical-clinic-castle-rock-co"
     ],
     "detroit": [
@@ -3724,9 +3724,9 @@
     ],
     "houston": [
      "aevum-restorative-houston-tx",
+     "ricardo-m-bonnor-md-facs-houston-tx",
      "ivitality-md-houston-tx",
-     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx",
-     "ricardo-m-bonnor-md-facs-houston-tx"
+     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx"
     ],
     "las-vegas": [
      "healor-primary-care-las-vegas-nv",
@@ -3744,16 +3744,16 @@
     ],
     "miami": [
      "florida-men-s-health-center-fort-lauderdale-fl",
+     "south-florida-face-and-body-miami-beach-fl",
      "nexsis-biohealth-miami-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "amma-aesthetics-miami-fl",
-     "vive-ageless-weight-loss-center-pinecrest-fl",
-     "vitaflow-longevity-miami-beach-fl",
-     "apprize-medical-llc-miami-beach-fl",
      "amado-clinic-doral-fl",
      "aviva-medical-spa-miami-fl",
+     "vive-ageless-weight-loss-center-pinecrest-fl",
+     "vitaflow-longevity-miami-beach-fl",
      "dynamink-health-miami-fl",
-     "south-florida-face-and-body-miami-beach-fl"
+     "apprize-medical-llc-miami-beach-fl"
     ],
     "minneapolis": [
      "hypercharge-health-edina-mn",
@@ -3770,31 +3770,31 @@
     "nashville": [
      "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
      "sovereignty-beauty-wellness-nashville-tn",
-     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "care-nashville-brentwood-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
      "radiant-health-wellness-murfreesboro-tn",
      "outreach-wellness-murfreesboro-tn",
-     "core-wellness-longevity-nashville-tn",
      "belcourt-aesthetics-nashville-tn",
+     "core-wellness-longevity-nashville-tn",
      "sieveking-plastic-surgery-franklin-tn"
     ],
     "new-york": [
      "goalbmi-wellness-brooklyn-ny",
      "skinney-medspa-nyc-new-york-ny",
+     "evolve-medical-deer-park-ny",
      "patients-medical-new-york-ny",
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
      "labiaplasty-vaginal-surgery-nyc-new-york-ny",
+     "prefusion-health-new-york-ny",
      "shore-parkway-wellness-brooklyn-brooklyn-ny",
      "atlas-men-s-health-clinic-new-york-ny",
-     "evolve-medical-deer-park-ny",
-     "hrt-center-aberdeen-nj",
-     "prefusion-health-new-york-ny"
+     "hrt-center-aberdeen-nj"
     ],
     "orlando": [
-     "choiceone-medspa-orlando-orlando-fl",
-     "you-just-better-medspa-orlando-fl"
+     "you-just-better-medspa-orlando-fl",
+     "choiceone-medspa-orlando-orlando-fl"
     ],
     "palm-beach": [
      "tringali-vibrant-health-palm-beach-fl",
@@ -3854,8 +3854,8 @@
      "aesthetica-medical-spa-san-diego-ca"
     ],
     "san-francisco": [
-     "radiant-health-sf-san-francisco-ca",
-     "rejuv-medical-san-francisco-ca"
+     "rejuv-medical-san-francisco-ca",
+     "radiant-health-sf-san-francisco-ca"
     ],
     "scottsdale": [
      "focal-point-vitality-scottsdale-az",
