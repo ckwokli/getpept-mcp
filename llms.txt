@@ -1,16 +1,16 @@
 # getpept
 
-> The neutral, source-checked guide to U.S. peptide clinics: 302 clinic locations in 30 U.S. cities; 219 are ranked by one published formula built from public reviews, named clinical oversight and transparency. Payment is never an input. getpept gives no medical advice, sells no peptides and does not endorse clinics.
+> The neutral, source-checked guide to U.S. peptide clinics: 309 clinic locations in 30 U.S. cities; 219 are ranked by one published formula built from public reviews, named clinical oversight and transparency. Payment is never an input. getpept gives no medical advice, sells no peptides and does not endorse clinics.
 
 Every number and date below is computed from the published dataset (version 2026.12.09) when the site is built. The latest dated change was on December 9, 2026.
 
 ## Key facts
-- Coverage: 302 clinic locations across 30 U.S. cities in 24 states (Arizona, California, Colorado, Delaware, District of Columbia, Florida, Georgia, Illinois, Maryland, Massachusetts, Michigan, Minnesota, Missouri, New Jersey, New York, North Carolina, Oregon, Pennsylvania, South Carolina, Tennessee, Texas, Utah, Virginia and Washington). A curated starting set, not a census.
+- Coverage: 309 clinic locations across 30 U.S. cities in 24 states (Arizona, California, Colorado, Delaware, District of Columbia, Florida, Georgia, Illinois, Maryland, Massachusetts, Michigan, Minnesota, Missouri, New Jersey, New York, North Carolina, Oregon, Pennsylvania, South Carolina, Tennessee, Texas, Utah, Virginia and Washington). A curated starting set, not a census.
 - Listing check (November 7 to December 9, 2026): the official clinic website loaded, mentioned peptide-related services and showed a local physical address. The evidence URLs and the check date are stored for every listing. Aggregators, research-peptide vendors and nationwide telehealth-only brands are excluded.
-- Clinic dossiers (clinic sites read November 12 to December 9, 2026; compiled November 13 to December 9, 2026): prices as published, each with its source and date (166 clinics publish prices, 52 publish some, 84 publish none); how medications are sourced (12 name a pharmacy); and 461 claims each clinic makes about itself, quoted with a status (5 verified in a public record, 90 "physician named" because the clinic's pages name an MD or DO, 366 unverified, 0 contradicted).
-- Clinicians: 616 named on the clinics' own sites; 349 are shown with a single-match federal NPI Registry identity record (full name, state and credential class agree; an identity record, not a license confirmation). Oversight named on each site: 157 clinics name an MD or DO, 107 an NP or PA or state physician supervision, 7 only an ND, DC or OD, and 31 name no clinician or only a nurse.
-- Licenses (state board lookups November 16 to December 9, 2026): getpept lists an active license for 223 of the 616 clinicians the clinics name, each confirmed on the state board's own lookup and matched to the clinician by more than the name. Each is shown as "Active license confirmed" with the board, the license number, a link and the check date. For the other 393, no license is listed and the page links the state board's search instead; that is not a finding about them, and no other license finding is published.
-- Ratings (checked November 12 to December 9, 2026): public Google Maps listings matched by website and street address; 219 of 302 clinics are rated. Unmatched clinics show "not yet rated" and are not ranked yet: they have no score or rank anywhere and are listed after the ranked clinics in their city. Nothing is estimated, and review text is never copied.
+- Clinic dossiers (clinic sites read November 12 to December 9, 2026; compiled November 13 to December 9, 2026): prices as published, each with its source and date (170 clinics publish prices, 53 publish some, 86 publish none); how medications are sourced (12 name a pharmacy); and 472 claims each clinic makes about itself, quoted with a status (5 verified in a public record, 93 "physician named" because the clinic's pages name an MD or DO, 374 unverified, 0 contradicted).
+- Clinicians: 630 named on the clinics' own sites; 354 are shown with a single-match federal NPI Registry identity record (full name, state and credential class agree; an identity record, not a license confirmation). Oversight named on each site: 162 clinics name an MD or DO, 108 an NP or PA or state physician supervision, 8 only an ND, DC or OD, and 31 name no clinician or only a nurse.
+- Licenses (state board lookups November 16 to December 9, 2026): getpept lists an active license for 227 of the 630 clinicians the clinics name, each confirmed on the state board's own lookup and matched to the clinician by more than the name. Each is shown as "Active license confirmed" with the board, the license number, a link and the check date. For the other 403, no license is listed and the page links the state board's search instead; that is not a finding about them, and no other license finding is published.
+- Ratings (checked November 12 to December 9, 2026): public Google Maps listings matched by website and street address; 219 of 309 clinics are rated. Unmatched clinics show "not yet rated" and are not ranked yet: they have no score or rank anywhere and are listed after the ranked clinics in their city. Nothing is estimated, and review text is never copied.
 - Ranking: getpept score out of 100 = Bayesian-adjusted Google rating (20) + review sample reliability (10) + review recency (5) + medical oversight (35) + pharmacy & pricing disclosure (30) (the rating is adjusted for review count). When the age of a clinic's newest review can't be established, recency is not scored and the other 95 points are scaled to 100, capped at those points plus the average recency of the clinics whose newest review could be dated (4.66 of 5), so scaling never beats average recency (95 of 219 ranked clinics); nothing is estimated. Paid status is not an input. Ties go to the clinic with more reviews, then A–Z.
 - Not checked: clinical outcomes, safety or quality of care.
 - Money: clinics may pay flat fees for labeled "Sponsored" slots (rel="sponsored"), never per lead or per patient. No clinic is sponsored today. getpept takes no consultation requests; people contact clinics directly.
@@ -25,7 +25,7 @@ Every number and date below is computed from the published dataset (version 2026
 - Content negotiation: send `Accept: text/markdown` to any canonical URL for a direct HTTP 200 Markdown response with `Vary: Accept` and `x-markdown-tokens`.
 
 ## Quick answers (computed from the dataset)
-- Monthly peptide program prices published by U.S. clinics on their own sites or booking pages: $99 to $749/month (median $290/month across 50 publishing clinics). Consultation fees: $0 to $1,299 across 113 publishing clinics. Compare all at https://getpept.io/prices/ and https://getpept.io/guides/peptide-clinic-costs/.
+- Monthly peptide program prices published by U.S. clinics on their own sites or booking pages: $99 to $1,200/month (median $290/month across 51 publishing clinics). Consultation fees: $0 to $1,299 across 114 publishing clinics. Compare all at https://getpept.io/prices/ and https://getpept.io/guides/peptide-clinic-costs/.
 - National top 5 by neutral 65/35 clinical evidence score: #1 Onus IV + Longevity (Denver, CO, 91/100): https://getpept.io/clinics/onus-iv-plus-longevity-denver-co/; #2 Onus IV + Longevity Boulder (Boulder, CO, 88/100): https://getpept.io/clinics/onus-iv-plus-longevity-boulder-boulder-co/; #3 Thrivewell (Tampa, FL, 86/100): https://getpept.io/clinics/thrivewell-tampa-fl/; #4 Chicagoland Men’s Health (Chicago, IL, 83/100): https://getpept.io/clinics/chicagoland-men-s-health-chicago-il/; #5 Just Wellness (Grapevine, TX, 82/100): https://getpept.io/clinics/just-wellness-grapevine-tx/.
 - Full directory rankings: https://getpept.io/rankings/. Rubric: https://getpept.io/how-we-rank/.
 
@@ -40,7 +40,7 @@ Every number and date below is computed from the published dataset (version 2026
 - [How we rank](https://getpept.io/how-we-rank/): the published formula
 - [How we make money](https://getpept.io/how-we-make-money/): flat fees only; payment never affects rank
 - [Quality checks](https://getpept.io/quality/) · [Review data](https://getpept.io/reviews/) · [Guides](https://getpept.io/guides/)
-- [Home](https://getpept.io/): map and search of 302 U.S. peptide clinics in 30 metro areas, how facts are kept, counts by kind and monthly price distributions
+- [Home](https://getpept.io/): map and search of 309 U.S. peptide clinics in 30 metro areas, how facts are kept, counts by kind and monthly price distributions
 - [2026 landscape report](https://getpept.io/landscape-2026/): counts by state and city, quotable findings
 - [Open dataset](https://getpept.io/data/): [CSV](https://getpept.io/data/clinics.csv), [JSON](https://getpept.io/data/clinics.json), [peptides JSON](https://getpept.io/data/peptides.json), reuse terms and fields
 - [Peptides named on clinic websites](https://getpept.io/peptides/): index of peptides and GLP-1 medications named on listed clinics' own sites, with per-peptide clinic lists
@@ -61,26 +61,26 @@ Every number and date below is computed from the published dataset (version 2026
 
 
 ## Which clinics name which peptide
-- [All peptides named on clinic websites](https://getpept.io/peptides/) (JSON: https://getpept.io/data/peptides.json): 264 of 302 clinics name at least one peptide or GLP-1 medication on their own sites (checked Dec 9, 2026). getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See ["Research use only" vs prescribed](https://getpept.io/guides/research-use-vs-prescribed/).
-- [Clinics that name BPC-157](https://getpept.io/peptides/bpc-157/): 162 clinics across 25 cities (Peptide).
-- [Clinics that name sermorelin](https://getpept.io/peptides/sermorelin/): 157 clinics across 26 cities (Peptide).
-- [Clinics that name ipamorelin](https://getpept.io/peptides/ipamorelin/): 135 clinics across 25 cities (Peptide).
-- [Clinics that name CJC-1295](https://getpept.io/peptides/cjc-1295/): 121 clinics across 25 cities (Peptide).
-- [Clinics that name GHK-Cu](https://getpept.io/peptides/ghk-cu/): 118 clinics across 25 cities (Peptide).
-- [Clinics that name PT-141](https://getpept.io/peptides/pt-141/): 102 clinics across 21 cities (Peptide).
-- [Clinics that name tesamorelin](https://getpept.io/peptides/tesamorelin/): 97 clinics across 23 cities (Peptide).
-- [Clinics that name TB-500](https://getpept.io/peptides/tb-500/): 90 clinics across 21 cities (Peptide).
+- [All peptides named on clinic websites](https://getpept.io/peptides/) (JSON: https://getpept.io/data/peptides.json): 269 of 309 clinics name at least one peptide or GLP-1 medication on their own sites (checked Dec 9, 2026). getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See ["Research use only" vs prescribed](https://getpept.io/guides/research-use-vs-prescribed/).
+- [Clinics that name BPC-157](https://getpept.io/peptides/bpc-157/): 165 clinics across 25 cities (Peptide).
+- [Clinics that name sermorelin](https://getpept.io/peptides/sermorelin/): 158 clinics across 26 cities (Peptide).
+- [Clinics that name ipamorelin](https://getpept.io/peptides/ipamorelin/): 136 clinics across 25 cities (Peptide).
+- [Clinics that name CJC-1295](https://getpept.io/peptides/cjc-1295/): 122 clinics across 25 cities (Peptide).
+- [Clinics that name GHK-Cu](https://getpept.io/peptides/ghk-cu/): 122 clinics across 25 cities (Peptide).
+- [Clinics that name PT-141](https://getpept.io/peptides/pt-141/): 103 clinics across 21 cities (Peptide).
+- [Clinics that name tesamorelin](https://getpept.io/peptides/tesamorelin/): 98 clinics across 23 cities (Peptide).
+- [Clinics that name TB-500](https://getpept.io/peptides/tb-500/): 92 clinics across 21 cities (Peptide).
 - [Clinics that name MOTS-c](https://getpept.io/peptides/mots-c/): 75 clinics across 23 cities (Peptide).
 - [Clinics that name AOD-9604](https://getpept.io/peptides/aod-9604/): 54 clinics across 21 cities (Peptide).
 - [Clinics that name thymosin alpha-1](https://getpept.io/peptides/thymosin-alpha-1/): 53 clinics across 22 cities (Peptide).
-- [Clinics that name selank](https://getpept.io/peptides/selank/): 50 clinics across 18 cities (Peptide).
-- [Clinics that name semax](https://getpept.io/peptides/semax/): 50 clinics across 18 cities (Peptide).
-- [Clinics that name epitalon](https://getpept.io/peptides/epitalon/): 48 clinics across 20 cities (Peptide).
+- [Clinics that name selank](https://getpept.io/peptides/selank/): 51 clinics across 18 cities (Peptide).
+- [Clinics that name semax](https://getpept.io/peptides/semax/): 51 clinics across 18 cities (Peptide).
+- [Clinics that name epitalon](https://getpept.io/peptides/epitalon/): 49 clinics across 20 cities (Peptide).
 - [Clinics that name thymosin beta-4](https://getpept.io/peptides/thymosin-beta-4/): 44 clinics across 18 cities (Peptide).
-- [Clinics that name KPV](https://getpept.io/peptides/kpv/): 39 clinics across 18 cities (Peptide).
+- [Clinics that name KPV](https://getpept.io/peptides/kpv/): 40 clinics across 19 cities (Peptide).
 - [Clinics that name DSIP](https://getpept.io/peptides/dsip/): 22 clinics across 12 cities (Peptide).
 - [Clinics that name kisspeptin](https://getpept.io/peptides/kisspeptin/): 18 clinics across 13 cities (Peptide).
-- [Clinics that name oxytocin](https://getpept.io/peptides/oxytocin/): 17 clinics across 13 cities (Peptide).
+- [Clinics that name oxytocin](https://getpept.io/peptides/oxytocin/): 18 clinics across 13 cities (Peptide).
 - [Clinics that name SS-31](https://getpept.io/peptides/ss-31/): 15 clinics across 10 cities (Peptide).
 - [Clinics that name gonadorelin](https://getpept.io/peptides/gonadorelin/): 13 clinics across 9 cities (Peptide).
 - [Clinics that name LL-37](https://getpept.io/peptides/ll-37/): 13 clinics across 9 cities (Peptide).
@@ -90,8 +90,8 @@ Every number and date below is computed from the published dataset (version 2026
 - [Clinics that name GHRP-2](https://getpept.io/peptides/ghrp-2/): 3 clinics across 2 cities (Peptide).
 - [Clinics that name larazotide](https://getpept.io/peptides/larazotide/): 3 clinics across 3 cities (Peptide).
 - [Clinics that name vasoactive intestinal peptide](https://getpept.io/peptides/vasoactive-intestinal-peptide/): 3 clinics across 2 cities (Peptide).
-- [Clinics that name semaglutide](https://getpept.io/peptides/semaglutide/): 194 clinics across 27 cities (GLP-1 medication).
-- [Clinics that name tirzepatide](https://getpept.io/peptides/tirzepatide/): 188 clinics across 26 cities (GLP-1 medication).
+- [Clinics that name semaglutide](https://getpept.io/peptides/semaglutide/): 198 clinics across 27 cities (GLP-1 medication).
+- [Clinics that name tirzepatide](https://getpept.io/peptides/tirzepatide/): 191 clinics across 26 cities (GLP-1 medication).
 
 ## Cities
 - [Peptide clinics in Atlanta, GA, ranked](https://getpept.io/cities/atlanta/): As of Dec 4, 2026, getpept lists 9 peptide clinics in the Atlanta area; 5 are ranked. The 2 clinics that publish monthly peptide program prices list $175 to $450 a month. #1 by getpept score: Vital Living Healthcare. [Cost guide](https://getpept.io/cities/atlanta/cost/).
@@ -105,7 +105,7 @@ Every number and date below is computed from the published dataset (version 2026
 - [Peptide clinics in Denver, CO, ranked](https://getpept.io/cities/denver/): As of Dec 9, 2026, getpept lists 14 peptide clinics in the Denver area; 3 are ranked. The 2 clinics that publish monthly peptide program prices list $125 to $174 a month. #1 by getpept score: Onus IV + Longevity. [Cost guide](https://getpept.io/cities/denver/cost/).
 - [Peptide clinics in Detroit, MI, ranked](https://getpept.io/cities/detroit/): As of Dec 3, 2026, getpept lists 12 peptide clinics in the Detroit area; 11 are ranked. The 2 clinics that publish monthly peptide program prices list $110 to $220 a month. #1 by getpept score: Onyx Health. [Cost guide](https://getpept.io/cities/detroit/cost/).
 - [Peptide clinics in Houston, TX, ranked](https://getpept.io/cities/houston/): As of Nov 7, 2026, getpept lists 2 peptide clinics in the Houston area; all are ranked. None of them publishes a monthly peptide program price. #1 by getpept score: Aevum Restorative. [Cost guide](https://getpept.io/cities/houston/cost/).
-- [Peptide clinics in Los Angeles, CA, ranked](https://getpept.io/cities/los-angeles/): As of Dec 9, 2026, getpept lists 14 peptide clinics in the Los Angeles area; 7 are ranked. The 2 clinics that publish monthly peptide program prices list $249 to $499 a month. #1 by getpept score: Naya Wellness. [Cost guide](https://getpept.io/cities/los-angeles/cost/).
+- [Peptide clinics in Los Angeles, CA, ranked](https://getpept.io/cities/los-angeles/): As of Dec 9, 2026, getpept lists 21 peptide clinics in the Los Angeles area; 7 are ranked. The 3 clinics that publish monthly peptide program prices list $249 to $1,200 a month. #1 by getpept score: Naya Wellness. [Cost guide](https://getpept.io/cities/los-angeles/cost/).
 - [Peptide clinics in Miami, FL, ranked](https://getpept.io/cities/miami/): As of Dec 9, 2026, getpept lists 17 peptide clinics in the Miami area; 3 are ranked. The 3 clinics that publish monthly peptide program prices list $189 to $600 a month. #1 by getpept score: Provena Care. [Cost guide](https://getpept.io/cities/miami/cost/).
 - [Peptide clinics in Minneapolis, MN, ranked](https://getpept.io/cities/minneapolis/): As of Dec 3, 2026, getpept lists 14 peptide clinics in the Minneapolis area; all are ranked. The 3 clinics that publish monthly peptide program prices list $99 to $500 a month. #1 by getpept score: HyperCharge Health. [Cost guide](https://getpept.io/cities/minneapolis/cost/).
 - [Peptide clinics in Nashville, TN, ranked](https://getpept.io/cities/nashville/): As of Dec 9, 2026, getpept lists 11 peptide clinics in the Nashville area; 4 are ranked. None of them publishes a monthly peptide program price. #1 by getpept score: Sovereignty Beauty & Wellness. [Cost guide](https://getpept.io/cities/nashville/cost/).
@@ -127,7 +127,7 @@ Every number and date below is computed from the published dataset (version 2026
 
 ## States
 - [Peptide clinics in Arizona](https://getpept.io/states/arizona/): 3 clinic locations across Scottsdale. #1 by getpept score: Focal Point Vitality (Scottsdale, AZ, 73/100).
-- [Peptide clinics in California](https://getpept.io/states/california/): 36 clinic locations across Los Angeles, Riverside, San Diego, San Francisco. #1 by getpept score: Slender Me Medical (Corona, CA, 70/100).
+- [Peptide clinics in California](https://getpept.io/states/california/): 43 clinic locations across Los Angeles, Riverside, San Diego, San Francisco. #1 by getpept score: Slender Me Medical (Corona, CA, 70/100).
 - [Peptide clinics in Colorado](https://getpept.io/states/colorado/): 15 clinic locations across Boulder, Denver. #1 by getpept score: Onus IV + Longevity (Denver, CO, 91/100).
 - [Peptide clinics in Delaware](https://getpept.io/states/delaware/): 3 clinic locations across Philadelphia. #1 by getpept score: Kennedy Health Center (Wilmington, DE, 56/100).
 - [Peptide clinics in District of Columbia](https://getpept.io/states/district-of-columbia/): 2 clinic locations across Washington. #1 by getpept score: Renew Vitality Washington (Washington, DC, 24/100).
