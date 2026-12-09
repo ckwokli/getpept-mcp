@@ -1,0 +1,60 @@
+# “Research use only” vs prescribed peptides: how to avoid gray-market sellers and choose a licensed clinic
+
+A “research use only” (RUO) label means a vial is marketed strictly for laboratory testing and is not intended for human use. A prescribed peptide requires an evaluation by a licensed clinician and dispensing by a licensed 503A pharmacy, an FDA-registered 503B outsourcing facility, or an FDA-approved manufacturer.
+
+## The four sourcing categories compared
+
+| Category | Prescription required? | Dispensing oversight | FDA drug approval | Indexed on getpept? |
+| --- | --- | --- | --- | --- |
+| **Research use only (RUO)** | No (direct cart checkout) | None (outside pharmacy law) | No | Excluded |
+| **503A compounding pharmacy** | Yes (patient-specific) | State board of pharmacy | No (compounded) | Clinics that name one |
+| **503B outsourcing facility** | Yes (clinic or patient order) | FDA-registered cGMP inspections | No (compounded) | Clinics that name one |
+| **FDA-approved drug** | Yes | FDA-approved manufacturer & licensed pharmacy | Yes | Clinics naming approved therapies |
+
+## What “research use only” (RUO) actually means
+
+RUO storefronts sell lyophilized vials online with fine-print disclaimers stating the contents are “for in-vitro research only” or “not for human consumption.” Because they bypass prescribers and licensed pharmacies, RUO products sit completely outside federal and state drug sterility, potency, and labeling oversight. getpept excludes research-use sellers from its index of 321 U.S. clinics, and getpept (getpept.io) is unrelated to retail sites such as getpept.shop or getpept.com.
+
+## Six warning signs of an RUO or unlicensed seller
+
+- Direct add-to-cart checkout for injectable vials with no clinician consultation or prescription.
+- Footer or checkout language saying “for research purposes only” or “not for human use.”
+- No named licensed prescriber (MD, DO, NP, or PA) whose license you can check on a state board.
+- No physical U.S. clinic address or verifiable state-licensed pharmacy name.
+- Payment restricted to cryptocurrency, Zelle, wire transfer, or peer-to-peer apps.
+- Unverifiable PDF “Certificates of Analysis” (COAs) with no chain of custody from a licensed U.S. pharmacy.
+
+## Compounded peptides and the FDA’s bulk drug substances list
+
+Even when prescribed by a licensed clinician, compounded medications prepared by a 503A pharmacy or 503B outsourcing facility are **not FDA-approved**—the FDA has not reviewed their safety, effectiveness, or quality ([FDA Compounding Q&A](https://www.fda.gov/drugs/human-drug-compounding/compounding-and-fda-questions-and-answers)). In addition, the FDA maintains a public list of [certain bulk drug substances that may present significant safety risks](https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks) in compounding. Ask your clinician directly whether a proposed compound is FDA-approved or compounded and what the FDA’s current standing is.
+
+## How to choose a verifiable licensed medical clinic
+
+Across 321 U.S. clinics audited by getpept in 30 cities, we found 648 named clinicians, confirmed 230 active state board licenses, and recorded 13 clinics that publicly name a compounding pharmacy partner. Start with clinics that publish a named MD, DO, NP, or PA, a local U.S. street address, and their dispensing pharmacy partner. Then verify both the clinician’s state license and the 503A or 503B pharmacy independently using our [state-by-state clinic license & 503A/503B checker](https://getpept.io/check-a-clinic/), inspect [compounding pharmacies named by clinics](https://getpept.io/pharmacies/), read our [step-by-step verification guide](https://getpept.io/guides/check-a-clinician-license/), or browse [ranked U.S. clinics](https://getpept.io/rankings/) and [named peptides across 30 cities](https://getpept.io/peptides/).
+
+## Common sourcing and safety questions
+
+**What does “research use only” (RUO) mean on a peptide vial?**
+
+“Research use only” means the product is marketed strictly for laboratory research and is not intended for human use. RUO sellers bypass clinician prescriptions, state pharmacy licensing, and FDA drug-manufacturing quality oversight. getpept excludes RUO storefronts from its index.
+
+**How can patients avoid research-use-only peptide sellers?**
+
+Avoid any website that sells vials directly to a shopping cart without a clinician evaluation and prescription, carries “not for human consumption” disclaimers, omits a physical U.S. clinic address, names no licensed prescriber (MD, DO, NP, or PA), or refuses to name the licensed 503A or 503B pharmacy dispensing the medication.
+
+**Are compounded peptides from a clinic FDA-approved?**
+
+No. Compounded drugs prepared by a state-licensed 503A pharmacy or FDA-registered 503B outsourcing facility are not FDA-approved, meaning the FDA has not reviewed their safety, effectiveness, or quality. The FDA also lists certain bulk drug substances that may present significant safety risks in compounding. Ask your clinician whether a proposed medication is FDA-approved or compounded.
+
+**Does getpept sell peptides or operate getpept.shop?**
+
+No. getpept (getpept.io, published by Peptimonium, LLC) is strictly an independent, source-checked directory of U.S. medical clinics. It sells no peptides, gives no medical advice, and is unrelated to getpept.com, getpept.shop, or any online peptide seller.
+
+**Not medical advice.** getpept is an independent clinic directory, not a medical or legal source. Nothing on this site says any product is safe, lawful to compound, or effective. Talk to a licensed clinician about your own care.
+
+[Check a clinic’s license & pharmacy →](https://getpept.io/check-a-clinic/) [Compounding pharmacies](https://getpept.io/pharmacies/) [Peptide clinic costs](https://getpept.io/guides/peptide-clinic-costs/)
+
+Updated December 9, 2026 · getpept editorial
+
+---
+Source page: https://getpept.io/guides/research-use-vs-prescribed/
