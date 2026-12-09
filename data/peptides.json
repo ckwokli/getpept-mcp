@@ -1,7 +1,7 @@
 {
  "name": "getpept — Peptides named on U.S. clinic websites",
  "version": "2026.12.09",
- "generated_at": "2026-12-09T19:16:32+00:00",
+ "generated_at": "2026-12-09T20:08:19+00:00",
  "checked_date": "2026-12-09",
  "note": "getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See https://getpept.io/guides/research-use-vs-prescribed/.",
  "groups": {
@@ -9,8 +9,8 @@
   "glp1": "GLP-1 medications",
   "other": "Other compounds clinics name"
  },
- "clinic_count_total": 339,
- "clinic_count_with_peptides": 296,
+ "clinic_count_total": 343,
+ "clinic_count_with_peptides": 300,
  "peptides": [
   {
    "name": "BPC-157",
@@ -22,8 +22,8 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 185,
-   "city_count": 26,
+   "clinic_count": 188,
+   "city_count": 27,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
     "atlanta": [
@@ -51,6 +51,10 @@
      "unalome-house-severna-park-md",
      "pure360-spa-and-aesthetics-westminster-md",
      "renew-vitality-annapolis-annapolis-md"
+    ],
+    "boston": [
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma",
+     "neem-medical-spa-winchester-ma"
     ],
     "charlotte": [
      "omni-medspa-huntersville-nc",
@@ -120,7 +124,8 @@
     ],
     "houston": [
      "aevum-restorative-houston-tx",
-     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx"
+     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx",
+     "ricardo-m-bonnor-md-facs-houston-tx"
     ],
     "los-angeles": [
      "radiant-sun-medical-irvine-ca",
@@ -272,8 +277,8 @@
    "aliases": [
     "Semorelin"
    ],
-   "clinic_count": 177,
-   "city_count": 27,
+   "clinic_count": 179,
+   "city_count": 28,
    "page_url": "https://getpept.io/peptides/sermorelin/",
    "clinics_by_city": {
     "atlanta": [
@@ -301,6 +306,10 @@
      "gameday-men-s-health-annapolis-annapolis-md",
      "renew-vitality-annapolis-annapolis-md",
      "reflections-health-and-wellness-bel-air-md"
+    ],
+    "boston": [
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma",
+     "neem-medical-spa-winchester-ma"
     ],
     "boulder": [
      "onus-iv-plus-longevity-boulder-boulder-co"
@@ -514,8 +523,8 @@
    "slug": "ipamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 152,
-   "city_count": 26,
+   "clinic_count": 154,
+   "city_count": 27,
    "page_url": "https://getpept.io/peptides/ipamorelin/",
    "clinics_by_city": {
     "atlanta": [
@@ -543,6 +552,9 @@
      "unalome-house-severna-park-md",
      "pure360-spa-and-aesthetics-westminster-md",
      "renew-vitality-annapolis-annapolis-md"
+    ],
+    "boston": [
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma"
     ],
     "charlotte": [
      "inshapemd-charlotte-nc",
@@ -601,7 +613,8 @@
     ],
     "houston": [
      "aevum-restorative-houston-tx",
-     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx"
+     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx",
+     "ricardo-m-bonnor-md-facs-houston-tx"
     ],
     "los-angeles": [
      "radiant-sun-medical-irvine-ca",
@@ -732,8 +745,8 @@
     "GHK Cu",
     "GHKCu"
    ],
-   "clinic_count": 139,
-   "city_count": 28,
+   "clinic_count": 141,
+   "city_count": 29,
    "page_url": "https://getpept.io/peptides/ghk-cu/",
    "clinics_by_city": {
     "atlanta": [
@@ -760,6 +773,9 @@
      "maryland-wellness-aesthetics-crofton-md",
      "unalome-house-severna-park-md",
      "pure360-spa-and-aesthetics-westminster-md"
+    ],
+    "boston": [
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma"
     ],
     "boulder": [
      "onus-iv-plus-longevity-boulder-boulder-co"
@@ -820,7 +836,8 @@
     ],
     "houston": [
      "aevum-restorative-houston-tx",
-     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx"
+     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx",
+     "ricardo-m-bonnor-md-facs-houston-tx"
     ],
     "los-angeles": [
      "honemd-torrance-ca",
@@ -941,8 +958,8 @@
     "CJC 1295",
     "CJC1295"
    ],
-   "clinic_count": 136,
-   "city_count": 26,
+   "clinic_count": 139,
+   "city_count": 27,
    "page_url": "https://getpept.io/peptides/cjc-1295/",
    "clinics_by_city": {
     "atlanta": [
@@ -967,6 +984,10 @@
      "belcara-health-baltimore-md",
      "maryland-wellness-aesthetics-crofton-md",
      "pure360-spa-and-aesthetics-westminster-md"
+    ],
+    "boston": [
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma",
+     "neem-medical-spa-winchester-ma"
     ],
     "charlotte": [
      "inshapemd-charlotte-nc",
@@ -1020,7 +1041,8 @@
     ],
     "houston": [
      "aevum-restorative-houston-tx",
-     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx"
+     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx",
+     "ricardo-m-bonnor-md-facs-houston-tx"
     ],
     "los-angeles": [
      "radiant-sun-medical-irvine-ca",
@@ -1144,8 +1166,8 @@
     "PT141",
     "Bremelanotide"
    ],
-   "clinic_count": 118,
-   "city_count": 26,
+   "clinic_count": 119,
+   "city_count": 27,
    "page_url": "https://getpept.io/peptides/pt-141/",
    "clinics_by_city": {
     "atlanta": [
@@ -1166,6 +1188,9 @@
      "pure360-spa-and-aesthetics-westminster-md",
      "gameday-men-s-health-annapolis-annapolis-md",
      "renew-vitality-annapolis-annapolis-md"
+    ],
+    "boston": [
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma"
     ],
     "charlotte": [
      "gameday-men-s-health-matthews-matthews-nc",
@@ -1325,7 +1350,7 @@
    "slug": "tesamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 108,
+   "clinic_count": 110,
    "city_count": 24,
    "page_url": "https://getpept.io/peptides/tesamorelin/",
    "clinics_by_city": {
@@ -1350,6 +1375,7 @@
      "reflections-health-and-wellness-bel-air-md"
     ],
     "boston": [
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma",
      "boston-orthopedics-and-wellness-dedham-ma"
     ],
     "charlotte": [
@@ -1396,7 +1422,8 @@
     ],
     "houston": [
      "aevum-restorative-houston-tx",
-     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx"
+     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx",
+     "ricardo-m-bonnor-md-facs-houston-tx"
     ],
     "los-angeles": [
      "beauty-body-by-flora-woodland-hills-ca",
@@ -1495,8 +1522,8 @@
     "TB 500",
     "TB500"
    ],
-   "clinic_count": 107,
-   "city_count": 24,
+   "clinic_count": 108,
+   "city_count": 25,
    "page_url": "https://getpept.io/peptides/tb-500/",
    "clinics_by_city": {
     "atlanta": [
@@ -1517,6 +1544,9 @@
      "sandel-duggal-center-for-plastic-surgery-annapolis-md",
      "meg-fox-aesthetics-annapolis-md",
      "maryland-wellness-aesthetics-crofton-md"
+    ],
+    "boston": [
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma"
     ],
     "charlotte": [
      "omni-medspa-huntersville-nc",
@@ -1664,8 +1694,8 @@
     "MOTS c",
     "MOTSc"
    ],
-   "clinic_count": 80,
-   "city_count": 23,
+   "clinic_count": 81,
+   "city_count": 24,
    "page_url": "https://getpept.io/peptides/mots-c/",
    "clinics_by_city": {
     "atlanta": [
@@ -1683,6 +1713,9 @@
     "baltimore": [
      "maryland-wellness-aesthetics-crofton-md",
      "unalome-house-severna-park-md"
+    ],
+    "boston": [
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma"
     ],
     "charlotte": [
      "hydralive-therapy-huntersville-nc"
@@ -1804,8 +1837,8 @@
     "AOD 9604",
     "AOD9604"
    ],
-   "clinic_count": 60,
-   "city_count": 21,
+   "clinic_count": 61,
+   "city_count": 22,
    "page_url": "https://getpept.io/peptides/aod-9604/",
    "clinics_by_city": {
     "atlanta": [
@@ -1820,6 +1853,9 @@
     ],
     "baltimore": [
      "chesapeake-express-iv-wellness-and-aesthetics-annapolis-md"
+    ],
+    "boston": [
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma"
     ],
     "charlotte": [
      "inshapemd-charlotte-nc"
@@ -2041,8 +2077,8 @@
     "Epithalon",
     "Epithalamin"
    ],
-   "clinic_count": 54,
-   "city_count": 21,
+   "clinic_count": 55,
+   "city_count": 22,
    "page_url": "https://getpept.io/peptides/epitalon/",
    "clinics_by_city": {
     "atlanta": [
@@ -2056,6 +2092,9 @@
      "gonstead-chiropractic-wellness-atx-austin-tx",
      "skin-by-deep-roots-cedar-park-tx",
      "forever-glow-aesthetics-wellness-leander-tx"
+    ],
+    "boston": [
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma"
     ],
     "charlotte": [
      "inshapemd-charlotte-nc",
@@ -2151,8 +2190,8 @@
     "N-Acetyl Selank Amidate",
     "N-Acetyl Selank"
    ],
-   "clinic_count": 54,
-   "city_count": 19,
+   "clinic_count": 55,
+   "city_count": 20,
    "page_url": "https://getpept.io/peptides/selank/",
    "clinics_by_city": {
     "atlanta": [
@@ -2169,6 +2208,9 @@
     ],
     "baltimore": [
      "unalome-house-severna-park-md"
+    ],
+    "boston": [
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma"
     ],
     "chicago": [
      "better-med-spa-wellness-chicago-il",
@@ -2257,8 +2299,8 @@
     "N-Acetyl Semax Amidate",
     "N-Acetyl Semax"
    ],
-   "clinic_count": 53,
-   "city_count": 18,
+   "clinic_count": 54,
+   "city_count": 19,
    "page_url": "https://getpept.io/peptides/semax/",
    "clinics_by_city": {
     "atlanta": [
@@ -2275,6 +2317,9 @@
     ],
     "baltimore": [
      "unalome-house-severna-park-md"
+    ],
+    "boston": [
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma"
     ],
     "chicago": [
      "better-med-spa-wellness-chicago-il",
@@ -2361,8 +2406,8 @@
     "Thymosin β-4",
     "Thymosin β4"
    ],
-   "clinic_count": 47,
-   "city_count": 18,
+   "clinic_count": 48,
+   "city_count": 19,
    "page_url": "https://getpept.io/peptides/thymosin-beta-4/",
    "clinics_by_city": {
     "atlanta": [
@@ -2376,6 +2421,9 @@
     "baltimore": [
      "belcara-health-baltimore-md",
      "unalome-house-severna-park-md"
+    ],
+    "boston": [
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma"
     ],
     "charlotte": [
      "truvive-clinic-weight-loss-and-wellness-charlotte-nc"
@@ -2455,8 +2503,8 @@
    "slug": "kpv",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 45,
-   "city_count": 21,
+   "clinic_count": 46,
+   "city_count": 22,
    "page_url": "https://getpept.io/peptides/kpv/",
    "clinics_by_city": {
     "atlanta": [
@@ -2471,6 +2519,9 @@
     ],
     "baltimore": [
      "meg-fox-aesthetics-annapolis-md"
+    ],
+    "boston": [
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma"
     ],
     "charlotte": [
      "omni-medspa-huntersville-nc"
@@ -3162,8 +3213,8 @@
     "Wegovy",
     "Rybelsus"
    ],
-   "clinic_count": 218,
-   "city_count": 28,
+   "clinic_count": 221,
+   "city_count": 29,
    "page_url": "https://getpept.io/peptides/semaglutide/",
    "clinics_by_city": {
     "atlanta": [
@@ -3195,6 +3246,10 @@
      "women-s-health-and-cosmetic-services-of-maryland-glen-burnie-md",
      "pure360-spa-and-aesthetics-westminster-md",
      "gameday-men-s-health-annapolis-annapolis-md"
+    ],
+    "boston": [
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma",
+     "neem-medical-spa-winchester-ma"
     ],
     "boulder": [
      "onus-iv-plus-longevity-boulder-boulder-co"
@@ -3325,6 +3380,7 @@
      "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "care-nashville-brentwood-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
+     "harpeth-valley-health-center-bellevue-tn",
      "radiant-health-wellness-murfreesboro-tn",
      "outreach-wellness-murfreesboro-tn",
      "belcourt-aesthetics-nashville-tn"
@@ -3450,8 +3506,8 @@
     "Mounjaro",
     "Zepbound"
    ],
-   "clinic_count": 211,
-   "city_count": 28,
+   "clinic_count": 213,
+   "city_count": 29,
    "page_url": "https://getpept.io/peptides/tirzepatide/",
    "clinics_by_city": {
     "atlanta": [
@@ -3482,6 +3538,9 @@
      "women-s-health-and-cosmetic-services-of-maryland-glen-burnie-md",
      "pure360-spa-and-aesthetics-westminster-md",
      "gameday-men-s-health-annapolis-annapolis-md"
+    ],
+    "boston": [
+     "renew-iv-therapy-and-wellness-andover-ma-andover-ma"
     ],
     "boulder": [
      "onus-iv-plus-longevity-boulder-boulder-co"
@@ -3566,7 +3625,8 @@
     "houston": [
      "aevum-restorative-houston-tx",
      "ivitality-md-houston-tx",
-     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx"
+     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx",
+     "ricardo-m-bonnor-md-facs-houston-tx"
     ],
     "los-angeles": [
      "naya-wellness-chatsworth-ca",
