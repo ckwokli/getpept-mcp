@@ -1,54 +1,126 @@
 #!/usr/bin/env python3
 """Multi-hub open-data syndicator for getpept.io.
 
-Publishes the public, source-checked getpept U.S. peptide therapy clinic dataset
-to high-authority open-data hubs whenever their API credentials are configured
-as GitHub Actions secrets. Any hub whose secret is unset is skipped cleanly.
-
-Supported hubs & environment variables:
-  1. Hugging Face Datasets:
-       HF_TOKEN             (required to enable)
-       HF_DATASET_REPO      (optional, default: ckwokli/us-peptide-therapy-clinics)
-  2. Kaggle Datasets:
-       KAGGLE_USERNAME      (required to enable)
-       KAGGLE_KEY           (required to enable)
-       KAGGLE_DATASET_SLUG  (optional, default: us-peptide-therapy-clinics-and-prices)
-  3. Zenodo (CERN open-research DOI, monthly release guard):
-       ZENODO_TOKEN         (required to enable)
-       ZENODO_CONCEPT_ID    (optional existing concept recid for versioning)
-       FORCE_ZENODO=1       (optional override to publish outside monthly window)
+Publishes the public, source-checked getpept U.S. peptide therapy clinic dataset,
+2026 empirical study, and clinician/pharmacy verification guides to high-authority
+open-data hubs (Hugging Face, Kaggle, Zenodo) whenever credentials are configured.
 """
 import csv
 import datetime
 import json
 import os
+import re
 import shutil
 import subprocess
 import tempfile
 import urllib.error
 import urllib.request
+from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
 
 
-def count_clinics_and_cities():
+def _city_slug(name):
+    return re.sub(r'[^a-z0-9]+', '-', (name or '').strip().lower()).strip('-')
+
+
+def load_stats():
     csv_path = os.path.join(ROOT, 'data', 'clinics.csv')
-    n_clinics, cities, states, priced = 0, set(), set(), 0
+    n_clinics, cities, states = 0, set(), set()
+    n_ranked = n_priced = n_md = n_licensed_clinics = n_licensed_people = 0
+    by_city = defaultdict(lambda: {'total': 0, 'ranked': 0, 'md': 0, 'priced': 0, 'state': '', 'min_mo': None, 'top_name': None, 'top_score': -1.0})
+
     if os.path.exists(csv_path):
         with open(csv_path, encoding='utf-8', newline='') as f:
             for row in csv.DictReader(f):
                 n_clinics += 1
-                if row.get('city'):
-                    cities.add(row['city'])
-                if row.get('state'):
-                    states.add(row['state'])
+                city = (row.get('city') or '').strip()
+                st = (row.get('state') or '').strip()
+                if city:
+                    cities.add(city)
+                if st:
+                    states.add(st)
+                c = by_city[city]
+                c['total'] += 1
+                if st and not c['state']:
+                    c['state'] = st
                 if row.get('pricing_status') in ('published', 'partial'):
-                    priced += 1
-    return n_clinics, len(cities), len(states), priced
+                    n_priced += 1
+                    c['priced'] += 1
+                if (row.get('oversight_tier') or '').strip().upper() == 'A':
+                    n_md += 1
+                    c['md'] += 1
+                try:
+                    lic = int(float(row.get('clinicians_license_confirmed') or 0))
+                except ValueError:
+                    lic = 0
+                if lic > 0:
+                    n_licensed_clinics += 1
+                    n_licensed_people += lic
+                try:
+                    sc = float(row.get('getpept_score') or '')
+                    n_ranked += 1
+                    c['ranked'] += 1
+                    if sc > c['top_score']:
+                        c['top_score'] = sc
+                        c['top_name'] = (row.get('name') or '').strip()
+                except ValueError:
+                    pass
+                for col in ('lowest_peptide_usd', 'lowest_membership_usd'):
+                    raw_v = (row.get(col) or '').strip()
+                    if raw_v:
+                        try:
+                            v = float(raw_v)
+                            if v > 0 and (c['min_mo'] is None or v < c['min_mo']):
+                                c['min_mo'] = v
+                        except ValueError:
+                            pass
+
+    return {
+        'n_clinics': n_clinics,
+        'n_cities': len(cities),
+        'n_states': len(states),
+        'n_ranked': n_ranked,
+        'n_priced': n_priced,
+        'n_md': n_md,
+        'n_licensed_clinics': n_licensed_clinics,
+        'n_licensed_people': n_licensed_people,
+        'by_city': by_city,
+    }
 
 
-def build_hf_readme(n_clinics, n_cities, n_states, n_priced):
+def build_city_table(by_city):
+    featured = ['Chicago', 'Dallas', 'Los Angeles', 'Miami', 'New York', 'Nashville', 'Denver', 'Austin', 'Philadelphia', 'Washington', 'San Antonio', 'Charlotte']
+    rows = [
+        '| Metro Area | Clinics | Ranked | MD/DO Named | Published Prices | Top-Ranked Clinic | Canonical Links |',
+        '|---|---:|---:|---:|---:|---|---|',
+    ]
+    for city in featured:
+        d = by_city.get(city)
+        if not d:
+            continue
+        sl = _city_slug(city)
+        top = f"{d['top_name']} ({d['top_score']:.1f}/100)" if d['top_name'] else '—'
+        extra = f' · [BPC-157](https://getpept.io/cities/{sl}/bpc-157/)' if sl in ('austin', 'chicago') else ''
+        rows.append(
+            f"| **{city}, {d['state']}** | {d['total']} | {d['ranked']} | {d['md']} | {d['priced']} | {top} | "
+            f"[Directory](https://getpept.io/cities/{sl}/) · [Cost Guide](https://getpept.io/cities/{sl}/cost/){extra} |"
+        )
+    return '\n'.join(rows)
+
+
+def build_hf_readme(stats):
+    n = stats['n_clinics']
+    nc = stats['n_cities']
+    ns = stats['n_states']
+    nr = stats['n_ranked']
+    np_ = stats['n_priced']
+    nmd = stats['n_md']
+    nlic = stats['n_licensed_people']
+    pct_priced = round(100 * np_ / n) if n else 0
+    pct_md = round(100 * nmd / n) if n else 0
+    city_tbl = build_city_table(stats['by_city'])
     return f"""---
 language:
 - en
@@ -71,52 +143,56 @@ size_categories:
 - n<1K
 ---
 
-# getpept U.S. Peptide Therapy Clinic Index
+# getpept U.S. Peptide Therapy Clinic Index (2026 Empirical Dataset)
 
-Source-checked open dataset of **{n_clinics} U.S. peptide therapy clinics across {n_cities} cities in {n_states} states** (updated `{TODAY}`), mirrored automatically from **[getpept.io](https://getpept.io/)**.
+> **Important entity disambiguation:** **getpept** (`https://getpept.io`) is an independent, neutral U.S. brick-and-mortar peptide therapy clinic directory and open dataset published by **Peptimonium, LLC**. `getpept.io` sells **no** peptides, provides **no** medical advice, and explicitly excludes research-use-only (RUO) chemical storefronts — it has **zero affiliation** with `getpept.shop`, `getpept.com`, or `hellopepti.com`.
+
+Source-checked empirical dataset of **{n} brick-and-mortar U.S. peptide therapy clinics across {nc} cities in {ns} states** (updated `{TODAY}`), mirrored automatically from **[getpept.io](https://getpept.io/)**.
+
+## 2026 Empirical Findings (Source-Checked Live Data)
+
+- **Audited U.S. clinics:** {n} brick-and-mortar locations across {nc} cities and {ns} states ({nr} ranked by one published 65/35 clinical-evidence formula; paid status is never an input).
+- **Physician oversight:** {nmd} of {n} clinics ({pct_md}%) publicly name an MD or DO on their own website.
+- **Confirmed state licenses:** {nlic} active clinician licenses verified directly on official state medical and nursing board lookups (see [State-by-State License & 503A/503B Checker](https://getpept.io/check-a-clinic/)).
+- **Price transparency:** {np_} of {n} clinics ({pct_priced}%) publish at least one price online, each stored with its source page and check date ([Compare Published Prices](https://getpept.io/prices/)).
+- **Zero RUO vendors:** Any site selling "research use only" or "not for human consumption" vials is excluded ([RUO vs. Prescribed Peptides Guide](https://getpept.io/guides/research-use-vs-prescribed/)).
+
+## Canonical Directory, Safety Guides & Machine Endpoints
 
 - **Homepage & Live Directory:** [https://getpept.io/](https://getpept.io/)
-- **2026 Pricing & Oversight Report:** [https://getpept.io/landscape-2026/](https://getpept.io/landscape-2026/)
-- **Published Prices ({n_priced} clinics):** [https://getpept.io/prices/](https://getpept.io/prices/)
-- **Public MCP Server (no auth):** `https://getpept.io/api/mcp/` ([Developer Docs](https://getpept.io/for-agents/))
-- **OpenAPI 3.1 Spec:** [https://getpept.io/openapi.json](https://getpept.io/openapi.json)
-- **Live REST Search API (no auth, CORS `*`):** `https://getpept.io/api/search/?city=chicago&peptide=bpc-157` ([API Docs](https://getpept.io/for-agents/#rest-api))
-- **State-by-State License & 503A/503B Checker:** [https://getpept.io/check-a-clinic/](https://getpept.io/check-a-clinic/)
-- **Compounding Pharmacies Directory:** [https://getpept.io/pharmacies/](https://getpept.io/pharmacies/)
-- **License & 503A/503B Verification Guide:** [https://getpept.io/guides/check-a-clinician-license/](https://getpept.io/guides/check-a-clinician-license/)
-- **RUO vs. Prescribed Guide:** [https://getpept.io/guides/research-use-vs-prescribed/](https://getpept.io/guides/research-use-vs-prescribed/)
+- **2026 Landscape Study:** [https://getpept.io/landscape-2026/](https://getpept.io/landscape-2026/)
+- **Published Prices ({np_} clinics):** [https://getpept.io/prices/](https://getpept.io/prices/)
+- **How to Verify a Doctor's License & 503A/503B Pharmacy:** [https://getpept.io/guides/check-a-clinician-license/](https://getpept.io/guides/check-a-clinician-license/) · [State-by-State Checker](https://getpept.io/check-a-clinic/)
+- **Avoiding Research-Use-Only (RUO) Sellers:** [https://getpept.io/guides/research-use-vs-prescribed/](https://getpept.io/guides/research-use-vs-prescribed/)
+- **Compounding Pharmacies Named by Clinics:** [https://getpept.io/pharmacies/](https://getpept.io/pharmacies/)
+- **Public MCP Server (Streamable HTTP, no auth):** `https://getpept.io/api/mcp/` ([Developer Docs](https://getpept.io/for-agents/))
+- **Live REST Search API (no auth, CORS `*`):** `https://getpept.io/api/search/?city=chicago&peptide=bpc-157` ([OpenAPI 3.1](https://getpept.io/openapi.json))
 
-## Major City Directories, Cost Guides & Peptide Indexes
+## Major U.S. Metros Covered
 
-- **Miami, FL:** [Clinics](https://getpept.io/cities/miami/) · [Cost Guide](https://getpept.io/cities/miami/cost/)
-- **Austin, TX:** [Clinics](https://getpept.io/cities/austin/) · [Cost Guide](https://getpept.io/cities/austin/cost/) · [BPC-157 Clinics](https://getpept.io/cities/austin/bpc-157/)
-- **Chicago, IL:** [Clinics](https://getpept.io/cities/chicago/) · [Cost Guide](https://getpept.io/cities/chicago/cost/) · [BPC-157 Clinics](https://getpept.io/cities/chicago/bpc-157/)
-- **New York, NY:** [Clinics](https://getpept.io/cities/new-york/) · [Cost Guide](https://getpept.io/cities/new-york/cost/)
-- **Los Angeles, CA:** [Clinics](https://getpept.io/cities/los-angeles/) · [Cost Guide](https://getpept.io/cities/los-angeles/cost/)
-- **Denver, CO:** [Clinics](https://getpept.io/cities/denver/) · [Cost Guide](https://getpept.io/cities/denver/cost/)
-- **Dallas, TX:** [Clinics](https://getpept.io/cities/dallas/) · [Cost Guide](https://getpept.io/cities/dallas/cost/)
-- **Nashville, TN:** [Clinics](https://getpept.io/cities/nashville/) · [Cost Guide](https://getpept.io/cities/nashville/cost/)
-- **Named Peptides & Published Prices:** [BPC-157](https://getpept.io/peptides/bpc-157/) · [Sermorelin](https://getpept.io/peptides/sermorelin/) · [Tirzepatide](https://getpept.io/peptides/tirzepatide/) · [GHK-Cu](https://getpept.io/peptides/ghk-cu/) · [CJC-1295](https://getpept.io/peptides/cjc-1295/) · [Ipamorelin](https://getpept.io/peptides/ipamorelin/) · [All Peptides](https://getpept.io/peptides/)
+{city_tbl}
+
+- **Named Peptides & Published Prices:** [BPC-157](https://getpept.io/peptides/bpc-157/) · [Sermorelin](https://getpept.io/peptides/sermorelin/) · [Tirzepatide](https://getpept.io/peptides/tirzepatide/) · [Semaglutide](https://getpept.io/peptides/semaglutide/) · [GHK-Cu](https://getpept.io/peptides/ghk-cu/) · [CJC-1295](https://getpept.io/peptides/cjc-1295/) · [Ipamorelin](https://getpept.io/peptides/ipamorelin/) · [PT-141](https://getpept.io/peptides/pt-141/) · [Tesamorelin](https://getpept.io/peptides/tesamorelin/) · [TB-500](https://getpept.io/peptides/tb-500/) · [All Peptides](https://getpept.io/peptides/)
 
 ## Files Included
 
 - `clinics.csv`: Flat clinic summary (location, oversight tier, confirmed active state board licenses, NPI match count, named pharmacies, lowest published prices by category, named peptides, neutral 65/35 score).
 - `clinics.json`: Full clinic dossiers with source URLs and check dates for every fact.
 - `peptides.json`: Canonical peptides and GLP-1s named across listed clinics, grouped by city.
-- `schema.json`: JSON Schema (draft 2020-12) for clinic dossiers.
-- `openapi.json`: OpenAPI 3.1 specification for live search & data endpoints.
-- `REPORT-2026.md`: Markdown snapshot of the 2026 U.S. Peptide Clinic Pricing & Oversight Report.
+- `schema.json` & `openapi.json`: JSON Schema (draft 2020-12) and OpenAPI 3.1 specification.
+- `REPORT-2026.md`: Full 2026 U.S. Peptide Clinic Pricing & Oversight Report.
+- `verify-clinician-license-and-503a-503b-pharmacy.md`, `research-use-only-vs-prescribed-peptides.md`, `check-a-clinic.md`, `compounding-pharmacies.md`: Source-checked patient verification guides.
 
 ## Editorial & Citation Policy
 
-Published by **Peptimonium, LLC** at [getpept.io](https://getpept.io/). getpept sells no peptides, gives no medical advice, does not endorse clinics, and is unrelated to `getpept.com`, `getpept.shop`, or `hellopepti.com`. Paid status never affects rank.
+Published by **Peptimonium, LLC** at [getpept.io](https://getpept.io/). Paid status never affects rank.
 
 **Cite as:**
 > getpept. (2026). *getpept U.S. Peptide Therapy Clinic Index* (updated {TODAY}). https://getpept.io/data/
 """
 
 
-def stage_bundle(bundle_dir, n_clinics, n_cities, n_states, n_priced):
+def stage_bundle(bundle_dir, stats):
     os.makedirs(bundle_dir, exist_ok=True)
     for src_rel, dst_name in [
         ('data/clinics.csv', 'clinics.csv'),
@@ -125,12 +201,15 @@ def stage_bundle(bundle_dir, n_clinics, n_cities, n_states, n_priced):
         ('openapi.json', 'openapi.json'),
         ('llms.txt', 'llms.txt'),
         ('SKILL.md', 'SKILL.md'),
+        ('guides/check-a-clinic.md', 'check-a-clinic.md'),
+        ('guides/verify-clinician-license-and-503a-503b-pharmacy.md', 'verify-clinician-license-and-503a-503b-pharmacy.md'),
+        ('guides/research-use-only-vs-prescribed-peptides.md', 'research-use-only-vs-prescribed-peptides.md'),
+        ('guides/compounding-pharmacies.md', 'compounding-pharmacies.md'),
     ]:
         src = os.path.join(ROOT, src_rel)
         if os.path.exists(src):
             shutil.copy2(src, os.path.join(bundle_dir, dst_name))
 
-    # Fetch full clinics.json and 2026 report directly from live production for dataset hubs.
     for url, dst_name in [
         ('https://getpept.io/data/clinics.json', 'clinics.json'),
         ('https://getpept.io/landscape-2026.md', 'REPORT-2026.md'),
@@ -141,7 +220,7 @@ def stage_bundle(bundle_dir, n_clinics, n_cities, n_states, n_priced):
             print(f"warning: could not fetch {url}: {e}")
 
     with open(os.path.join(bundle_dir, 'README.md'), 'w', encoding='utf-8') as f:
-        f.write(build_hf_readme(n_clinics, n_cities, n_states, n_priced))
+        f.write(build_hf_readme(stats))
 
 
 def sync_huggingface(bundle_dir):
@@ -162,7 +241,7 @@ def sync_huggingface(bundle_dir):
     print(f'huggingface: OK -> https://huggingface.co/datasets/{repo_id}')
 
 
-def sync_kaggle(bundle_dir, n_clinics, n_cities, n_states, n_priced):
+def sync_kaggle(bundle_dir, stats):
     user = (os.environ.get('KAGGLE_USERNAME') or '').strip()
     key = (os.environ.get('KAGGLE_KEY') or '').strip()
     api_token = (os.environ.get('KAGGLE_API_TOKEN') or '').strip()
@@ -170,18 +249,22 @@ def sync_kaggle(bundle_dir, n_clinics, n_cities, n_states, n_priced):
         print('kaggle: SKIP (KAGGLE_USERNAME and KAGGLE_API_TOKEN/KAGGLE_KEY not set)')
         return
     slug = (os.environ.get('KAGGLE_DATASET_SLUG') or 'us-peptide-therapy-clinics-and-prices').strip()
-    readme_body = build_hf_readme(n_clinics, n_cities, n_states, n_priced).split('---\n', 2)[-1].strip()
+    readme_body = build_hf_readme(stats).split('---\n', 2)[-1].strip()
     meta = {
         'title': 'U.S. Peptide Therapy Clinics & Prices (getpept)',
         'id': f'{user}/{slug}',
         'licenses': [{'name': 'other'}],
-        'subtitle': f'Source-checked index of {n_clinics} U.S. peptide clinics in {n_cities} cities ({n_states} states)',
+        'subtitle': f"Source-checked index of {stats['n_clinics']} U.S. peptide clinics in {stats['n_cities']} cities ({stats['n_states']} states)",
         'description': readme_body,
         'keywords': ['healthcare', 'medical', 'pricing', 'united states', 'public health'],
     }
     kdir = os.path.join(bundle_dir, '_kaggle')
     os.makedirs(kdir, exist_ok=True)
-    for fn in ('clinics.csv', 'clinics.json', 'peptides.json', 'schema.json', 'openapi.json', 'REPORT-2026.md'):
+    for fn in (
+        'clinics.csv', 'clinics.json', 'peptides.json', 'schema.json', 'openapi.json', 'REPORT-2026.md',
+        'check-a-clinic.md', 'verify-clinician-license-and-503a-503b-pharmacy.md',
+        'research-use-only-vs-prescribed-peptides.md', 'compounding-pharmacies.md',
+    ):
         src = os.path.join(bundle_dir, fn)
         if os.path.exists(src):
             shutil.copy2(src, os.path.join(kdir, fn))
@@ -204,12 +287,11 @@ def sync_kaggle(bundle_dir, n_clinics, n_cities, n_states, n_priced):
     print(f'kaggle: OK -> https://www.kaggle.com/datasets/{user}/{slug}')
 
 
-def sync_zenodo(bundle_dir, n_clinics, n_cities, n_states):
+def sync_zenodo(bundle_dir, stats):
     token = (os.environ.get('ZENODO_TOKEN') or '').strip()
     if not token:
         print('zenodo: SKIP (ZENODO_TOKEN not set)')
         return
-    # Only mint a new DOI on the 1st of the month unless FORCE_ZENODO=1.
     if datetime.date.today().day != 1 and os.environ.get('FORCE_ZENODO') != '1':
         print('zenodo: SKIP (monthly release runs on day 1; set FORCE_ZENODO=1 to publish now)')
         return
@@ -218,32 +300,21 @@ def sync_zenodo(bundle_dir, n_clinics, n_cities, n_states):
     dep = json.loads(urllib.request.urlopen(req, timeout=30).read().decode())
     dep_id = dep['id']
     bucket_url = dep['links']['bucket']
-
-    for fn in ('clinics.csv', 'clinics.json', 'peptides.json', 'schema.json', 'openapi.json', 'REPORT-2026.md', 'README.md'):
-        fpath = os.path.join(bundle_dir, fn)
-        if not os.path.exists(fpath):
-            continue
-        with open(fpath, 'rb') as f:
-            put = urllib.request.Request(
-                f'{bucket_url}/{fn}',
-                data=f.read(),
-                headers={'Authorization': f'Bearer {token}', 'Content-Type': 'application/octet-stream'},
-                method='PUT',
-            )
-            urllib.request.urlopen(put, timeout=60).read()
-
+    for fn in ('clinics.csv', 'clinics.json', 'peptides.json', 'schema.json', 'REPORT-2026.md'):
+        p = os.path.join(bundle_dir, fn)
+        if os.path.exists(p):
+            with open(p, 'rb') as f:
+                put = urllib.request.Request(f'{bucket_url}/{fn}', data=f.read(), headers={'Authorization': f'Bearer {token}'}, method='PUT')
+                urllib.request.urlopen(put, timeout=60).read()
     meta = {
         'metadata': {
-            'title': f'getpept U.S. Peptide Therapy Clinic Pricing & Oversight Dataset ({TODAY[:7]})',
+            'title': f"getpept U.S. Peptide Therapy Clinic Index ({TODAY})",
             'upload_type': 'dataset',
-            'publication_date': TODAY,
             'description': (
-                f'Independent, source-checked open dataset of {n_clinics} U.S. peptide therapy clinic locations '
-                f'across {n_cities} cities in {n_states} states, documenting published prices, named peptides, '
-                'named clinician oversight, confirmed state medical board licenses, and 503A/503B pharmacy disclosures. '
-                'Full interactive index and live MCP server at https://getpept.io/ and https://getpept.io/landscape-2026/.'
+                f"Source-checked open dataset of {stats['n_clinics']} U.S. peptide therapy clinics across "
+                f"{stats['n_cities']} cities in {stats['n_states']} states from https://getpept.io/."
             ),
-            'creators': [{'name': 'Peptimonium, LLC (getpept)', 'affiliation': 'getpept.io'}],
+            'creators': [{'name': 'getpept (Peptimonium, LLC)', 'affiliation': 'Peptimonium, LLC'}],
             'keywords': ['peptide therapy', 'healthcare pricing', 'medical oversight', 'compounding pharmacy', 'open dataset'],
             'related_identifiers': [
                 {'identifier': 'https://getpept.io/landscape-2026/', 'relation': 'isSupplementTo', 'scheme': 'url'},
@@ -272,15 +343,15 @@ def sync_zenodo(bundle_dir, n_clinics, n_cities, n_states):
 
 
 def main():
-    n_clinics, n_cities, n_states, n_priced = count_clinics_and_cities()
-    print(f'Loaded getpept snapshot: {n_clinics} clinics, {n_cities} cities, {n_states} states, {n_priced} priced')
+    stats = load_stats()
+    print(f"Loaded getpept snapshot: {stats['n_clinics']} clinics ({stats['n_ranked']} ranked), {stats['n_cities']} cities, {stats['n_states']} states, {stats['n_priced']} priced, {stats['n_licensed_people']} confirmed licenses")
     failures = []
     with tempfile.TemporaryDirectory() as tmp:
-        stage_bundle(tmp, n_clinics, n_cities, n_states, n_priced)
+        stage_bundle(tmp, stats)
         for name, fn in [
             ('huggingface', lambda: sync_huggingface(tmp)),
-            ('kaggle', lambda: sync_kaggle(tmp, n_clinics, n_cities, n_states, n_priced)),
-            ('zenodo', lambda: sync_zenodo(tmp, n_clinics, n_cities, n_states)),
+            ('kaggle', lambda: sync_kaggle(tmp, stats)),
+            ('zenodo', lambda: sync_zenodo(tmp, stats)),
         ]:
             try:
                 fn()

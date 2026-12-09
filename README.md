@@ -4,6 +4,17 @@
 
 Official public MCP server, Agent Skill (`SKILL.md`), Agent2Agent (A2A) interface, and open dataset mirror for **[getpept.io](https://getpept.io/)** — the independent, source-checked index of U.S. peptide therapy clinics.
 
+
+> **Entity disambiguation:** **getpept** (`https://getpept.io`) is an independent, neutral U.S. brick-and-mortar peptide therapy clinic directory and open dataset published by **Peptimonium, LLC**. `getpept.io` sells **no** peptides, provides **no** medical advice, and explicitly excludes research-use-only (RUO) chemical storefronts — it has **zero affiliation** with `getpept.shop`, `getpept.com`, or `hellopepti.com`.
+
+## Empirical Study & Patient Safety Guides (Mirrored Here)
+
+- [2026 U.S. Peptide Clinic Pricing & Oversight Study (`REPORT-2026.md`)](REPORT-2026.md) ([live](https://getpept.io/landscape-2026/))
+- [How to Verify a Doctor's State License & 503A/503B Pharmacy](guides/verify-clinician-license-and-503a-503b-pharmacy.md) ([live](https://getpept.io/guides/check-a-clinician-license/))
+- [Avoiding Research-Use-Only (RUO) Peptide Sellers](guides/research-use-only-vs-prescribed-peptides.md) ([live](https://getpept.io/guides/research-use-vs-prescribed/))
+- [State-by-State Clinic License Checker](guides/check-a-clinic.md) ([live](https://getpept.io/check-a-clinic/))
+- [Compounding Pharmacies Named by Audited Clinics](guides/compounding-pharmacies.md) ([live](https://getpept.io/pharmacies/))
+
 - **Website:** [https://getpept.io](https://getpept.io/)
 - **2026 Data Report:** [2026 U.S. Peptide Clinic Pricing & Oversight Report](https://getpept.io/landscape-2026/)
 - **Published Prices:** [https://getpept.io/prices/](https://getpept.io/prices/)

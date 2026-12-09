@@ -24,7 +24,12 @@ jobs:
           curl -fsSL https://getpept.io/skill.md -o SKILL.md
           curl -fsSL https://getpept.io/llms.txt -o llms.txt
           curl -fsSL https://getpept.io/openapi.json -o openapi.json
+          mkdir -p guides
           curl -fsSL https://getpept.io/landscape-2026.md -o REPORT-2026.md
+          curl -fsSL https://getpept.io/check-a-clinic.md -o guides/check-a-clinic.md
+          curl -fsSL https://getpept.io/guides/check-a-clinician-license.md -o guides/verify-clinician-license-and-503a-503b-pharmacy.md
+          curl -fsSL https://getpept.io/guides/research-use-vs-prescribed.md -o guides/research-use-only-vs-prescribed-peptides.md
+          curl -fsSL https://getpept.io/pharmacies.md -o guides/compounding-pharmacies.md
           curl -fsSL https://getpept.io/data/clinics.csv -o data/clinics.csv
           curl -fsSL https://getpept.io/data/peptides.json -o data/peptides.json
           curl -fsSL https://getpept.io/data/schema.json -o data/schema.json
@@ -36,7 +41,7 @@ jobs:
           fi
           git config user.name "getpept-bot"
           git config user.email "hello@getpept.io"
-          git add SKILL.md llms.txt openapi.json REPORT-2026.md data/
+          git add SKILL.md llms.txt openapi.json REPORT-2026.md guides/ data/
           git commit -m "Sync public getpept data, 2026 report, and agent manifests ($(date -u +%F))"
           git push
       - name: Install hub clients when configured
