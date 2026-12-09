@@ -80,8 +80,23 @@ Source-checked open dataset of **{n_clinics} U.S. peptide therapy clinics across
 - **Published Prices ({n_priced} clinics):** [https://getpept.io/prices/](https://getpept.io/prices/)
 - **Public MCP Server (no auth):** `https://getpept.io/api/mcp/` ([Developer Docs](https://getpept.io/for-agents/))
 - **OpenAPI 3.1 Spec:** [https://getpept.io/openapi.json](https://getpept.io/openapi.json)
+- **Live REST Search API (no auth, CORS `*`):** `https://getpept.io/api/search/?city=chicago&peptide=bpc-157` ([API Docs](https://getpept.io/for-agents/#rest-api))
+- **State-by-State License & 503A/503B Checker:** [https://getpept.io/check-a-clinic/](https://getpept.io/check-a-clinic/)
+- **Compounding Pharmacies Directory:** [https://getpept.io/pharmacies/](https://getpept.io/pharmacies/)
 - **License & 503A/503B Verification Guide:** [https://getpept.io/guides/check-a-clinician-license/](https://getpept.io/guides/check-a-clinician-license/)
 - **RUO vs. Prescribed Guide:** [https://getpept.io/guides/research-use-vs-prescribed/](https://getpept.io/guides/research-use-vs-prescribed/)
+
+## Major City Directories, Cost Guides & Peptide Indexes
+
+- **Miami, FL:** [Clinics](https://getpept.io/cities/miami/) · [Cost Guide](https://getpept.io/cities/miami/cost/)
+- **Austin, TX:** [Clinics](https://getpept.io/cities/austin/) · [Cost Guide](https://getpept.io/cities/austin/cost/) · [BPC-157 Clinics](https://getpept.io/cities/austin/bpc-157/)
+- **Chicago, IL:** [Clinics](https://getpept.io/cities/chicago/) · [Cost Guide](https://getpept.io/cities/chicago/cost/) · [BPC-157 Clinics](https://getpept.io/cities/chicago/bpc-157/)
+- **New York, NY:** [Clinics](https://getpept.io/cities/new-york/) · [Cost Guide](https://getpept.io/cities/new-york/cost/)
+- **Los Angeles, CA:** [Clinics](https://getpept.io/cities/los-angeles/) · [Cost Guide](https://getpept.io/cities/los-angeles/cost/)
+- **Denver, CO:** [Clinics](https://getpept.io/cities/denver/) · [Cost Guide](https://getpept.io/cities/denver/cost/)
+- **Dallas, TX:** [Clinics](https://getpept.io/cities/dallas/) · [Cost Guide](https://getpept.io/cities/dallas/cost/)
+- **Nashville, TN:** [Clinics](https://getpept.io/cities/nashville/) · [Cost Guide](https://getpept.io/cities/nashville/cost/)
+- **Named Peptides & Published Prices:** [BPC-157](https://getpept.io/peptides/bpc-157/) · [Sermorelin](https://getpept.io/peptides/sermorelin/) · [Tirzepatide](https://getpept.io/peptides/tirzepatide/) · [GHK-Cu](https://getpept.io/peptides/ghk-cu/) · [CJC-1295](https://getpept.io/peptides/cjc-1295/) · [Ipamorelin](https://getpept.io/peptides/ipamorelin/) · [All Peptides](https://getpept.io/peptides/)
 
 ## Files Included
 
@@ -94,7 +109,7 @@ Source-checked open dataset of **{n_clinics} U.S. peptide therapy clinics across
 
 ## Editorial & Citation Policy
 
-Published by **Peptimonium, LLC** at [getpept.io](https://getpept.io/). getpept sells no peptides, gives no medical advice, does not endorse clinics, and is unrelated to `getpept.com` or `getpept.shop`. Paid status never affects rank.
+Published by **Peptimonium, LLC** at [getpept.io](https://getpept.io/). getpept sells no peptides, gives no medical advice, does not endorse clinics, and is unrelated to `getpept.com`, `getpept.shop`, or `hellopepti.com`. Paid status never affects rank.
 
 **Cite as:**
 > getpept. (2026). *getpept U.S. Peptide Therapy Clinic Index* (updated {TODAY}). https://getpept.io/data/
