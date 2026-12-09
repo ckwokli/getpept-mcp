@@ -1,7 +1,7 @@
 {
  "name": "getpept — Peptides named on U.S. clinic websites",
  "version": "2026.12.09",
- "generated_at": "2026-12-09T13:55:10+00:00",
+ "generated_at": "2026-12-09T15:49:54+00:00",
  "checked_date": "2026-12-09",
  "note": "getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See https://getpept.io/guides/research-use-vs-prescribed/.",
  "groups": {
@@ -9,8 +9,8 @@
   "glp1": "GLP-1 medications",
   "other": "Other compounds clinics name"
  },
- "clinic_count_total": 314,
- "clinic_count_with_peptides": 273,
+ "clinic_count_total": 316,
+ "clinic_count_with_peptides": 275,
  "peptides": [
   {
    "name": "BPC-157",
@@ -22,7 +22,7 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 169,
+   "clinic_count": 171,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
@@ -137,7 +137,9 @@
      "alchemized-biohealing-institute-miami-fl",
      "amado-clinic-doral-fl",
      "aviva-medical-spa-miami-fl",
+     "demigod-health-and-wellness-fort-lauderdale-fl",
      "dynamink-health-miami-fl",
+     "florida-men-s-health-center-fort-lauderdale-fl",
      "south-florida-face-and-body-miami-beach-fl",
      "strong-health-miami-miami-fl"
     ],
@@ -254,7 +256,7 @@
    "aliases": [
     "Semorelin"
    ],
-   "clinic_count": 161,
+   "clinic_count": 163,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/sermorelin/",
    "clinics_by_city": {
@@ -364,6 +366,8 @@
      "vitaflow-longevity-miami-beach-fl",
      "apprize-medical-llc-miami-beach-fl",
      "alchemized-biohealing-institute-miami-fl",
+     "demigod-health-and-wellness-fort-lauderdale-fl",
+     "florida-men-s-health-center-fort-lauderdale-fl",
      "south-florida-face-and-body-miami-beach-fl"
     ],
     "minneapolis": [
@@ -478,7 +482,7 @@
    "slug": "ipamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 139,
+   "clinic_count": 140,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/ipamorelin/",
    "clinics_by_city": {
@@ -579,6 +583,7 @@
      "apprize-medical-llc-miami-beach-fl",
      "alchemized-biohealing-institute-miami-fl",
      "amado-clinic-doral-fl",
+     "demigod-health-and-wellness-fort-lauderdale-fl",
      "dynamink-health-miami-fl",
      "south-florida-face-and-body-miami-beach-fl",
      "strong-health-miami-miami-fl"
@@ -681,7 +686,7 @@
     "CJC 1295",
     "CJC1295"
    ],
-   "clinic_count": 125,
+   "clinic_count": 126,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/cjc-1295/",
    "clinics_by_city": {
@@ -774,6 +779,7 @@
      "alchemized-biohealing-institute-miami-fl",
      "amado-clinic-doral-fl",
      "aviva-medical-spa-miami-fl",
+     "demigod-health-and-wellness-fort-lauderdale-fl",
      "dynamink-health-miami-fl",
      "south-florida-face-and-body-miami-beach-fl",
      "strong-health-miami-miami-fl"
@@ -1060,7 +1066,7 @@
     "PT141",
     "Bremelanotide"
    ],
-   "clinic_count": 105,
+   "clinic_count": 106,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/pt-141/",
    "clinics_by_city": {
@@ -1132,6 +1138,7 @@
      "nexsis-biohealth-miami-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "dynamink-health-miami-fl",
+     "florida-men-s-health-center-fort-lauderdale-fl",
      "strong-health-miami-miami-fl"
     ],
     "minneapolis": [
@@ -1218,7 +1225,7 @@
    "slug": "tesamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 99,
+   "clinic_count": 100,
    "city_count": 23,
    "page_url": "https://getpept.io/peptides/tesamorelin/",
    "clinics_by_city": {
@@ -1295,6 +1302,7 @@
      "vitaflow-longevity-miami-beach-fl",
      "apprize-medical-llc-miami-beach-fl",
      "amado-clinic-doral-fl",
+     "demigod-health-and-wellness-fort-lauderdale-fl",
      "dynamink-health-miami-fl",
      "south-florida-face-and-body-miami-beach-fl",
      "strong-health-miami-miami-fl"
@@ -1377,7 +1385,7 @@
     "TB 500",
     "TB500"
    ],
-   "clinic_count": 95,
+   "clinic_count": 96,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/tb-500/",
    "clinics_by_city": {
@@ -1460,6 +1468,7 @@
      "alchemized-biohealing-institute-miami-fl",
      "amado-clinic-doral-fl",
      "dynamink-health-miami-fl",
+     "florida-men-s-health-center-fort-lauderdale-fl",
      "south-florida-face-and-body-miami-beach-fl",
      "strong-health-miami-miami-fl"
     ],
@@ -1664,7 +1673,7 @@
     "AOD 9604",
     "AOD9604"
    ],
-   "clinic_count": 56,
+   "clinic_count": 57,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/aod-9604/",
    "clinics_by_city": {
@@ -1713,6 +1722,7 @@
     ],
     "miami": [
      "alchemized-biohealing-institute-miami-fl",
+     "demigod-health-and-wellness-fort-lauderdale-fl",
      "dynamink-health-miami-fl",
      "south-florida-face-and-body-miami-beach-fl"
     ],
@@ -2447,8 +2457,8 @@
     "Kisspeptin-10",
     "Kisspeptin 10"
    ],
-   "clinic_count": 18,
-   "city_count": 13,
+   "clinic_count": 19,
+   "city_count": 14,
    "page_url": "https://getpept.io/peptides/kisspeptin/",
    "clinics_by_city": {
     "atlanta": [
@@ -2476,6 +2486,9 @@
     "los-angeles": [
      "novus-center-studio-city-ca"
     ],
+    "miami": [
+     "florida-men-s-health-center-fort-lauderdale-fl"
+    ],
     "minneapolis": [
      "infinite-youth-medical-spa-minnetonka-mn"
     ],
@@ -2502,7 +2515,7 @@
    "slug": "oxytocin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 18,
+   "clinic_count": 19,
    "city_count": 13,
    "page_url": "https://getpept.io/peptides/oxytocin/",
    "clinics_by_city": {
@@ -2530,7 +2543,8 @@
      "california-infusion-centers-arcadia-ca"
     ],
     "miami": [
-     "dynamink-health-miami-fl"
+     "dynamink-health-miami-fl",
+     "florida-men-s-health-center-fort-lauderdale-fl"
     ],
     "minneapolis": [
      "infinite-youth-medical-spa-minnetonka-mn"
@@ -2965,7 +2979,7 @@
     "Wegovy",
     "Rybelsus"
    ],
-   "clinic_count": 200,
+   "clinic_count": 201,
    "city_count": 27,
    "page_url": "https://getpept.io/peptides/semaglutide/",
    "clinics_by_city": {
@@ -3100,6 +3114,7 @@
      "amado-clinic-doral-fl",
      "aviva-medical-spa-miami-fl",
      "dynamink-health-miami-fl",
+     "florida-men-s-health-center-fort-lauderdale-fl",
      "south-florida-face-and-body-miami-beach-fl"
     ],
     "minneapolis": [
@@ -3233,7 +3248,7 @@
     "Mounjaro",
     "Zepbound"
    ],
-   "clinic_count": 193,
+   "clinic_count": 194,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/tirzepatide/",
    "clinics_by_city": {
@@ -3364,6 +3379,7 @@
      "amado-clinic-doral-fl",
      "aviva-medical-spa-miami-fl",
      "dynamink-health-miami-fl",
+     "florida-men-s-health-center-fort-lauderdale-fl",
      "south-florida-face-and-body-miami-beach-fl"
     ],
     "minneapolis": [
@@ -3481,6 +3497,23 @@
      "district-testosterone-washington-dc",
      "glow-aesthetics-medical-center-silver-spring-md",
      "myprivia-silver-spring-md"
+    ]
+   }
+  },
+  {
+   "name": "liraglutide",
+   "slug": "liraglutide",
+   "group": "glp1",
+   "aliases": [
+    "Saxenda",
+    "Victoza"
+   ],
+   "clinic_count": 1,
+   "city_count": 1,
+   "page_url": null,
+   "clinics_by_city": {
+    "miami": [
+     "florida-men-s-health-center-fort-lauderdale-fl"
     ]
    }
   },
