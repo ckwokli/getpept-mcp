@@ -1,7 +1,7 @@
 {
  "name": "getpept — Peptides named on U.S. clinic websites",
  "version": "2026.12.09",
- "generated_at": "2026-12-09T00:24:27+00:00",
+ "generated_at": "2026-12-09T01:38:46+00:00",
  "checked_date": "2026-12-09",
  "note": "getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See https://getpept.io/guides/research-use-vs-prescribed/.",
  "groups": {
@@ -9,8 +9,8 @@
   "glp1": "GLP-1 medications",
   "other": "Other compounds clinics name"
  },
- "clinic_count_total": 257,
- "clinic_count_with_peptides": 225,
+ "clinic_count_total": 263,
+ "clinic_count_with_peptides": 231,
  "peptides": [
   {
    "name": "BPC-157",
@@ -22,7 +22,7 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 135,
+   "clinic_count": 139,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
@@ -36,7 +36,11 @@
     ],
     "austin": [
      "saving-face-austin-tx",
-     "victory-rejuvenate-austin-tx"
+     "victory-rejuvenate-austin-tx",
+     "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
+     "gonstead-chiropractic-wellness-atx-austin-tx",
+     "p-r-life-medical-austin-tx",
+     "skin-by-deep-roots-cedar-park-tx"
     ],
     "baltimore": [
      "sandel-duggal-center-for-plastic-surgery-annapolis-md",
@@ -220,7 +224,7 @@
    "aliases": [
     "Semorelin"
    ],
-   "clinic_count": 134,
+   "clinic_count": 138,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/sermorelin/",
    "clinics_by_city": {
@@ -233,7 +237,11 @@
     ],
     "austin": [
      "atriawell-austin-tx",
-     "victory-rejuvenate-austin-tx"
+     "victory-rejuvenate-austin-tx",
+     "austin-preferred-integrative-medicine-austin-tx",
+     "gonstead-chiropractic-wellness-atx-austin-tx",
+     "p-r-life-medical-austin-tx",
+     "regenhealth-wellness-austin-tx"
     ],
     "baltimore": [
      "chesapeake-express-iv-wellness-and-aesthetics-annapolis-md",
@@ -417,7 +425,7 @@
    "slug": "ipamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 108,
+   "clinic_count": 113,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/ipamorelin/",
    "clinics_by_city": {
@@ -433,7 +441,12 @@
      "saving-face-austin-tx",
      "atriawell-austin-tx",
      "victory-rejuvenate-austin-tx",
-     "blur-med-spa-austin-tx"
+     "blur-med-spa-austin-tx",
+     "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
+     "austin-preferred-integrative-medicine-austin-tx",
+     "gonstead-chiropractic-wellness-atx-austin-tx",
+     "p-r-life-medical-austin-tx",
+     "skin-by-deep-roots-cedar-park-tx"
     ],
     "baltimore": [
      "maryland-wellness-aesthetics-crofton-md",
@@ -589,7 +602,7 @@
     "GHK Cu",
     "GHKCu"
    ],
-   "clinic_count": 105,
+   "clinic_count": 108,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/ghk-cu/",
    "clinics_by_city": {
@@ -604,7 +617,10 @@
     "austin": [
      "saving-face-austin-tx",
      "atriawell-austin-tx",
-     "victory-rejuvenate-austin-tx"
+     "victory-rejuvenate-austin-tx",
+     "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
+     "gonstead-chiropractic-wellness-atx-austin-tx",
+     "skin-by-deep-roots-cedar-park-tx"
     ],
     "baltimore": [
      "sandel-duggal-center-for-plastic-surgery-annapolis-md",
@@ -758,7 +774,7 @@
     "CJC 1295",
     "CJC1295"
    ],
-   "clinic_count": 103,
+   "clinic_count": 106,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/cjc-1295/",
    "clinics_by_city": {
@@ -774,7 +790,10 @@
      "saving-face-austin-tx",
      "atriawell-austin-tx",
      "victory-rejuvenate-austin-tx",
-     "blur-med-spa-austin-tx"
+     "blur-med-spa-austin-tx",
+     "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
+     "gonstead-chiropractic-wellness-atx-austin-tx",
+     "p-r-life-medical-austin-tx"
     ],
     "baltimore": [
      "belcara-health-baltimore-md",
@@ -1070,7 +1089,7 @@
    "slug": "tesamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 79,
+   "clinic_count": 82,
    "city_count": 22,
    "page_url": "https://getpept.io/peptides/tesamorelin/",
    "clinics_by_city": {
@@ -1085,7 +1104,10 @@
     "austin": [
      "saving-face-austin-tx",
      "atriawell-austin-tx",
-     "victory-rejuvenate-austin-tx"
+     "victory-rejuvenate-austin-tx",
+     "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
+     "gonstead-chiropractic-wellness-atx-austin-tx",
+     "p-r-life-medical-austin-tx"
     ],
     "baltimore": [
      "maryland-wellness-aesthetics-crofton-md",
@@ -1207,7 +1229,7 @@
     "TB 500",
     "TB500"
    ],
-   "clinic_count": 74,
+   "clinic_count": 77,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/tb-500/",
    "clinics_by_city": {
@@ -1219,7 +1241,10 @@
      "windward-healthcare-aesthetics-alpharetta-ga"
     ],
     "austin": [
-     "saving-face-austin-tx"
+     "saving-face-austin-tx",
+     "gonstead-chiropractic-wellness-atx-austin-tx",
+     "p-r-life-medical-austin-tx",
+     "skin-by-deep-roots-cedar-park-tx"
     ],
     "baltimore": [
      "sandel-duggal-center-for-plastic-surgery-annapolis-md",
@@ -1337,7 +1362,7 @@
     "MOTS c",
     "MOTSc"
    ],
-   "clinic_count": 63,
+   "clinic_count": 64,
    "city_count": 23,
    "page_url": "https://getpept.io/peptides/mots-c/",
    "clinics_by_city": {
@@ -1350,7 +1375,8 @@
     ],
     "austin": [
      "saving-face-austin-tx",
-     "victory-rejuvenate-austin-tx"
+     "victory-rejuvenate-austin-tx",
+     "gonstead-chiropractic-wellness-atx-austin-tx"
     ],
     "baltimore": [
      "maryland-wellness-aesthetics-crofton-md",
@@ -1460,7 +1486,7 @@
     "AOD 9604",
     "AOD9604"
    ],
-   "clinic_count": 44,
+   "clinic_count": 45,
    "city_count": 19,
    "page_url": "https://getpept.io/peptides/aod-9604/",
    "clinics_by_city": {
@@ -1470,7 +1496,8 @@
      "tidal-wave-wellness-alpharetta-ga"
     ],
     "austin": [
-     "victory-rejuvenate-austin-tx"
+     "victory-rejuvenate-austin-tx",
+     "p-r-life-medical-austin-tx"
     ],
     "baltimore": [
      "chesapeake-express-iv-wellness-and-aesthetics-annapolis-md"
@@ -1559,7 +1586,7 @@
     "Thymosin α1",
     "Thymalfasin"
    ],
-   "clinic_count": 43,
+   "clinic_count": 45,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/thymosin-alpha-1/",
    "clinics_by_city": {
@@ -1570,7 +1597,9 @@
      "windward-healthcare-aesthetics-alpharetta-ga"
     ],
     "austin": [
-     "saving-face-austin-tx"
+     "saving-face-austin-tx",
+     "gonstead-chiropractic-wellness-atx-austin-tx",
+     "p-r-life-medical-austin-tx"
     ],
     "baltimore": [
      "pure360-spa-and-aesthetics-westminster-md"
@@ -1658,7 +1687,7 @@
     "Epithalon",
     "Epithalamin"
    ],
-   "clinic_count": 42,
+   "clinic_count": 44,
    "city_count": 18,
    "page_url": "https://getpept.io/peptides/epitalon/",
    "clinics_by_city": {
@@ -1669,7 +1698,9 @@
      "windward-healthcare-aesthetics-alpharetta-ga"
     ],
     "austin": [
-     "saving-face-austin-tx"
+     "saving-face-austin-tx",
+     "gonstead-chiropractic-wellness-atx-austin-tx",
+     "skin-by-deep-roots-cedar-park-tx"
     ],
     "charlotte": [
      "inshapemd-charlotte-nc",
@@ -1750,7 +1781,7 @@
     "N-Acetyl Semax Amidate",
     "N-Acetyl Semax"
    ],
-   "clinic_count": 42,
+   "clinic_count": 43,
    "city_count": 16,
    "page_url": "https://getpept.io/peptides/semax/",
    "clinics_by_city": {
@@ -1763,7 +1794,8 @@
     ],
     "austin": [
      "saving-face-austin-tx",
-     "victory-rejuvenate-austin-tx"
+     "victory-rejuvenate-austin-tx",
+     "p-r-life-medical-austin-tx"
     ],
     "baltimore": [
      "unalome-house-severna-park-md"
@@ -1838,7 +1870,7 @@
     "N-Acetyl Selank Amidate",
     "N-Acetyl Selank"
    ],
-   "clinic_count": 40,
+   "clinic_count": 41,
    "city_count": 16,
    "page_url": "https://getpept.io/peptides/selank/",
    "clinics_by_city": {
@@ -1851,7 +1883,8 @@
     ],
     "austin": [
      "saving-face-austin-tx",
-     "victory-rejuvenate-austin-tx"
+     "victory-rejuvenate-austin-tx",
+     "p-r-life-medical-austin-tx"
     ],
     "baltimore": [
      "unalome-house-severna-park-md"
@@ -1925,14 +1958,17 @@
     "Thymosin β-4",
     "Thymosin β4"
    ],
-   "clinic_count": 36,
-   "city_count": 15,
+   "clinic_count": 37,
+   "city_count": 16,
    "page_url": "https://getpept.io/peptides/thymosin-beta-4/",
    "clinics_by_city": {
     "atlanta": [
      "vital-living-healthcare-atlanta-ga",
      "dr-nicholas-jones-atlanta-ga",
      "sculpt-zone-alpharetta-georgia-alpharetta-ga"
+    ],
+    "austin": [
+     "austin-plastic-surgery-institute-skin-care-clinic-austin-tx"
     ],
     "baltimore": [
      "belcara-health-baltimore-md",
@@ -2002,7 +2038,7 @@
    "slug": "kpv",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 34,
+   "clinic_count": 35,
    "city_count": 17,
    "page_url": "https://getpept.io/peptides/kpv/",
    "clinics_by_city": {
@@ -2013,7 +2049,8 @@
     ],
     "austin": [
      "saving-face-austin-tx",
-     "victory-rejuvenate-austin-tx"
+     "victory-rejuvenate-austin-tx",
+     "p-r-life-medical-austin-tx"
     ],
     "baltimore": [
      "meg-fox-aesthetics-annapolis-md"
@@ -2141,13 +2178,16 @@
     "Kisspeptin-10",
     "Kisspeptin 10"
    ],
-   "clinic_count": 14,
-   "city_count": 9,
+   "clinic_count": 15,
+   "city_count": 10,
    "page_url": "https://getpept.io/peptides/kisspeptin/",
    "clinics_by_city": {
     "atlanta": [
      "sculpt-zone-alpharetta-georgia-alpharetta-ga",
      "tidal-wave-wellness-alpharetta-ga"
+    ],
+    "austin": [
+     "p-r-life-medical-austin-tx"
     ],
     "chicago": [
      "transformrx-chicago-il",
@@ -2613,7 +2653,7 @@
     "Wegovy",
     "Rybelsus"
    ],
-   "clinic_count": 165,
+   "clinic_count": 170,
    "city_count": 27,
    "page_url": "https://getpept.io/peptides/semaglutide/",
    "clinics_by_city": {
@@ -2628,7 +2668,12 @@
     ],
     "austin": [
      "atriawell-austin-tx",
-     "blur-med-spa-austin-tx"
+     "blur-med-spa-austin-tx",
+     "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
+     "gonstead-chiropractic-wellness-atx-austin-tx",
+     "p-r-life-medical-austin-tx",
+     "regenhealth-wellness-austin-tx",
+     "skin-by-deep-roots-cedar-park-tx"
     ],
     "baltimore": [
      "chesapeake-express-iv-wellness-and-aesthetics-annapolis-md",
@@ -2846,7 +2891,7 @@
     "Mounjaro",
     "Zepbound"
    ],
-   "clinic_count": 160,
+   "clinic_count": 164,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/tirzepatide/",
    "clinics_by_city": {
@@ -2862,7 +2907,11 @@
     ],
     "austin": [
      "atriawell-austin-tx",
-     "blur-med-spa-austin-tx"
+     "blur-med-spa-austin-tx",
+     "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
+     "gonstead-chiropractic-wellness-atx-austin-tx",
+     "p-r-life-medical-austin-tx",
+     "skin-by-deep-roots-cedar-park-tx"
     ],
     "baltimore": [
      "chesapeake-express-iv-wellness-and-aesthetics-annapolis-md",
