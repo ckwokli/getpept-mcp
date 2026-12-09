@@ -39,8 +39,8 @@
      "victory-rejuvenate-austin-tx",
      "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
      "gonstead-chiropractic-wellness-atx-austin-tx",
-     "p-r-life-medical-austin-tx",
-     "skin-by-deep-roots-cedar-park-tx"
+     "skin-by-deep-roots-cedar-park-tx",
+     "p-r-life-medical-austin-tx"
     ],
     "baltimore": [
      "sandel-duggal-center-for-plastic-surgery-annapolis-md",
@@ -92,19 +92,19 @@
      "youthful-infusion-med-spa-allen-tx",
      "wellness-at-the-spa-plano-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
+     "dallas-regenerative-anti-aging-dallas-tx",
      "rockwall-weight-loss-rockwall-tx",
      "md-specialty-group-irving-tx",
-     "lt-clinics-fort-worth-tx",
-     "dallas-regenerative-anti-aging-dallas-tx"
+     "lt-clinics-fort-worth-tx"
     ],
     "denver": [
-     "juventas-wellness-denver-co",
-     "dr-jones-dc-denver-co",
-     "gleam-medical-spa-denver-co",
      "invigorate-advanced-aesthetics-centennial-co",
+     "juventas-wellness-denver-co",
+     "restorative-health-of-colorado-golden-co",
+     "gleam-medical-spa-denver-co",
+     "dr-jones-dc-denver-co",
      "original-glam-denver-co",
-     "r2-medical-clinic-castle-rock-co",
-     "restorative-health-of-colorado-golden-co"
+     "r2-medical-clinic-castle-rock-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -119,27 +119,27 @@
     "los-angeles": [
      "radiant-sun-medical-irvine-ca",
      "modmd-wellness-medspa-los-angeles-ca",
+     "michael-r-schwartz-md-westlake-village-ca",
      "beauty-body-by-flora-woodland-hills-ca",
      "biomd-balance-solutions-los-angeles-ca",
+     "novus-center-studio-city-ca",
      "blueline-wellness-anaheim-ca",
      "california-infusion-centers-arcadia-ca",
-     "michael-r-schwartz-md-westlake-village-ca",
-     "novus-center-studio-city-ca",
      "ortali-wellness-los-angeles-ca",
      "touch-of-vitality-los-angeles-ca"
     ],
     "miami": [
      "rewind-anti-aging-of-miami-miami-fl",
-     "alchemized-biohealing-institute-miami-fl",
-     "amado-clinic-doral-fl",
      "amma-aesthetics-miami-fl",
      "apollo-wellness-coral-gables-fl",
+     "vitaflow-longevity-miami-beach-fl",
      "apprize-medical-llc-miami-beach-fl",
+     "alchemized-biohealing-institute-miami-fl",
+     "amado-clinic-doral-fl",
      "aviva-medical-spa-miami-fl",
      "dynamink-health-miami-fl",
      "south-florida-face-and-body-miami-beach-fl",
-     "strong-health-miami-miami-fl",
-     "vitaflow-longevity-miami-beach-fl"
+     "strong-health-miami-miami-fl"
     ],
     "minneapolis": [
      "hypercharge-health-edina-mn",
@@ -152,29 +152,29 @@
      "renew-vitality-woodbury-woodbury-mn"
     ],
     "nashville": [
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
+     "nashville-plastic-surgery-institute-nashville-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
+     "care-nashville-brentwood-tn",
+     "shaw-chiropractic-medical-center-hendersonville-tn",
+     "relive-health-nashville-tn",
+     "radiant-health-wellness-murfreesboro-tn",
      "core-wellness-longevity-nashville-tn",
      "aps-aesthetics-and-wellness-medical-spa-franklin-tn",
-     "belcourt-aesthetics-nashville-tn",
-     "care-nashville-brentwood-tn",
-     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
-     "nashville-plastic-surgery-institute-nashville-tn",
-     "radiant-health-wellness-murfreesboro-tn",
-     "relive-health-nashville-tn",
-     "shaw-chiropractic-medical-center-hendersonville-tn",
-     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
+     "belcourt-aesthetics-nashville-tn"
     ],
     "new-york": [
      "extension-health-new-york-ny",
+     "dr-alexander-golberg-md-do-functional-aesthetic-medicine-new-york-ny",
+     "soho-men-s-health-new-york-ny",
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
-     "dr-alexander-golberg-md-do-functional-aesthetic-medicine-new-york-ny",
      "erectile-dysfunction-center-of-nyc-new-york-ny",
-     "hrt-center-aberdeen-nj",
      "labiaplasty-vaginal-surgery-nyc-new-york-ny",
-     "manhattan-primary-care-new-york-ny",
-     "prefusion-health-new-york-ny",
      "shore-parkway-wellness-brooklyn-brooklyn-ny",
-     "soho-men-s-health-new-york-ny"
+     "hrt-center-aberdeen-nj",
+     "manhattan-primary-care-new-york-ny",
+     "prefusion-health-new-york-ny"
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl",
@@ -268,9 +268,9 @@
     "austin": [
      "atriawell-austin-tx",
      "victory-rejuvenate-austin-tx",
-     "austin-preferred-integrative-medicine-austin-tx",
      "gonstead-chiropractic-wellness-atx-austin-tx",
      "p-r-life-medical-austin-tx",
+     "austin-preferred-integrative-medicine-austin-tx",
      "regenhealth-wellness-austin-tx"
     ],
     "baltimore": [
@@ -323,19 +323,19 @@
      "rejuvia-wellness-medical-spa-dallas-tx",
      "hartwater-wellness-mckinney-tx",
      "denton-family-practice-clinic-denton-tx",
+     "dallas-regenerative-anti-aging-dallas-tx",
      "agewait-dallas-tx",
      "rockwall-weight-loss-rockwall-tx",
-     "lt-clinics-fort-worth-tx",
-     "dallas-regenerative-anti-aging-dallas-tx"
+     "lt-clinics-fort-worth-tx"
     ],
     "denver": [
      "onus-iv-plus-longevity-denver-co",
+     "invigorate-advanced-aesthetics-centennial-co",
+     "restorative-health-of-colorado-golden-co",
      "apex-hormone-health-parker-co",
      "dr-jones-dc-denver-co",
-     "invigorate-advanced-aesthetics-centennial-co",
      "original-glam-denver-co",
-     "r2-medical-clinic-castle-rock-co",
-     "restorative-health-of-colorado-golden-co"
+     "r2-medical-clinic-castle-rock-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -359,12 +359,12 @@
     "miami": [
      "nexsis-biohealth-miami-fl",
      "rewind-anti-aging-of-miami-miami-fl",
-     "alchemized-biohealing-institute-miami-fl",
      "amma-aesthetics-miami-fl",
      "apollo-wellness-coral-gables-fl",
+     "vitaflow-longevity-miami-beach-fl",
      "apprize-medical-llc-miami-beach-fl",
-     "south-florida-face-and-body-miami-beach-fl",
-     "vitaflow-longevity-miami-beach-fl"
+     "alchemized-biohealing-institute-miami-fl",
+     "south-florida-face-and-body-miami-beach-fl"
     ],
     "minneapolis": [
      "remedy-medical-aesthetics-wellness-maple-grove-mn",
@@ -378,25 +378,25 @@
      "renew-vitality-woodbury-woodbury-mn"
     ],
     "nashville": [
-     "core-wellness-longevity-nashville-tn",
-     "aps-aesthetics-and-wellness-medical-spa-franklin-tn",
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
      "dr-ethan-kellum-regenerative-solutions-franklin-tn",
-     "relive-health-nashville-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
-     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
+     "relive-health-nashville-tn",
+     "core-wellness-longevity-nashville-tn",
+     "aps-aesthetics-and-wellness-medical-spa-franklin-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
+     "dr-alexander-golberg-md-do-functional-aesthetic-medicine-new-york-ny",
+     "soho-men-s-health-new-york-ny",
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
-     "atlas-men-s-health-clinic-new-york-ny",
-     "dr-alexander-golberg-md-do-functional-aesthetic-medicine-new-york-ny",
      "erectile-dysfunction-center-of-nyc-new-york-ny",
-     "hrt-center-aberdeen-nj",
-     "port-md-wellness-center-east-islip-ny",
-     "prefusion-health-new-york-ny",
      "shore-parkway-wellness-brooklyn-brooklyn-ny",
-     "soho-men-s-health-new-york-ny"
+     "atlas-men-s-health-clinic-new-york-ny",
+     "port-md-wellness-center-east-islip-ny",
+     "hrt-center-aberdeen-nj",
+     "prefusion-health-new-york-ny"
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl"
@@ -494,12 +494,12 @@
      "saving-face-austin-tx",
      "atriawell-austin-tx",
      "victory-rejuvenate-austin-tx",
-     "blur-med-spa-austin-tx",
      "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
-     "austin-preferred-integrative-medicine-austin-tx",
+     "blur-med-spa-austin-tx",
      "gonstead-chiropractic-wellness-atx-austin-tx",
+     "skin-by-deep-roots-cedar-park-tx",
      "p-r-life-medical-austin-tx",
-     "skin-by-deep-roots-cedar-park-tx"
+     "austin-preferred-integrative-medicine-austin-tx"
     ],
     "baltimore": [
      "maryland-wellness-aesthetics-crofton-md",
@@ -547,13 +547,13 @@
      "lt-clinics-fort-worth-tx"
     ],
     "denver": [
-     "juventas-wellness-denver-co",
-     "dr-jones-dc-denver-co",
-     "gleam-medical-spa-denver-co",
      "invigorate-advanced-aesthetics-centennial-co",
+     "juventas-wellness-denver-co",
+     "restorative-health-of-colorado-golden-co",
+     "gleam-medical-spa-denver-co",
+     "dr-jones-dc-denver-co",
      "original-glam-denver-co",
-     "r2-medical-clinic-castle-rock-co",
-     "restorative-health-of-colorado-golden-co"
+     "r2-medical-clinic-castle-rock-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -566,22 +566,22 @@
      "radiant-sun-medical-irvine-ca",
      "modmd-wellness-medspa-los-angeles-ca",
      "biomd-balance-solutions-los-angeles-ca",
-     "blueline-wellness-anaheim-ca",
      "novus-center-studio-city-ca",
+     "blueline-wellness-anaheim-ca",
      "touch-of-vitality-los-angeles-ca"
     ],
     "miami": [
      "nexsis-biohealth-miami-fl",
      "rewind-anti-aging-of-miami-miami-fl",
-     "alchemized-biohealing-institute-miami-fl",
-     "amado-clinic-doral-fl",
      "amma-aesthetics-miami-fl",
      "apollo-wellness-coral-gables-fl",
+     "vitaflow-longevity-miami-beach-fl",
      "apprize-medical-llc-miami-beach-fl",
+     "alchemized-biohealing-institute-miami-fl",
+     "amado-clinic-doral-fl",
      "dynamink-health-miami-fl",
      "south-florida-face-and-body-miami-beach-fl",
-     "strong-health-miami-miami-fl",
-     "vitaflow-longevity-miami-beach-fl"
+     "strong-health-miami-miami-fl"
     ],
     "minneapolis": [
      "hypercharge-health-edina-mn",
@@ -593,27 +593,27 @@
      "renew-vitality-woodbury-woodbury-mn"
     ],
     "nashville": [
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
      "sovereignty-beauty-wellness-nashville-tn",
-     "aps-aesthetics-and-wellness-medical-spa-franklin-tn",
-     "belcourt-aesthetics-nashville-tn",
      "dr-ethan-kellum-regenerative-solutions-franklin-tn",
-     "relive-health-nashville-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
-     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
+     "relive-health-nashville-tn",
+     "aps-aesthetics-and-wellness-medical-spa-franklin-tn",
+     "belcourt-aesthetics-nashville-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
+     "dr-alexander-golberg-md-do-functional-aesthetic-medicine-new-york-ny",
+     "soho-men-s-health-new-york-ny",
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
-     "dr-alexander-golberg-md-do-functional-aesthetic-medicine-new-york-ny",
      "erectile-dysfunction-center-of-nyc-new-york-ny",
-     "hrt-center-aberdeen-nj",
      "labiaplasty-vaginal-surgery-nyc-new-york-ny",
-     "manhattan-primary-care-new-york-ny",
-     "port-md-wellness-center-east-islip-ny",
-     "prefusion-health-new-york-ny",
      "shore-parkway-wellness-brooklyn-brooklyn-ny",
-     "soho-men-s-health-new-york-ny"
+     "port-md-wellness-center-east-islip-ny",
+     "hrt-center-aberdeen-nj",
+     "manhattan-primary-care-new-york-ny",
+     "prefusion-health-new-york-ny"
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl"
@@ -697,8 +697,8 @@
      "saving-face-austin-tx",
      "atriawell-austin-tx",
      "victory-rejuvenate-austin-tx",
-     "blur-med-spa-austin-tx",
      "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
+     "blur-med-spa-austin-tx",
      "gonstead-chiropractic-wellness-atx-austin-tx",
      "p-r-life-medical-austin-tx"
     ],
@@ -738,15 +738,15 @@
      "youthful-infusion-med-spa-allen-tx",
      "wellness-at-the-spa-plano-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
-     "lt-clinics-fort-worth-tx",
-     "dallas-regenerative-anti-aging-dallas-tx"
+     "dallas-regenerative-anti-aging-dallas-tx",
+     "lt-clinics-fort-worth-tx"
     ],
     "denver": [
-     "juventas-wellness-denver-co",
-     "dr-jones-dc-denver-co",
-     "gleam-medical-spa-denver-co",
      "invigorate-advanced-aesthetics-centennial-co",
-     "restorative-health-of-colorado-golden-co"
+     "juventas-wellness-denver-co",
+     "restorative-health-of-colorado-golden-co",
+     "gleam-medical-spa-denver-co",
+     "dr-jones-dc-denver-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -761,22 +761,22 @@
      "radiant-sun-medical-irvine-ca",
      "modmd-wellness-medspa-los-angeles-ca",
      "biomd-balance-solutions-los-angeles-ca",
-     "blueline-wellness-anaheim-ca",
      "novus-center-studio-city-ca",
+     "blueline-wellness-anaheim-ca",
      "touch-of-vitality-los-angeles-ca"
     ],
     "miami": [
      "nexsis-biohealth-miami-fl",
      "rewind-anti-aging-of-miami-miami-fl",
+     "apollo-wellness-coral-gables-fl",
+     "vitaflow-longevity-miami-beach-fl",
+     "apprize-medical-llc-miami-beach-fl",
      "alchemized-biohealing-institute-miami-fl",
      "amado-clinic-doral-fl",
-     "apollo-wellness-coral-gables-fl",
-     "apprize-medical-llc-miami-beach-fl",
      "aviva-medical-spa-miami-fl",
      "dynamink-health-miami-fl",
      "south-florida-face-and-body-miami-beach-fl",
-     "strong-health-miami-miami-fl",
-     "vitaflow-longevity-miami-beach-fl"
+     "strong-health-miami-miami-fl"
     ],
     "minneapolis": [
      "hypercharge-health-edina-mn",
@@ -789,18 +789,18 @@
      "relive-health-minnetonka-mn"
     ],
     "nashville": [
-     "aps-aesthetics-and-wellness-medical-spa-franklin-tn",
-     "belcourt-aesthetics-nashville-tn",
      "dr-ethan-kellum-regenerative-solutions-franklin-tn",
+     "shaw-chiropractic-medical-center-hendersonville-tn",
      "relive-health-nashville-tn",
-     "shaw-chiropractic-medical-center-hendersonville-tn"
+     "aps-aesthetics-and-wellness-medical-spa-franklin-tn",
+     "belcourt-aesthetics-nashville-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
      "extension-health-new-york-ny",
+     "dr-alexander-golberg-md-do-functional-aesthetic-medicine-new-york-ny",
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
-     "dr-alexander-golberg-md-do-functional-aesthetic-medicine-new-york-ny",
      "erectile-dysfunction-center-of-nyc-new-york-ny",
      "hrt-center-aberdeen-nj",
      "manhattan-primary-care-new-york-ny",
@@ -939,10 +939,10 @@
     ],
     "denver": [
      "onus-iv-plus-longevity-denver-co",
+     "invigorate-advanced-aesthetics-centennial-co",
      "juventas-wellness-denver-co",
-     "apex-hormone-health-parker-co",
      "gleam-medical-spa-denver-co",
-     "invigorate-advanced-aesthetics-centennial-co"
+     "apex-hormone-health-parker-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -955,21 +955,21 @@
      "aevum-restorative-houston-tx"
     ],
     "los-angeles": [
+     "honemd-torrance-ca",
      "radiant-sun-medical-irvine-ca",
      "modmd-wellness-medspa-los-angeles-ca",
+     "michael-r-schwartz-md-westlake-village-ca",
      "beauty-body-by-flora-woodland-hills-ca",
      "biomd-balance-solutions-los-angeles-ca",
-     "blueline-wellness-anaheim-ca",
-     "honemd-torrance-ca",
-     "michael-r-schwartz-md-westlake-village-ca",
      "novus-center-studio-city-ca",
+     "blueline-wellness-anaheim-ca",
      "ortali-wellness-los-angeles-ca"
     ],
     "miami": [
-     "alchemized-biohealing-institute-miami-fl",
-     "amado-clinic-doral-fl",
      "amma-aesthetics-miami-fl",
      "apollo-wellness-coral-gables-fl",
+     "alchemized-biohealing-institute-miami-fl",
+     "amado-clinic-doral-fl",
      "aviva-medical-spa-miami-fl",
      "dynamink-health-miami-fl",
      "south-florida-face-and-body-miami-beach-fl"
@@ -983,20 +983,20 @@
      "relive-health-minnetonka-mn"
     ],
     "nashville": [
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
      "sovereignty-beauty-wellness-nashville-tn",
-     "care-nashville-brentwood-tn",
-     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "nashville-plastic-surgery-institute-nashville-tn",
-     "radiant-health-wellness-murfreesboro-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
+     "care-nashville-brentwood-tn",
      "relive-health-nashville-tn",
-     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
+     "radiant-health-wellness-murfreesboro-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
+     "soho-men-s-health-new-york-ny",
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
-     "prefusion-health-new-york-ny",
-     "soho-men-s-health-new-york-ny"
+     "prefusion-health-new-york-ny"
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl",
@@ -1104,16 +1104,16 @@
      "rejuvia-wellness-medical-spa-dallas-tx",
      "youthful-infusion-med-spa-allen-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
+     "dallas-regenerative-anti-aging-dallas-tx",
      "rockwall-weight-loss-rockwall-tx",
-     "lt-clinics-fort-worth-tx",
-     "dallas-regenerative-anti-aging-dallas-tx"
+     "lt-clinics-fort-worth-tx"
     ],
     "denver": [
-     "juventas-wellness-denver-co",
-     "apex-hormone-health-parker-co",
-     "gleam-medical-spa-denver-co",
      "invigorate-advanced-aesthetics-centennial-co",
-     "restorative-health-of-colorado-golden-co"
+     "juventas-wellness-denver-co",
+     "restorative-health-of-colorado-golden-co",
+     "gleam-medical-spa-denver-co",
+     "apex-hormone-health-parker-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -1125,8 +1125,8 @@
      "radiant-sun-medical-irvine-ca",
      "beauty-body-by-flora-woodland-hills-ca",
      "biomd-balance-solutions-los-angeles-ca",
-     "california-infusion-centers-arcadia-ca",
-     "novus-center-studio-city-ca"
+     "novus-center-studio-city-ca",
+     "california-infusion-centers-arcadia-ca"
     ],
     "miami": [
      "nexsis-biohealth-miami-fl",
@@ -1144,11 +1144,11 @@
      "renew-vitality-woodbury-woodbury-mn"
     ],
     "nashville": [
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
      "care-nashville-brentwood-tn",
-     "radiant-health-wellness-murfreesboro-tn",
-     "relive-health-nashville-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
-     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
+     "relive-health-nashville-tn",
+     "radiant-health-wellness-murfreesboro-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
@@ -1156,8 +1156,8 @@
      "patients-medical-new-york-ny",
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
-     "atlas-men-s-health-clinic-new-york-ny",
      "erectile-dysfunction-center-of-nyc-new-york-ny",
+     "atlas-men-s-health-clinic-new-york-ny",
      "hrt-center-aberdeen-nj"
     ],
     "palm-beach": [
@@ -1268,11 +1268,11 @@
      "lt-clinics-fort-worth-tx"
     ],
     "denver": [
+     "invigorate-advanced-aesthetics-centennial-co",
      "redbud-medical-spa-denver-co",
+     "gleam-medical-spa-denver-co",
      "castle-rock-regenerative-healthcare-castle-rock-co",
      "dr-jones-dc-denver-co",
-     "gleam-medical-spa-denver-co",
-     "invigorate-advanced-aesthetics-centennial-co",
      "original-glam-denver-co",
      "r2-medical-clinic-castle-rock-co"
     ],
@@ -1290,14 +1290,14 @@
     ],
     "miami": [
      "rewind-anti-aging-of-miami-miami-fl",
-     "amado-clinic-doral-fl",
      "amma-aesthetics-miami-fl",
      "apollo-wellness-coral-gables-fl",
+     "vitaflow-longevity-miami-beach-fl",
      "apprize-medical-llc-miami-beach-fl",
+     "amado-clinic-doral-fl",
      "dynamink-health-miami-fl",
      "south-florida-face-and-body-miami-beach-fl",
-     "strong-health-miami-miami-fl",
-     "vitaflow-longevity-miami-beach-fl"
+     "strong-health-miami-miami-fl"
     ],
     "minneapolis": [
      "remedy-medical-aesthetics-wellness-maple-grove-mn",
@@ -1306,22 +1306,22 @@
      "relive-health-minnetonka-mn"
     ],
     "nashville": [
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
      "sovereignty-beauty-wellness-nashville-tn",
-     "belcourt-aesthetics-nashville-tn",
      "nashville-plastic-surgery-institute-nashville-tn",
-     "relive-health-nashville-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
-     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
+     "relive-health-nashville-tn",
+     "belcourt-aesthetics-nashville-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
      "patients-medical-new-york-ny",
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
-     "atlas-men-s-health-clinic-new-york-ny",
      "erectile-dysfunction-center-of-nyc-new-york-ny",
-     "prefusion-health-new-york-ny",
-     "shore-parkway-wellness-brooklyn-brooklyn-ny"
+     "shore-parkway-wellness-brooklyn-brooklyn-ny",
+     "atlas-men-s-health-clinic-new-york-ny",
+     "prefusion-health-new-york-ny"
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl"
@@ -1391,8 +1391,8 @@
     "austin": [
      "saving-face-austin-tx",
      "gonstead-chiropractic-wellness-atx-austin-tx",
-     "p-r-life-medical-austin-tx",
-     "skin-by-deep-roots-cedar-park-tx"
+     "skin-by-deep-roots-cedar-park-tx",
+     "p-r-life-medical-austin-tx"
     ],
     "baltimore": [
      "sandel-duggal-center-for-plastic-surgery-annapolis-md",
@@ -1433,11 +1433,11 @@
      "md-specialty-group-irving-tx"
     ],
     "denver": [
-     "juventas-wellness-denver-co",
-     "dr-jones-dc-denver-co",
-     "gleam-medical-spa-denver-co",
      "invigorate-advanced-aesthetics-centennial-co",
-     "restorative-health-of-colorado-golden-co"
+     "juventas-wellness-denver-co",
+     "restorative-health-of-colorado-golden-co",
+     "gleam-medical-spa-denver-co",
+     "dr-jones-dc-denver-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -1454,34 +1454,34 @@
     ],
     "miami": [
      "rewind-anti-aging-of-miami-miami-fl",
+     "amma-aesthetics-miami-fl",
+     "vitaflow-longevity-miami-beach-fl",
+     "apprize-medical-llc-miami-beach-fl",
      "alchemized-biohealing-institute-miami-fl",
      "amado-clinic-doral-fl",
-     "amma-aesthetics-miami-fl",
-     "apprize-medical-llc-miami-beach-fl",
      "dynamink-health-miami-fl",
      "south-florida-face-and-body-miami-beach-fl",
-     "strong-health-miami-miami-fl",
-     "vitaflow-longevity-miami-beach-fl"
+     "strong-health-miami-miami-fl"
     ],
     "minneapolis": [
      "euverita-wellness-medical-weight-loss-wayzata-mn",
      "infinite-youth-medical-spa-minnetonka-mn"
     ],
     "nashville": [
-     "care-nashville-brentwood-tn",
-     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
      "nashville-plastic-surgery-institute-nashville-tn",
-     "radiant-health-wellness-murfreesboro-tn",
-     "relive-health-nashville-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
+     "care-nashville-brentwood-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
-     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
+     "relive-health-nashville-tn",
+     "radiant-health-wellness-murfreesboro-tn"
     ],
     "new-york": [
-     "sue-decotiis-md-new-york-ny",
      "dr-alexander-golberg-md-do-functional-aesthetic-medicine-new-york-ny",
+     "sue-decotiis-md-new-york-ny",
+     "shore-parkway-wellness-brooklyn-brooklyn-ny",
      "manhattan-primary-care-new-york-ny",
-     "prefusion-health-new-york-ny",
-     "shore-parkway-wellness-brooklyn-brooklyn-ny"
+     "prefusion-health-new-york-ny"
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl"
@@ -1572,12 +1572,12 @@
      "md-specialty-group-irving-tx"
     ],
     "denver": [
-     "juventas-wellness-denver-co",
-     "gleam-medical-spa-denver-co",
      "invigorate-advanced-aesthetics-centennial-co",
-     "original-glam-denver-co",
+     "juventas-wellness-denver-co",
      "restorative-health-of-colorado-golden-co",
-     "revive-md-greenwood-village-co"
+     "gleam-medical-spa-denver-co",
+     "revive-md-greenwood-village-co",
+     "original-glam-denver-co"
     ],
     "detroit": [
      "elevate-health-grosse-pointe-mi"
@@ -1587,16 +1587,16 @@
     ],
     "los-angeles": [
      "modmd-wellness-medspa-los-angeles-ca",
-     "california-infusion-centers-arcadia-ca",
-     "novus-center-studio-city-ca"
+     "novus-center-studio-city-ca",
+     "california-infusion-centers-arcadia-ca"
     ],
     "miami": [
      "rewind-anti-aging-of-miami-miami-fl",
+     "amma-aesthetics-miami-fl",
+     "vitaflow-longevity-miami-beach-fl",
      "alchemized-biohealing-institute-miami-fl",
      "amado-clinic-doral-fl",
-     "amma-aesthetics-miami-fl",
-     "dynamink-health-miami-fl",
-     "vitaflow-longevity-miami-beach-fl"
+     "dynamink-health-miami-fl"
     ],
     "minneapolis": [
      "beautox-bar-white-bear-lake-mn",
@@ -1604,12 +1604,12 @@
      "relive-health-minnetonka-mn"
     ],
     "nashville": [
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
      "sovereignty-beauty-wellness-nashville-tn",
-     "belcourt-aesthetics-nashville-tn",
      "nashville-plastic-surgery-institute-nashville-tn",
-     "relive-health-nashville-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
-     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
+     "relive-health-nashville-tn",
+     "belcourt-aesthetics-nashville-tn"
     ],
     "new-york": [
      "sue-decotiis-md-new-york-ny",
@@ -1699,10 +1699,10 @@
      "rockwall-weight-loss-rockwall-tx"
     ],
     "denver": [
-     "dr-jones-dc-denver-co",
-     "gleam-medical-spa-denver-co",
      "invigorate-advanced-aesthetics-centennial-co",
-     "revive-md-greenwood-village-co"
+     "gleam-medical-spa-denver-co",
+     "revive-md-greenwood-village-co",
+     "dr-jones-dc-denver-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi"
@@ -1724,10 +1724,10 @@
      "infinite-youth-medical-spa-minnetonka-mn"
     ],
     "nashville": [
-     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "nashville-plastic-surgery-institute-nashville-tn",
-     "relive-health-nashville-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
+     "relive-health-nashville-tn",
      "sieveking-plastic-surgery-franklin-tn"
     ],
     "new-york": [
@@ -1831,24 +1831,24 @@
      "novus-center-studio-city-ca"
     ],
     "miami": [
-     "south-florida-face-and-body-miami-beach-fl",
-     "vitaflow-longevity-miami-beach-fl"
+     "vitaflow-longevity-miami-beach-fl",
+     "south-florida-face-and-body-miami-beach-fl"
     ],
     "minneapolis": [
      "beautox-bar-white-bear-lake-mn",
      "relive-health-minnetonka-mn"
     ],
     "nashville": [
-     "care-nashville-brentwood-tn",
      "dr-ethan-kellum-regenerative-solutions-franklin-tn",
+     "care-nashville-brentwood-tn",
      "relive-health-nashville-tn"
     ],
     "new-york": [
+     "dr-alexander-golberg-md-do-functional-aesthetic-medicine-new-york-ny",
+     "soho-men-s-health-new-york-ny",
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
-     "dr-alexander-golberg-md-do-functional-aesthetic-medicine-new-york-ny",
-     "erectile-dysfunction-center-of-nyc-new-york-ny",
-     "soho-men-s-health-new-york-ny"
+     "erectile-dysfunction-center-of-nyc-new-york-ny"
     ],
     "orlando": [
      "dr-kalidas-orlando-fl"
@@ -1927,18 +1927,18 @@
     ],
     "denver": [
      "juventas-wellness-denver-co",
-     "dr-jones-dc-denver-co",
+     "restorative-health-of-colorado-golden-co",
      "gleam-medical-spa-denver-co",
-     "original-glam-denver-co",
-     "restorative-health-of-colorado-golden-co"
+     "dr-jones-dc-denver-co",
+     "original-glam-denver-co"
     ],
     "houston": [
      "aevum-restorative-houston-tx"
     ],
     "los-angeles": [
      "biomd-balance-solutions-los-angeles-ca",
-     "blueline-wellness-anaheim-ca",
-     "novus-center-studio-city-ca"
+     "novus-center-studio-city-ca",
+     "blueline-wellness-anaheim-ca"
     ],
     "miami": [
      "amma-aesthetics-miami-fl"
@@ -1947,9 +1947,9 @@
      "euverita-wellness-medical-weight-loss-wayzata-mn"
     ],
     "nashville": [
-     "relive-health-nashville-tn",
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
-     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
+     "relive-health-nashville-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
@@ -2030,16 +2030,16 @@
     ],
     "denver": [
      "juventas-wellness-denver-co",
+     "restorative-health-of-colorado-golden-co",
      "gleam-medical-spa-denver-co",
-     "original-glam-denver-co",
-     "restorative-health-of-colorado-golden-co"
+     "original-glam-denver-co"
     ],
     "houston": [
      "aevum-restorative-houston-tx"
     ],
     "los-angeles": [
-     "blueline-wellness-anaheim-ca",
-     "novus-center-studio-city-ca"
+     "novus-center-studio-city-ca",
+     "blueline-wellness-anaheim-ca"
     ],
     "miami": [
      "amma-aesthetics-miami-fl"
@@ -2048,15 +2048,15 @@
      "euverita-wellness-medical-weight-loss-wayzata-mn"
     ],
     "nashville": [
-     "relive-health-nashville-tn",
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
-     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
+     "relive-health-nashville-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
+     "soho-men-s-health-new-york-ny",
      "sue-decotiis-md-new-york-ny",
-     "michael-aziz-md-and-associates-new-york-ny",
-     "soho-men-s-health-new-york-ny"
+     "michael-aziz-md-and-associates-new-york-ny"
     ],
     "orlando": [
      "dr-kalidas-orlando-fl"
@@ -2136,9 +2136,9 @@
      "california-infusion-centers-arcadia-ca"
     ],
     "miami": [
+     "vitaflow-longevity-miami-beach-fl",
      "alchemized-biohealing-institute-miami-fl",
-     "dynamink-health-miami-fl",
-     "vitaflow-longevity-miami-beach-fl"
+     "dynamink-health-miami-fl"
     ],
     "minneapolis": [
      "infinite-youth-medical-spa-minnetonka-mn",
@@ -2147,8 +2147,8 @@
     "nashville": [
      "sovereignty-beauty-wellness-nashville-tn",
      "dr-ethan-kellum-regenerative-solutions-franklin-tn",
-     "relive-health-nashville-tn",
-     "shaw-chiropractic-medical-center-hendersonville-tn"
+     "shaw-chiropractic-medical-center-hendersonville-tn",
+     "relive-health-nashville-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
@@ -2253,10 +2253,10 @@
      "infinite-youth-medical-spa-minnetonka-mn"
     ],
     "new-york": [
+     "soho-men-s-health-new-york-ny",
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
-     "erectile-dysfunction-center-of-nyc-new-york-ny",
-     "soho-men-s-health-new-york-ny"
+     "erectile-dysfunction-center-of-nyc-new-york-ny"
     ],
     "palm-beach": [
      "regenortho-palm-beach-fl"
@@ -2344,10 +2344,10 @@
      "relive-health-minnetonka-mn"
     ],
     "nashville": [
-     "care-nashville-brentwood-tn",
      "nashville-plastic-surgery-institute-nashville-tn",
-     "relive-health-nashville-tn",
-     "shaw-chiropractic-medical-center-hendersonville-tn"
+     "care-nashville-brentwood-tn",
+     "shaw-chiropractic-medical-center-hendersonville-tn",
+     "relive-health-nashville-tn"
     ],
     "new-york": [
      "sue-decotiis-md-new-york-ny",
@@ -2413,8 +2413,8 @@
     "los-angeles": [
      "modmd-wellness-medspa-los-angeles-ca",
      "biomd-balance-solutions-los-angeles-ca",
-     "california-infusion-centers-arcadia-ca",
-     "novus-center-studio-city-ca"
+     "novus-center-studio-city-ca",
+     "california-infusion-centers-arcadia-ca"
     ],
     "miami": [
      "strong-health-miami-miami-fl"
@@ -2824,8 +2824,8 @@
    "page_url": "https://getpept.io/peptides/vasoactive-intestinal-peptide/",
    "clinics_by_city": {
     "new-york": [
-     "erectile-dysfunction-center-of-nyc-new-york-ny",
-     "soho-men-s-health-new-york-ny"
+     "soho-men-s-health-new-york-ny",
+     "erectile-dysfunction-center-of-nyc-new-york-ny"
     ],
     "san-antonio": [
      "new-wellness-san-antonio-tx"
@@ -2979,15 +2979,15 @@
      "windward-healthcare-aesthetics-alpharetta-ga"
     ],
     "austin": [
+     "vessel-longevity-cedar-park-tx",
      "atriawell-austin-tx",
+     "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
      "blur-med-spa-austin-tx",
      "360-md-austin-tx",
-     "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
      "gonstead-chiropractic-wellness-atx-austin-tx",
-     "p-r-life-medical-austin-tx",
-     "regenhealth-wellness-austin-tx",
      "skin-by-deep-roots-cedar-park-tx",
-     "vessel-longevity-cedar-park-tx"
+     "p-r-life-medical-austin-tx",
+     "regenhealth-wellness-austin-tx"
     ],
     "baltimore": [
      "chesapeake-express-iv-wellness-and-aesthetics-annapolis-md",
@@ -3056,17 +3056,17 @@
     ],
     "denver": [
      "onus-iv-plus-longevity-denver-co",
+     "invigorate-advanced-aesthetics-centennial-co",
+     "healthlogicmd-centennial-co",
      "juventas-wellness-denver-co",
      "redbud-medical-spa-denver-co",
+     "restorative-health-of-colorado-golden-co",
+     "gleam-medical-spa-denver-co",
+     "revive-md-greenwood-village-co",
      "castle-rock-regenerative-healthcare-castle-rock-co",
      "dr-jones-dc-denver-co",
-     "gleam-medical-spa-denver-co",
-     "healthlogicmd-centennial-co",
-     "invigorate-advanced-aesthetics-centennial-co",
      "original-glam-denver-co",
-     "r2-medical-clinic-castle-rock-co",
-     "restorative-health-of-colorado-golden-co",
-     "revive-md-greenwood-village-co"
+     "r2-medical-clinic-castle-rock-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -3084,23 +3084,23 @@
      "naya-wellness-chatsworth-ca",
      "rejuvalife-vitality-institute-los-angeles-ca",
      "radiant-sun-medical-irvine-ca",
-     "beauty-body-by-flora-woodland-hills-ca",
-     "blueline-wellness-anaheim-ca",
-     "evolve-longevity-center-irvine-ca",
      "michael-r-schwartz-md-westlake-village-ca",
+     "beauty-body-by-flora-woodland-hills-ca",
+     "evolve-longevity-center-irvine-ca",
      "novus-center-studio-city-ca",
+     "blueline-wellness-anaheim-ca",
      "ortali-wellness-los-angeles-ca"
     ],
     "miami": [
      "nexsis-biohealth-miami-fl",
      "rewind-anti-aging-of-miami-miami-fl",
-     "amado-clinic-doral-fl",
      "apollo-wellness-coral-gables-fl",
+     "vitaflow-longevity-miami-beach-fl",
      "apprize-medical-llc-miami-beach-fl",
+     "amado-clinic-doral-fl",
      "aviva-medical-spa-miami-fl",
      "dynamink-health-miami-fl",
-     "south-florida-face-and-body-miami-beach-fl",
-     "vitaflow-longevity-miami-beach-fl"
+     "south-florida-face-and-body-miami-beach-fl"
     ],
     "minneapolis": [
      "hypercharge-health-edina-mn",
@@ -3116,25 +3116,25 @@
      "clubhouse-wellness-mendota-heights-mn"
     ],
     "nashville": [
-     "belcourt-aesthetics-nashville-tn",
-     "care-nashville-brentwood-tn",
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
      "dr-ethan-kellum-regenerative-solutions-franklin-tn",
-     "outreach-wellness-murfreesboro-tn",
-     "radiant-health-wellness-murfreesboro-tn",
+     "care-nashville-brentwood-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
-     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
+     "radiant-health-wellness-murfreesboro-tn",
+     "outreach-wellness-murfreesboro-tn",
+     "belcourt-aesthetics-nashville-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
      "patients-medical-new-york-ny",
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
+     "labiaplasty-vaginal-surgery-nyc-new-york-ny",
+     "shore-parkway-wellness-brooklyn-brooklyn-ny",
      "atlas-men-s-health-clinic-new-york-ny",
      "evolve-medical-deer-park-ny",
      "hrt-center-aberdeen-nj",
-     "labiaplasty-vaginal-surgery-nyc-new-york-ny",
-     "prefusion-health-new-york-ny",
-     "shore-parkway-wellness-brooklyn-brooklyn-ny"
+     "prefusion-health-new-york-ny"
     ],
     "orlando": [
      "dr-kalidas-orlando-fl"
@@ -3249,12 +3249,12 @@
     ],
     "austin": [
      "atriawell-austin-tx",
+     "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
      "blur-med-spa-austin-tx",
      "360-md-austin-tx",
-     "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
      "gonstead-chiropractic-wellness-atx-austin-tx",
-     "p-r-life-medical-austin-tx",
-     "skin-by-deep-roots-cedar-park-tx"
+     "skin-by-deep-roots-cedar-park-tx",
+     "p-r-life-medical-austin-tx"
     ],
     "baltimore": [
      "chesapeake-express-iv-wellness-and-aesthetics-annapolis-md",
@@ -3321,17 +3321,17 @@
     ],
     "denver": [
      "onus-iv-plus-longevity-denver-co",
+     "invigorate-advanced-aesthetics-centennial-co",
+     "healthlogicmd-centennial-co",
      "juventas-wellness-denver-co",
      "redbud-medical-spa-denver-co",
+     "restorative-health-of-colorado-golden-co",
+     "gleam-medical-spa-denver-co",
+     "revive-md-greenwood-village-co",
      "castle-rock-regenerative-healthcare-castle-rock-co",
      "dr-jones-dc-denver-co",
-     "gleam-medical-spa-denver-co",
-     "healthlogicmd-centennial-co",
-     "invigorate-advanced-aesthetics-centennial-co",
      "original-glam-denver-co",
-     "r2-medical-clinic-castle-rock-co",
-     "restorative-health-of-colorado-golden-co",
-     "revive-md-greenwood-village-co"
+     "r2-medical-clinic-castle-rock-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -3349,22 +3349,22 @@
      "naya-wellness-chatsworth-ca",
      "rejuvalife-vitality-institute-los-angeles-ca",
      "modmd-wellness-medspa-los-angeles-ca",
+     "michael-r-schwartz-md-westlake-village-ca",
      "beauty-body-by-flora-woodland-hills-ca",
      "evolve-longevity-center-irvine-ca",
-     "michael-r-schwartz-md-westlake-village-ca",
      "novus-center-studio-city-ca",
      "ortali-wellness-los-angeles-ca"
     ],
     "miami": [
      "nexsis-biohealth-miami-fl",
      "rewind-anti-aging-of-miami-miami-fl",
-     "amado-clinic-doral-fl",
      "amma-aesthetics-miami-fl",
+     "vitaflow-longevity-miami-beach-fl",
      "apprize-medical-llc-miami-beach-fl",
+     "amado-clinic-doral-fl",
      "aviva-medical-spa-miami-fl",
      "dynamink-health-miami-fl",
-     "south-florida-face-and-body-miami-beach-fl",
-     "vitaflow-longevity-miami-beach-fl"
+     "south-florida-face-and-body-miami-beach-fl"
     ],
     "minneapolis": [
      "hypercharge-health-edina-mn",
@@ -3379,28 +3379,28 @@
      "clubhouse-wellness-mendota-heights-mn"
     ],
     "nashville": [
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
      "sovereignty-beauty-wellness-nashville-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
+     "care-nashville-brentwood-tn",
+     "shaw-chiropractic-medical-center-hendersonville-tn",
+     "radiant-health-wellness-murfreesboro-tn",
+     "outreach-wellness-murfreesboro-tn",
      "core-wellness-longevity-nashville-tn",
      "belcourt-aesthetics-nashville-tn",
-     "care-nashville-brentwood-tn",
-     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
-     "outreach-wellness-murfreesboro-tn",
-     "radiant-health-wellness-murfreesboro-tn",
-     "shaw-chiropractic-medical-center-hendersonville-tn",
-     "sieveking-plastic-surgery-franklin-tn",
-     "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
+     "sieveking-plastic-surgery-franklin-tn"
     ],
     "new-york": [
      "skinney-medspa-nyc-new-york-ny",
      "patients-medical-new-york-ny",
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
+     "labiaplasty-vaginal-surgery-nyc-new-york-ny",
+     "shore-parkway-wellness-brooklyn-brooklyn-ny",
      "atlas-men-s-health-clinic-new-york-ny",
      "evolve-medical-deer-park-ny",
      "hrt-center-aberdeen-nj",
-     "labiaplasty-vaginal-surgery-nyc-new-york-ny",
-     "prefusion-health-new-york-ny",
-     "shore-parkway-wellness-brooklyn-brooklyn-ny"
+     "prefusion-health-new-york-ny"
     ],
     "palm-beach": [
      "tringali-vibrant-health-palm-beach-fl",
