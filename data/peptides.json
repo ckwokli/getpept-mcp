@@ -1,7 +1,7 @@
 {
  "name": "getpept — Peptides named on U.S. clinic websites",
  "version": "2026.12.09",
- "generated_at": "2026-12-09T01:38:46+00:00",
+ "generated_at": "2026-12-09T02:58:55+00:00",
  "checked_date": "2026-12-09",
  "note": "getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See https://getpept.io/guides/research-use-vs-prescribed/.",
  "groups": {
@@ -9,8 +9,8 @@
   "glp1": "GLP-1 medications",
   "other": "Other compounds clinics name"
  },
- "clinic_count_total": 263,
- "clinic_count_with_peptides": 231,
+ "clinic_count_total": 271,
+ "clinic_count_with_peptides": 238,
  "peptides": [
   {
    "name": "BPC-157",
@@ -22,7 +22,7 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 139,
+   "clinic_count": 144,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
@@ -98,7 +98,12 @@
      "dallas-regenerative-anti-aging-dallas-tx"
     ],
     "denver": [
-     "juventas-wellness-denver-co"
+     "juventas-wellness-denver-co",
+     "dr-jones-dc-denver-co",
+     "gleam-medical-spa-denver-co",
+     "invigorate-advanced-aesthetics-centennial-co",
+     "original-glam-denver-co",
+     "r2-medical-clinic-castle-rock-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -224,7 +229,7 @@
    "aliases": [
     "Semorelin"
    ],
-   "clinic_count": 138,
+   "clinic_count": 142,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/sermorelin/",
    "clinics_by_city": {
@@ -299,7 +304,11 @@
      "dallas-regenerative-anti-aging-dallas-tx"
     ],
     "denver": [
-     "onus-iv-plus-longevity-denver-co"
+     "onus-iv-plus-longevity-denver-co",
+     "dr-jones-dc-denver-co",
+     "invigorate-advanced-aesthetics-centennial-co",
+     "original-glam-denver-co",
+     "r2-medical-clinic-castle-rock-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -425,7 +434,7 @@
    "slug": "ipamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 113,
+   "clinic_count": 118,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/ipamorelin/",
    "clinics_by_city": {
@@ -494,7 +503,12 @@
      "lt-clinics-fort-worth-tx"
     ],
     "denver": [
-     "juventas-wellness-denver-co"
+     "juventas-wellness-denver-co",
+     "dr-jones-dc-denver-co",
+     "gleam-medical-spa-denver-co",
+     "invigorate-advanced-aesthetics-centennial-co",
+     "original-glam-denver-co",
+     "r2-medical-clinic-castle-rock-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -602,7 +616,7 @@
     "GHK Cu",
     "GHKCu"
    ],
-   "clinic_count": 108,
+   "clinic_count": 110,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/ghk-cu/",
    "clinics_by_city": {
@@ -671,7 +685,9 @@
     ],
     "denver": [
      "onus-iv-plus-longevity-denver-co",
-     "juventas-wellness-denver-co"
+     "juventas-wellness-denver-co",
+     "gleam-medical-spa-denver-co",
+     "invigorate-advanced-aesthetics-centennial-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -774,7 +790,7 @@
     "CJC 1295",
     "CJC1295"
    ],
-   "clinic_count": 106,
+   "clinic_count": 109,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/cjc-1295/",
    "clinics_by_city": {
@@ -835,7 +851,10 @@
      "dallas-regenerative-anti-aging-dallas-tx"
     ],
     "denver": [
-     "juventas-wellness-denver-co"
+     "juventas-wellness-denver-co",
+     "dr-jones-dc-denver-co",
+     "gleam-medical-spa-denver-co",
+     "invigorate-advanced-aesthetics-centennial-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -945,7 +964,7 @@
     "PT141",
     "Bremelanotide"
    ],
-   "clinic_count": 91,
+   "clinic_count": 93,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/pt-141/",
    "clinics_by_city": {
@@ -994,7 +1013,9 @@
      "dallas-regenerative-anti-aging-dallas-tx"
     ],
     "denver": [
-     "juventas-wellness-denver-co"
+     "juventas-wellness-denver-co",
+     "gleam-medical-spa-denver-co",
+     "invigorate-advanced-aesthetics-centennial-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -1089,7 +1110,7 @@
    "slug": "tesamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 82,
+   "clinic_count": 88,
    "city_count": 22,
    "page_url": "https://getpept.io/peptides/tesamorelin/",
    "clinics_by_city": {
@@ -1139,7 +1160,13 @@
      "lt-clinics-fort-worth-tx"
     ],
     "denver": [
-     "redbud-medical-spa-denver-co"
+     "redbud-medical-spa-denver-co",
+     "castle-rock-regenerative-healthcare-castle-rock-co",
+     "dr-jones-dc-denver-co",
+     "gleam-medical-spa-denver-co",
+     "invigorate-advanced-aesthetics-centennial-co",
+     "original-glam-denver-co",
+     "r2-medical-clinic-castle-rock-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -1229,7 +1256,7 @@
     "TB 500",
     "TB500"
    ],
-   "clinic_count": 77,
+   "clinic_count": 80,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/tb-500/",
    "clinics_by_city": {
@@ -1285,7 +1312,10 @@
      "md-specialty-group-irving-tx"
     ],
     "denver": [
-     "juventas-wellness-denver-co"
+     "juventas-wellness-denver-co",
+     "dr-jones-dc-denver-co",
+     "gleam-medical-spa-denver-co",
+     "invigorate-advanced-aesthetics-centennial-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -1362,7 +1392,7 @@
     "MOTS c",
     "MOTSc"
    ],
-   "clinic_count": 64,
+   "clinic_count": 67,
    "city_count": 23,
    "page_url": "https://getpept.io/peptides/mots-c/",
    "clinics_by_city": {
@@ -1406,7 +1436,10 @@
      "md-specialty-group-irving-tx"
     ],
     "denver": [
-     "juventas-wellness-denver-co"
+     "juventas-wellness-denver-co",
+     "gleam-medical-spa-denver-co",
+     "invigorate-advanced-aesthetics-centennial-co",
+     "original-glam-denver-co"
     ],
     "detroit": [
      "elevate-health-grosse-pointe-mi"
@@ -1486,8 +1519,8 @@
     "AOD 9604",
     "AOD9604"
    ],
-   "clinic_count": 45,
-   "city_count": 19,
+   "clinic_count": 48,
+   "city_count": 20,
    "page_url": "https://getpept.io/peptides/aod-9604/",
    "clinics_by_city": {
     "atlanta": [
@@ -1519,6 +1552,11 @@
      "rejuvia-wellness-medical-spa-dallas-tx",
      "hartwater-wellness-mckinney-tx",
      "rockwall-weight-loss-rockwall-tx"
+    ],
+    "denver": [
+     "dr-jones-dc-denver-co",
+     "gleam-medical-spa-denver-co",
+     "invigorate-advanced-aesthetics-centennial-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi"
@@ -1586,7 +1624,7 @@
     "Thymosin α1",
     "Thymalfasin"
    ],
-   "clinic_count": 45,
+   "clinic_count": 46,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/thymosin-alpha-1/",
    "clinics_by_city": {
@@ -1622,7 +1660,8 @@
      "rockwall-weight-loss-rockwall-tx"
     ],
     "denver": [
-     "juventas-wellness-denver-co"
+     "juventas-wellness-denver-co",
+     "gleam-medical-spa-denver-co"
     ],
     "detroit": [
      "psi-medical-group-wixom-mi",
@@ -1676,6 +1715,97 @@
      "the-gajer-practice-vienna-va",
      "dermestetics-vienna-va",
      "eunoia-holistic-reston-va"
+    ]
+   }
+  },
+  {
+   "name": "semax",
+   "slug": "semax",
+   "group": "peptide",
+   "aliases": [
+    "N-Acetyl Semax Amidate",
+    "N-Acetyl Semax"
+   ],
+   "clinic_count": 45,
+   "city_count": 16,
+   "page_url": "https://getpept.io/peptides/semax/",
+   "clinics_by_city": {
+    "atlanta": [
+     "vital-living-healthcare-atlanta-ga",
+     "dr-nicholas-jones-atlanta-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga"
+    ],
+    "austin": [
+     "saving-face-austin-tx",
+     "victory-rejuvenate-austin-tx",
+     "p-r-life-medical-austin-tx"
+    ],
+    "baltimore": [
+     "unalome-house-severna-park-md"
+    ],
+    "chicago": [
+     "better-med-spa-wellness-chicago-il",
+     "pure-medical-spa-chicago-il",
+     "transformrx-chicago-il",
+     "defiant-health-lisle-il"
+    ],
+    "dallas": [
+     "infusalounge-integrative-functional-medicine-allen-tx",
+     "rejuvia-wellness-medical-spa-dallas-tx",
+     "hartwater-wellness-mckinney-tx",
+     "core-rejuvenation-wellness-and-medspa-mansfield-tx",
+     "oasis-medical-clinic-spa-mckinney-tx",
+     "rockwall-weight-loss-rockwall-tx",
+     "md-specialty-group-irving-tx"
+    ],
+    "denver": [
+     "juventas-wellness-denver-co",
+     "gleam-medical-spa-denver-co",
+     "original-glam-denver-co"
+    ],
+    "houston": [
+     "aevum-restorative-houston-tx"
+    ],
+    "miami": [
+     "amma-aesthetics-miami-fl"
+    ],
+    "minneapolis": [
+     "euverita-wellness-medical-weight-loss-wayzata-mn"
+    ],
+    "new-york": [
+     "skinney-medspa-nyc-new-york-ny",
+     "sue-decotiis-md-new-york-ny",
+     "michael-aziz-md-and-associates-new-york-ny"
+    ],
+    "orlando": [
+     "dr-kalidas-orlando-fl"
+    ],
+    "philadelphia": [
+     "youngermemd-conshohocken-pa",
+     "dr-charlie-seltzer-lifestyle-medicine-philadelphia-pa",
+     "philly-iv-lounge-philadelphia-pa",
+     "philly-anti-aging-philadelphia-pa",
+     "healthgains-philadelphia-pa"
+    ],
+    "san-antonio": [
+     "prime-vitality-care-san-antonio-tx",
+     "advanced-aesthetics-lopez-plastic-surgery-boerne-tx"
+    ],
+    "scottsdale": [
+     "focal-point-vitality-scottsdale-az"
+    ],
+    "st-louis": [
+     "kare-chiropractic-st-peters-mo",
+     "concierge-wellness-center-o-fallon-mo"
+    ],
+    "washington": [
+     "the-gajer-practice-vienna-va",
+     "dermestetics-vienna-va",
+     "center-for-plastic-surgery-tysons-corner-va",
+     "osteopathic-center-for-healing-rockville-md",
+     "tavicare-functional-medicine-clinic-chevy-chase-md"
     ]
    }
   },
@@ -1774,95 +1904,6 @@
    }
   },
   {
-   "name": "semax",
-   "slug": "semax",
-   "group": "peptide",
-   "aliases": [
-    "N-Acetyl Semax Amidate",
-    "N-Acetyl Semax"
-   ],
-   "clinic_count": 43,
-   "city_count": 16,
-   "page_url": "https://getpept.io/peptides/semax/",
-   "clinics_by_city": {
-    "atlanta": [
-     "vital-living-healthcare-atlanta-ga",
-     "dr-nicholas-jones-atlanta-ga",
-     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
-     "tidal-wave-wellness-alpharetta-ga",
-     "windward-healthcare-aesthetics-alpharetta-ga"
-    ],
-    "austin": [
-     "saving-face-austin-tx",
-     "victory-rejuvenate-austin-tx",
-     "p-r-life-medical-austin-tx"
-    ],
-    "baltimore": [
-     "unalome-house-severna-park-md"
-    ],
-    "chicago": [
-     "better-med-spa-wellness-chicago-il",
-     "pure-medical-spa-chicago-il",
-     "transformrx-chicago-il",
-     "defiant-health-lisle-il"
-    ],
-    "dallas": [
-     "infusalounge-integrative-functional-medicine-allen-tx",
-     "rejuvia-wellness-medical-spa-dallas-tx",
-     "hartwater-wellness-mckinney-tx",
-     "core-rejuvenation-wellness-and-medspa-mansfield-tx",
-     "oasis-medical-clinic-spa-mckinney-tx",
-     "rockwall-weight-loss-rockwall-tx",
-     "md-specialty-group-irving-tx"
-    ],
-    "denver": [
-     "juventas-wellness-denver-co"
-    ],
-    "houston": [
-     "aevum-restorative-houston-tx"
-    ],
-    "miami": [
-     "amma-aesthetics-miami-fl"
-    ],
-    "minneapolis": [
-     "euverita-wellness-medical-weight-loss-wayzata-mn"
-    ],
-    "new-york": [
-     "skinney-medspa-nyc-new-york-ny",
-     "sue-decotiis-md-new-york-ny",
-     "michael-aziz-md-and-associates-new-york-ny"
-    ],
-    "orlando": [
-     "dr-kalidas-orlando-fl"
-    ],
-    "philadelphia": [
-     "youngermemd-conshohocken-pa",
-     "dr-charlie-seltzer-lifestyle-medicine-philadelphia-pa",
-     "philly-iv-lounge-philadelphia-pa",
-     "philly-anti-aging-philadelphia-pa",
-     "healthgains-philadelphia-pa"
-    ],
-    "san-antonio": [
-     "prime-vitality-care-san-antonio-tx",
-     "advanced-aesthetics-lopez-plastic-surgery-boerne-tx"
-    ],
-    "scottsdale": [
-     "focal-point-vitality-scottsdale-az"
-    ],
-    "st-louis": [
-     "kare-chiropractic-st-peters-mo",
-     "concierge-wellness-center-o-fallon-mo"
-    ],
-    "washington": [
-     "the-gajer-practice-vienna-va",
-     "dermestetics-vienna-va",
-     "center-for-plastic-surgery-tysons-corner-va",
-     "osteopathic-center-for-healing-rockville-md",
-     "tavicare-functional-medicine-clinic-chevy-chase-md"
-    ]
-   }
-  },
-  {
    "name": "selank",
    "slug": "selank",
    "group": "peptide",
@@ -1870,7 +1911,7 @@
     "N-Acetyl Selank Amidate",
     "N-Acetyl Selank"
    ],
-   "clinic_count": 41,
+   "clinic_count": 44,
    "city_count": 16,
    "page_url": "https://getpept.io/peptides/selank/",
    "clinics_by_city": {
@@ -1904,7 +1945,10 @@
      "rockwall-weight-loss-rockwall-tx"
     ],
     "denver": [
-     "juventas-wellness-denver-co"
+     "juventas-wellness-denver-co",
+     "dr-jones-dc-denver-co",
+     "gleam-medical-spa-denver-co",
+     "original-glam-denver-co"
     ],
     "houston": [
      "aevum-restorative-houston-tx"
@@ -1958,8 +2002,8 @@
     "Thymosin β-4",
     "Thymosin β4"
    ],
-   "clinic_count": 37,
-   "city_count": 16,
+   "clinic_count": 39,
+   "city_count": 17,
    "page_url": "https://getpept.io/peptides/thymosin-beta-4/",
    "clinics_by_city": {
     "atlanta": [
@@ -1992,6 +2036,10 @@
      "hartwater-wellness-mckinney-tx",
      "youthful-infusion-med-spa-allen-tx",
      "wellness-at-the-spa-plano-tx"
+    ],
+    "denver": [
+     "original-glam-denver-co",
+     "r2-medical-clinic-castle-rock-co"
     ],
     "miami": [
      "rewind-anti-aging-of-miami-miami-fl"
@@ -2038,8 +2086,8 @@
    "slug": "kpv",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 35,
-   "city_count": 17,
+   "clinic_count": 36,
+   "city_count": 18,
    "page_url": "https://getpept.io/peptides/kpv/",
    "clinics_by_city": {
     "atlanta": [
@@ -2070,6 +2118,9 @@
      "rejuvia-wellness-medical-spa-dallas-tx",
      "rockwall-weight-loss-rockwall-tx",
      "md-specialty-group-irving-tx"
+    ],
+    "denver": [
+     "dr-jones-dc-denver-co"
     ],
     "detroit": [
      "elevate-health-grosse-pointe-mi"
@@ -2122,7 +2173,7 @@
     "Delta Sleep Inducing Peptide",
     "Emideltide"
    ],
-   "clinic_count": 18,
+   "clinic_count": 19,
    "city_count": 12,
    "page_url": "https://getpept.io/peptides/dsip/",
    "clinics_by_city": {
@@ -2142,7 +2193,8 @@
      "rockwall-weight-loss-rockwall-tx"
     ],
     "denver": [
-     "juventas-wellness-denver-co"
+     "juventas-wellness-denver-co",
+     "gleam-medical-spa-denver-co"
     ],
     "los-angeles": [
      "modmd-wellness-medspa-los-angeles-ca"
@@ -2178,8 +2230,8 @@
     "Kisspeptin-10",
     "Kisspeptin 10"
    ],
-   "clinic_count": 15,
-   "city_count": 10,
+   "clinic_count": 16,
+   "city_count": 11,
    "page_url": "https://getpept.io/peptides/kisspeptin/",
    "clinics_by_city": {
     "atlanta": [
@@ -2197,6 +2249,9 @@
     "dallas": [
      "hartwater-wellness-mckinney-tx",
      "rockwall-weight-loss-rockwall-tx"
+    ],
+    "denver": [
+     "r2-medical-clinic-castle-rock-co"
     ],
     "houston": [
      "aevum-restorative-houston-tx"
@@ -2216,6 +2271,101 @@
     ],
     "st-louis": [
      "concierge-wellness-center-o-fallon-mo"
+    ]
+   }
+  },
+  {
+   "name": "oxytocin",
+   "slug": "oxytocin",
+   "group": "peptide",
+   "aliases": [],
+   "clinic_count": 15,
+   "city_count": 11,
+   "page_url": "https://getpept.io/peptides/oxytocin/",
+   "clinics_by_city": {
+    "atlanta": [
+     "vital-living-healthcare-atlanta-ga",
+     "tidal-wave-wellness-alpharetta-ga"
+    ],
+    "chicago": [
+     "chicagoland-men-s-health-chicago-il",
+     "defiant-health-lisle-il"
+    ],
+    "dallas": [
+     "dallas-regenerative-anti-aging-dallas-tx"
+    ],
+    "denver": [
+     "juventas-wellness-denver-co",
+     "gleam-medical-spa-denver-co",
+     "r2-medical-clinic-castle-rock-co"
+    ],
+    "detroit": [
+     "a2-aesthetics-birmingham-mi"
+    ],
+    "miami": [
+     "dynamink-health-miami-fl"
+    ],
+    "minneapolis": [
+     "infinite-youth-medical-spa-minnetonka-mn"
+    ],
+    "orlando": [
+     "dr-kalidas-orlando-fl"
+    ],
+    "san-antonio": [
+     "crown-health-wellness-san-antonio-tx"
+    ],
+    "st-louis": [
+     "concierge-wellness-center-o-fallon-mo"
+    ],
+    "washington": [
+     "thrive-medical-spa-haymarket-va"
+    ]
+   }
+  },
+  {
+   "name": "SS-31",
+   "slug": "ss-31",
+   "group": "peptide",
+   "aliases": [
+    "SS 31",
+    "SS31",
+    "Elamipretide"
+   ],
+   "clinic_count": 14,
+   "city_count": 9,
+   "page_url": "https://getpept.io/peptides/ss-31/",
+   "clinics_by_city": {
+    "atlanta": [
+     "dr-nicholas-jones-atlanta-ga",
+     "thrive-alpharetta-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga"
+    ],
+    "chicago": [
+     "refine-by-tulsi-chicago-il",
+     "transformrx-chicago-il",
+     "defiant-health-lisle-il"
+    ],
+    "denver": [
+     "castle-rock-regenerative-healthcare-castle-rock-co"
+    ],
+    "houston": [
+     "aevum-restorative-houston-tx"
+    ],
+    "new-york": [
+     "michael-aziz-md-and-associates-new-york-ny"
+    ],
+    "philadelphia": [
+     "youngermemd-conshohocken-pa",
+     "meeting-point-health-philadelphia-pa"
+    ],
+    "san-antonio": [
+     "advanced-aesthetics-lopez-plastic-surgery-boerne-tx"
+    ],
+    "st-louis": [
+     "concierge-wellness-center-o-fallon-mo"
+    ],
+    "washington": [
+     "center-for-plastic-surgery-tysons-corner-va"
     ]
    }
   },
@@ -2261,96 +2411,6 @@
     "washington": [
      "dermestetics-vienna-va",
      "tavicare-functional-medicine-clinic-chevy-chase-md"
-    ]
-   }
-  },
-  {
-   "name": "oxytocin",
-   "slug": "oxytocin",
-   "group": "peptide",
-   "aliases": [],
-   "clinic_count": 13,
-   "city_count": 11,
-   "page_url": "https://getpept.io/peptides/oxytocin/",
-   "clinics_by_city": {
-    "atlanta": [
-     "vital-living-healthcare-atlanta-ga",
-     "tidal-wave-wellness-alpharetta-ga"
-    ],
-    "chicago": [
-     "chicagoland-men-s-health-chicago-il",
-     "defiant-health-lisle-il"
-    ],
-    "dallas": [
-     "dallas-regenerative-anti-aging-dallas-tx"
-    ],
-    "denver": [
-     "juventas-wellness-denver-co"
-    ],
-    "detroit": [
-     "a2-aesthetics-birmingham-mi"
-    ],
-    "miami": [
-     "dynamink-health-miami-fl"
-    ],
-    "minneapolis": [
-     "infinite-youth-medical-spa-minnetonka-mn"
-    ],
-    "orlando": [
-     "dr-kalidas-orlando-fl"
-    ],
-    "san-antonio": [
-     "crown-health-wellness-san-antonio-tx"
-    ],
-    "st-louis": [
-     "concierge-wellness-center-o-fallon-mo"
-    ],
-    "washington": [
-     "thrive-medical-spa-haymarket-va"
-    ]
-   }
-  },
-  {
-   "name": "SS-31",
-   "slug": "ss-31",
-   "group": "peptide",
-   "aliases": [
-    "SS 31",
-    "SS31",
-    "Elamipretide"
-   ],
-   "clinic_count": 13,
-   "city_count": 8,
-   "page_url": "https://getpept.io/peptides/ss-31/",
-   "clinics_by_city": {
-    "atlanta": [
-     "dr-nicholas-jones-atlanta-ga",
-     "thrive-alpharetta-alpharetta-ga",
-     "tidal-wave-wellness-alpharetta-ga"
-    ],
-    "chicago": [
-     "refine-by-tulsi-chicago-il",
-     "transformrx-chicago-il",
-     "defiant-health-lisle-il"
-    ],
-    "houston": [
-     "aevum-restorative-houston-tx"
-    ],
-    "new-york": [
-     "michael-aziz-md-and-associates-new-york-ny"
-    ],
-    "philadelphia": [
-     "youngermemd-conshohocken-pa",
-     "meeting-point-health-philadelphia-pa"
-    ],
-    "san-antonio": [
-     "advanced-aesthetics-lopez-plastic-surgery-boerne-tx"
-    ],
-    "st-louis": [
-     "concierge-wellness-center-o-fallon-mo"
-    ],
-    "washington": [
-     "center-for-plastic-surgery-tysons-corner-va"
     ]
    }
   },
@@ -2419,6 +2479,36 @@
    }
   },
   {
+   "name": "IGF-1 LR3",
+   "slug": "igf-1-lr3",
+   "group": "peptide",
+   "aliases": [
+    "IGF-1LR3",
+    "IGF1 LR3",
+    "IGF1-LR3",
+    "IGF-1-LR3",
+    "Long R3 IGF-1"
+   ],
+   "clinic_count": 5,
+   "city_count": 4,
+   "page_url": "https://getpept.io/peptides/igf-1-lr3/",
+   "clinics_by_city": {
+    "chicago": [
+     "defiant-health-lisle-il"
+    ],
+    "denver": [
+     "invigorate-advanced-aesthetics-centennial-co"
+    ],
+    "scottsdale": [
+     "focal-point-vitality-scottsdale-az"
+    ],
+    "washington": [
+     "dermestetics-vienna-va",
+     "eunoia-holistic-reston-va"
+    ]
+   }
+  },
+  {
    "name": "cerebrolysin",
    "slug": "cerebrolysin",
    "group": "peptide",
@@ -2436,33 +2526,6 @@
     "philadelphia": [
      "meeting-point-health-philadelphia-pa",
      "philly-anti-aging-philadelphia-pa"
-    ]
-   }
-  },
-  {
-   "name": "IGF-1 LR3",
-   "slug": "igf-1-lr3",
-   "group": "peptide",
-   "aliases": [
-    "IGF-1LR3",
-    "IGF1 LR3",
-    "IGF1-LR3",
-    "IGF-1-LR3",
-    "Long R3 IGF-1"
-   ],
-   "clinic_count": 4,
-   "city_count": 3,
-   "page_url": "https://getpept.io/peptides/igf-1-lr3/",
-   "clinics_by_city": {
-    "chicago": [
-     "defiant-health-lisle-il"
-    ],
-    "scottsdale": [
-     "focal-point-vitality-scottsdale-az"
-    ],
-    "washington": [
-     "dermestetics-vienna-va",
-     "eunoia-holistic-reston-va"
     ]
    }
   },
@@ -2653,7 +2716,7 @@
     "Wegovy",
     "Rybelsus"
    ],
-   "clinic_count": 170,
+   "clinic_count": 177,
    "city_count": 27,
    "page_url": "https://getpept.io/peptides/semaglutide/",
    "clinics_by_city": {
@@ -2743,7 +2806,14 @@
     "denver": [
      "onus-iv-plus-longevity-denver-co",
      "juventas-wellness-denver-co",
-     "redbud-medical-spa-denver-co"
+     "redbud-medical-spa-denver-co",
+     "castle-rock-regenerative-healthcare-castle-rock-co",
+     "dr-jones-dc-denver-co",
+     "gleam-medical-spa-denver-co",
+     "healthlogicmd-centennial-co",
+     "invigorate-advanced-aesthetics-centennial-co",
+     "original-glam-denver-co",
+     "r2-medical-clinic-castle-rock-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -2891,7 +2961,7 @@
     "Mounjaro",
     "Zepbound"
    ],
-   "clinic_count": 164,
+   "clinic_count": 171,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/tirzepatide/",
    "clinics_by_city": {
@@ -2979,7 +3049,14 @@
     "denver": [
      "onus-iv-plus-longevity-denver-co",
      "juventas-wellness-denver-co",
-     "redbud-medical-spa-denver-co"
+     "redbud-medical-spa-denver-co",
+     "castle-rock-regenerative-healthcare-castle-rock-co",
+     "dr-jones-dc-denver-co",
+     "gleam-medical-spa-denver-co",
+     "healthlogicmd-centennial-co",
+     "invigorate-advanced-aesthetics-centennial-co",
+     "original-glam-denver-co",
+     "r2-medical-clinic-castle-rock-co"
     ],
     "detroit": [
      "onyx-health-macomb-mi",
@@ -3118,8 +3195,8 @@
    "slug": "dihexa",
    "group": "other",
    "aliases": [],
-   "clinic_count": 4,
-   "city_count": 4,
+   "clinic_count": 5,
+   "city_count": 5,
    "page_url": null,
    "clinics_by_city": {
     "atlanta": [
@@ -3128,11 +3205,39 @@
     "chicago": [
      "defiant-health-lisle-il"
     ],
+    "denver": [
+     "dr-jones-dc-denver-co"
+    ],
     "philadelphia": [
      "meeting-point-health-philadelphia-pa"
     ],
     "scottsdale": [
      "focal-point-vitality-scottsdale-az"
+    ]
+   }
+  },
+  {
+   "name": "MK-677",
+   "slug": "mk-677",
+   "group": "other",
+   "aliases": [
+    "MK 677",
+    "MK677",
+    "Ibutamoren"
+   ],
+   "clinic_count": 4,
+   "city_count": 3,
+   "page_url": null,
+   "clinics_by_city": {
+    "atlanta": [
+     "dr-nicholas-jones-atlanta-ga"
+    ],
+    "chicago": [
+     "defiant-health-lisle-il"
+    ],
+    "denver": [
+     "dr-jones-dc-denver-co",
+     "r2-medical-clinic-castle-rock-co"
     ]
    }
   },
@@ -3174,27 +3279,6 @@
     ],
     "washington": [
      "dermestetics-vienna-va"
-    ]
-   }
-  },
-  {
-   "name": "MK-677",
-   "slug": "mk-677",
-   "group": "other",
-   "aliases": [
-    "MK 677",
-    "MK677",
-    "Ibutamoren"
-   ],
-   "clinic_count": 2,
-   "city_count": 2,
-   "page_url": null,
-   "clinics_by_city": {
-    "atlanta": [
-     "dr-nicholas-jones-atlanta-ga"
-    ],
-    "chicago": [
-     "defiant-health-lisle-il"
     ]
    }
   }
