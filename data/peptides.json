@@ -1,7 +1,7 @@
 {
  "name": "getpept — Peptides named on U.S. clinic websites",
  "version": "2026.12.09",
- "generated_at": "2026-12-09T18:14:29+00:00",
+ "generated_at": "2026-12-09T19:16:32+00:00",
  "checked_date": "2026-12-09",
  "note": "getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See https://getpept.io/guides/research-use-vs-prescribed/.",
  "groups": {
@@ -9,8 +9,8 @@
   "glp1": "GLP-1 medications",
   "other": "Other compounds clinics name"
  },
- "clinic_count_total": 332,
- "clinic_count_with_peptides": 289,
+ "clinic_count_total": 339,
+ "clinic_count_with_peptides": 296,
  "peptides": [
   {
    "name": "BPC-157",
@@ -22,7 +22,7 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 182,
+   "clinic_count": 185,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
@@ -213,6 +213,7 @@
      "bff-health-temecula-temecula-ca"
     ],
     "salt-lake-city": [
+     "novu-wellness-and-aesthetics-draper-ut",
      "altitude-med-spa-salt-lake-city-ut"
     ],
     "san-antonio": [
@@ -232,7 +233,9 @@
      "aesthetica-medical-spa-san-diego-ca"
     ],
     "scottsdale": [
-     "focal-point-vitality-scottsdale-az"
+     "focal-point-vitality-scottsdale-az",
+     "acacia-natural-medicine-scottsdale-az",
+     "absolute-health-wellness-clinic-scottsdale-az"
     ],
     "seattle": [
      "lifetime-wellness-center-nw-seattle-wa"
@@ -269,8 +272,8 @@
    "aliases": [
     "Semorelin"
    ],
-   "clinic_count": 174,
-   "city_count": 26,
+   "clinic_count": 177,
+   "city_count": 27,
    "page_url": "https://getpept.io/peptides/sermorelin/",
    "clinics_by_city": {
     "atlanta": [
@@ -450,6 +453,10 @@
      "bff-health-temecula-temecula-ca",
      "lindora-metabolic-health-wellness-chino-hills-ca"
     ],
+    "salt-lake-city": [
+     "novu-wellness-and-aesthetics-draper-ut",
+     "imago-medical-spa-salt-lake-city-ut"
+    ],
     "san-antonio": [
      "prime-vitality-care-san-antonio-tx",
      "sa-iv-center-san-antonio-tx",
@@ -467,7 +474,8 @@
      "vedanu-wellness-san-diego-ca"
     ],
     "scottsdale": [
-     "focal-point-vitality-scottsdale-az"
+     "focal-point-vitality-scottsdale-az",
+     "acacia-natural-medicine-scottsdale-az"
     ],
     "seattle": [
      "2nd-nature-seattle-wa",
@@ -506,7 +514,7 @@
    "slug": "ipamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 149,
+   "clinic_count": 152,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/ipamorelin/",
    "clinics_by_city": {
@@ -671,6 +679,7 @@
      "so-cal-slim-riverside-ca"
     ],
     "salt-lake-city": [
+     "novu-wellness-and-aesthetics-draper-ut",
      "altitude-med-spa-salt-lake-city-ut"
     ],
     "san-antonio": [
@@ -689,7 +698,9 @@
      "vedanu-wellness-san-diego-ca"
     ],
     "scottsdale": [
-     "focal-point-vitality-scottsdale-az"
+     "focal-point-vitality-scottsdale-az",
+     "acacia-natural-medicine-scottsdale-az",
+     "absolute-health-wellness-clinic-scottsdale-az"
     ],
     "seattle": [
      "2nd-nature-seattle-wa",
@@ -721,8 +732,8 @@
     "GHK Cu",
     "GHKCu"
    ],
-   "clinic_count": 136,
-   "city_count": 26,
+   "clinic_count": 139,
+   "city_count": 28,
    "page_url": "https://getpept.io/peptides/ghk-cu/",
    "clinics_by_city": {
     "atlanta": [
@@ -870,10 +881,16 @@
      "philly-iv-lounge-philadelphia-pa",
      "healthgains-philadelphia-pa"
     ],
+    "portland": [
+     "cosmetiq-medicine-portland-portland-or"
+    ],
     "riverside": [
      "derma-aesthetica-med-corona-ca",
      "gardenia-aesthetics-wellness-rancho-cucamonga-ca",
      "bff-health-temecula-temecula-ca"
+    ],
+    "salt-lake-city": [
+     "novu-wellness-and-aesthetics-draper-ut"
     ],
     "san-antonio": [
      "prime-vitality-care-san-antonio-tx",
@@ -890,7 +907,8 @@
      "aesthetica-medical-spa-san-diego-ca"
     ],
     "scottsdale": [
-     "focal-point-vitality-scottsdale-az"
+     "focal-point-vitality-scottsdale-az",
+     "acacia-natural-medicine-scottsdale-az"
     ],
     "seattle": [
      "2nd-nature-seattle-wa",
@@ -923,7 +941,7 @@
     "CJC 1295",
     "CJC1295"
    ],
-   "clinic_count": 133,
+   "clinic_count": 136,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/cjc-1295/",
    "clinics_by_city": {
@@ -1073,6 +1091,7 @@
      "so-cal-slim-riverside-ca"
     ],
     "salt-lake-city": [
+     "novu-wellness-and-aesthetics-draper-ut",
      "altitude-med-spa-salt-lake-city-ut"
     ],
     "san-antonio": [
@@ -1092,7 +1111,9 @@
      "vedanu-wellness-san-diego-ca"
     ],
     "scottsdale": [
-     "focal-point-vitality-scottsdale-az"
+     "focal-point-vitality-scottsdale-az",
+     "acacia-natural-medicine-scottsdale-az",
+     "absolute-health-wellness-clinic-scottsdale-az"
     ],
     "seattle": [
      "2nd-nature-seattle-wa"
@@ -1123,8 +1144,8 @@
     "PT141",
     "Bremelanotide"
    ],
-   "clinic_count": 114,
-   "city_count": 24,
+   "clinic_count": 118,
+   "city_count": 26,
    "page_url": "https://getpept.io/peptides/pt-141/",
    "clinics_by_city": {
     "atlanta": [
@@ -1252,6 +1273,10 @@
      "bff-health-temecula-temecula-ca",
      "palm-springs-wellness-palm-desert-ca"
     ],
+    "salt-lake-city": [
+     "novu-wellness-and-aesthetics-draper-ut",
+     "imago-medical-spa-salt-lake-city-ut"
+    ],
     "san-antonio": [
      "prime-vitality-care-san-antonio-tx",
      "synergenx-health-new-braunfels-new-braunfels-tx",
@@ -1264,8 +1289,12 @@
     "san-diego": [
      "aesthetica-medical-spa-san-diego-ca"
     ],
+    "san-francisco": [
+     "victor-liu-san-francisco-ca"
+    ],
     "scottsdale": [
-     "focal-point-vitality-scottsdale-az"
+     "focal-point-vitality-scottsdale-az",
+     "acacia-natural-medicine-scottsdale-az"
     ],
     "seattle": [
      "anti-aging-northwest-seattle-wa"
@@ -1466,8 +1495,8 @@
     "TB 500",
     "TB500"
    ],
-   "clinic_count": 105,
-   "city_count": 22,
+   "clinic_count": 107,
+   "city_count": 24,
    "page_url": "https://getpept.io/peptides/tb-500/",
    "clinics_by_city": {
     "atlanta": [
@@ -1597,6 +1626,9 @@
      "derma-aesthetica-med-corona-ca",
      "bff-health-temecula-temecula-ca"
     ],
+    "salt-lake-city": [
+     "novu-wellness-and-aesthetics-draper-ut"
+    ],
     "san-antonio": [
      "prime-vitality-care-san-antonio-tx",
      "gruene-house-med-spa-new-braunfels-tx",
@@ -1604,6 +1636,9 @@
      "sweat-equity-san-antonio-tx",
      "infinity-epigenetics-san-antonio-tx",
      "new-life-cosmetic-surgery-medspa-boerne-tx"
+    ],
+    "scottsdale": [
+     "absolute-health-wellness-clinic-scottsdale-az"
     ],
     "seattle": [
      "2nd-nature-seattle-wa",
@@ -1629,7 +1664,7 @@
     "MOTS c",
     "MOTSc"
    ],
-   "clinic_count": 79,
+   "clinic_count": 80,
    "city_count": 23,
    "page_url": "https://getpept.io/peptides/mots-c/",
    "clinics_by_city": {
@@ -1741,7 +1776,8 @@
      "sweat-equity-san-antonio-tx"
     ],
     "scottsdale": [
-     "focal-point-vitality-scottsdale-az"
+     "focal-point-vitality-scottsdale-az",
+     "absolute-health-wellness-clinic-scottsdale-az"
     ],
     "st-louis": [
      "kare-chiropractic-st-peters-mo"
@@ -1768,7 +1804,7 @@
     "AOD 9604",
     "AOD9604"
    ],
-   "clinic_count": 59,
+   "clinic_count": 60,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/aod-9604/",
    "clinics_by_city": {
@@ -1854,6 +1890,7 @@
      "gardenia-aesthetics-wellness-rancho-cucamonga-ca"
     ],
     "salt-lake-city": [
+     "novu-wellness-and-aesthetics-draper-ut",
      "altitude-med-spa-salt-lake-city-ut"
     ],
     "san-antonio": [
@@ -1886,8 +1923,8 @@
     "Thymosin α1",
     "Thymalfasin"
    ],
-   "clinic_count": 55,
-   "city_count": 22,
+   "clinic_count": 58,
+   "city_count": 23,
    "page_url": "https://getpept.io/peptides/thymosin-alpha-1/",
    "clinics_by_city": {
     "atlanta": [
@@ -1974,12 +2011,17 @@
      "derma-aesthetica-med-corona-ca",
      "so-cal-slim-riverside-ca"
     ],
+    "salt-lake-city": [
+     "novu-wellness-and-aesthetics-draper-ut"
+    ],
     "san-antonio": [
      "prime-vitality-care-san-antonio-tx",
      "theia-aesthetics-longevity-san-antonio-tx"
     ],
     "scottsdale": [
-     "focal-point-vitality-scottsdale-az"
+     "focal-point-vitality-scottsdale-az",
+     "acacia-natural-medicine-scottsdale-az",
+     "absolute-health-wellness-clinic-scottsdale-az"
     ],
     "st-louis": [
      "concierge-wellness-center-o-fallon-mo"
@@ -2319,7 +2361,7 @@
     "Thymosin β-4",
     "Thymosin β4"
    ],
-   "clinic_count": 45,
+   "clinic_count": 47,
    "city_count": 18,
    "page_url": "https://getpept.io/peptides/thymosin-beta-4/",
    "clinics_by_city": {
@@ -2394,7 +2436,9 @@
      "texas-low-t-san-antonio-tx"
     ],
     "scottsdale": [
-     "focal-point-vitality-scottsdale-az"
+     "focal-point-vitality-scottsdale-az",
+     "acacia-natural-medicine-scottsdale-az",
+     "absolute-health-wellness-clinic-scottsdale-az"
     ],
     "seattle": [
      "2nd-nature-seattle-wa"
@@ -2411,8 +2455,8 @@
    "slug": "kpv",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 44,
-   "city_count": 20,
+   "clinic_count": 45,
+   "city_count": 21,
    "page_url": "https://getpept.io/peptides/kpv/",
    "clinics_by_city": {
     "atlanta": [
@@ -2485,6 +2529,9 @@
      "meeting-point-health-philadelphia-pa",
      "dr-charlie-seltzer-lifestyle-medicine-philadelphia-pa"
     ],
+    "salt-lake-city": [
+     "novu-wellness-and-aesthetics-draper-ut"
+    ],
     "san-antonio": [
      "advanced-aesthetics-lopez-plastic-surgery-boerne-tx",
      "new-wellness-san-antonio-tx"
@@ -2510,7 +2557,7 @@
     "Delta Sleep Inducing Peptide",
     "Emideltide"
    ],
-   "clinic_count": 23,
+   "clinic_count": 24,
    "city_count": 12,
    "page_url": "https://getpept.io/peptides/dsip/",
    "clinics_by_city": {
@@ -2556,7 +2603,8 @@
      "advanced-aesthetics-lopez-plastic-surgery-boerne-tx"
     ],
     "scottsdale": [
-     "focal-point-vitality-scottsdale-az"
+     "focal-point-vitality-scottsdale-az",
+     "absolute-health-wellness-clinic-scottsdale-az"
     ],
     "st-louis": [
      "concierge-wellness-center-o-fallon-mo"
@@ -2571,8 +2619,8 @@
     "Kisspeptin-10",
     "Kisspeptin 10"
    ],
-   "clinic_count": 22,
-   "city_count": 14,
+   "clinic_count": 23,
+   "city_count": 15,
    "page_url": "https://getpept.io/peptides/kisspeptin/",
    "clinics_by_city": {
     "atlanta": [
@@ -2619,6 +2667,9 @@
     "riverside": [
      "derma-aesthetica-med-corona-ca"
     ],
+    "salt-lake-city": [
+     "novu-wellness-and-aesthetics-draper-ut"
+    ],
     "san-antonio": [
      "prime-vitality-care-san-antonio-tx"
     ],
@@ -2632,8 +2683,8 @@
    "slug": "oxytocin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 21,
-   "city_count": 15,
+   "clinic_count": 22,
+   "city_count": 16,
    "page_url": "https://getpept.io/peptides/oxytocin/",
    "clinics_by_city": {
     "atlanta": [
@@ -2674,6 +2725,9 @@
     ],
     "san-antonio": [
      "crown-health-wellness-san-antonio-tx"
+    ],
+    "san-francisco": [
+     "rejuv-medical-san-francisco-ca"
     ],
     "seattle": [
      "anti-aging-northwest-seattle-wa"
@@ -3108,7 +3162,7 @@
     "Wegovy",
     "Rybelsus"
    ],
-   "clinic_count": 213,
+   "clinic_count": 218,
    "city_count": 28,
    "page_url": "https://getpept.io/peptides/semaglutide/",
    "clinics_by_city": {
@@ -3325,6 +3379,8 @@
      "palm-springs-wellness-palm-desert-ca"
     ],
     "salt-lake-city": [
+     "novu-wellness-and-aesthetics-draper-ut",
+     "imago-medical-spa-salt-lake-city-ut",
      "altitude-med-spa-salt-lake-city-ut",
      "foothill-wellness-salt-lake-city-ut"
     ],
@@ -3347,11 +3403,14 @@
      "aesthetica-medical-spa-san-diego-ca"
     ],
     "san-francisco": [
-     "radiant-health-sf-san-francisco-ca"
+     "radiant-health-sf-san-francisco-ca",
+     "rejuv-medical-san-francisco-ca"
     ],
     "scottsdale": [
      "focal-point-vitality-scottsdale-az",
-     "primrose-primary-care-wellness-scottsdale-az"
+     "acacia-natural-medicine-scottsdale-az",
+     "primrose-primary-care-wellness-scottsdale-az",
+     "absolute-health-wellness-clinic-scottsdale-az"
     ],
     "seattle": [
      "anti-aging-northwest-seattle-wa"
@@ -3391,7 +3450,7 @@
     "Mounjaro",
     "Zepbound"
    ],
-   "clinic_count": 206,
+   "clinic_count": 211,
    "city_count": 28,
    "page_url": "https://getpept.io/peptides/tirzepatide/",
    "clinics_by_city": {
@@ -3603,6 +3662,8 @@
      "lindora-metabolic-health-wellness-chino-hills-ca"
     ],
     "salt-lake-city": [
+     "novu-wellness-and-aesthetics-draper-ut",
+     "imago-medical-spa-salt-lake-city-ut",
      "altitude-med-spa-salt-lake-city-ut"
     ],
     "san-antonio": [
@@ -3624,11 +3685,14 @@
      "aesthetica-medical-spa-san-diego-ca"
     ],
     "san-francisco": [
-     "radiant-health-sf-san-francisco-ca"
+     "radiant-health-sf-san-francisco-ca",
+     "rejuv-medical-san-francisco-ca"
     ],
     "scottsdale": [
      "focal-point-vitality-scottsdale-az",
-     "primrose-primary-care-wellness-scottsdale-az"
+     "acacia-natural-medicine-scottsdale-az",
+     "primrose-primary-care-wellness-scottsdale-az",
+     "absolute-health-wellness-clinic-scottsdale-az"
     ],
     "seattle": [
      "anti-aging-northwest-seattle-wa"
