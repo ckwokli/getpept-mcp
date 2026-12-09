@@ -1,6 +1,6 @@
 # getpept MCP Server & Open Peptide Clinic Dataset
 
-[![getpept MCP connector](https://glama.ai/mcp/connectors/io.getpept/clinics/badges/score.svg)](https://glama.ai/mcp/connectors/io.getpept/clinics)
+[![getpept MCP connector](https://glama.ai/mcp/connectors/io.getpept/clinics/badges/score.svg)](https://glama.ai/mcp/connectors/io.getpept/clinics) [![ckwokli/getpept-mcp MCP server](https://glama.ai/mcp/servers/ckwokli/getpept-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ckwokli/getpept-mcp)
 
 Official public MCP server, Agent Skill (`SKILL.md`), Agent2Agent (A2A) interface, and open dataset mirror for **[getpept.io](https://getpept.io/)** — the independent, source-checked index of U.S. peptide therapy clinics.
 
