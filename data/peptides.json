@@ -1,7 +1,7 @@
 {
  "name": "getpept — Peptides named on U.S. clinic websites",
  "version": "2026.12.09",
- "generated_at": "2026-12-09T06:39:32+00:00",
+ "generated_at": "2026-12-09T07:53:44+00:00",
  "checked_date": "2026-12-09",
  "note": "getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See https://getpept.io/guides/research-use-vs-prescribed/.",
  "groups": {
@@ -9,8 +9,8 @@
   "glp1": "GLP-1 medications",
   "other": "Other compounds clinics name"
  },
- "clinic_count_total": 288,
- "clinic_count_with_peptides": 253,
+ "clinic_count_total": 293,
+ "clinic_count_with_peptides": 256,
  "peptides": [
   {
    "name": "BPC-157",
@@ -22,7 +22,7 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 157,
+   "clinic_count": 160,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
@@ -130,9 +130,12 @@
      "amado-clinic-doral-fl",
      "amma-aesthetics-miami-fl",
      "apollo-wellness-coral-gables-fl",
+     "apprize-medical-llc-miami-beach-fl",
      "aviva-medical-spa-miami-fl",
      "dynamink-health-miami-fl",
-     "strong-health-miami-miami-fl"
+     "south-florida-face-and-body-miami-beach-fl",
+     "strong-health-miami-miami-fl",
+     "vitaflow-longevity-miami-beach-fl"
     ],
     "minneapolis": [
      "hypercharge-health-edina-mn",
@@ -242,7 +245,7 @@
    "aliases": [
     "Semorelin"
    ],
-   "clinic_count": 150,
+   "clinic_count": 153,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/sermorelin/",
    "clinics_by_city": {
@@ -346,7 +349,10 @@
      "rewind-anti-aging-of-miami-miami-fl",
      "alchemized-biohealing-institute-miami-fl",
      "amma-aesthetics-miami-fl",
-     "apollo-wellness-coral-gables-fl"
+     "apollo-wellness-coral-gables-fl",
+     "apprize-medical-llc-miami-beach-fl",
+     "south-florida-face-and-body-miami-beach-fl",
+     "vitaflow-longevity-miami-beach-fl"
     ],
     "minneapolis": [
      "remedy-medical-aesthetics-wellness-maple-grove-mn",
@@ -455,7 +461,7 @@
    "slug": "ipamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 129,
+   "clinic_count": 132,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/ipamorelin/",
    "clinics_by_city": {
@@ -552,8 +558,11 @@
      "amado-clinic-doral-fl",
      "amma-aesthetics-miami-fl",
      "apollo-wellness-coral-gables-fl",
+     "apprize-medical-llc-miami-beach-fl",
      "dynamink-health-miami-fl",
-     "strong-health-miami-miami-fl"
+     "south-florida-face-and-body-miami-beach-fl",
+     "strong-health-miami-miami-fl",
+     "vitaflow-longevity-miami-beach-fl"
     ],
     "minneapolis": [
      "hypercharge-health-edina-mn",
@@ -648,7 +657,7 @@
     "CJC 1295",
     "CJC1295"
    ],
-   "clinic_count": 117,
+   "clinic_count": 120,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/cjc-1295/",
    "clinics_by_city": {
@@ -736,9 +745,12 @@
      "alchemized-biohealing-institute-miami-fl",
      "amado-clinic-doral-fl",
      "apollo-wellness-coral-gables-fl",
+     "apprize-medical-llc-miami-beach-fl",
      "aviva-medical-spa-miami-fl",
      "dynamink-health-miami-fl",
-     "strong-health-miami-miami-fl"
+     "south-florida-face-and-body-miami-beach-fl",
+     "strong-health-miami-miami-fl",
+     "vitaflow-longevity-miami-beach-fl"
     ],
     "minneapolis": [
      "hypercharge-health-edina-mn",
@@ -829,7 +841,7 @@
     "GHK Cu",
     "GHKCu"
    ],
-   "clinic_count": 116,
+   "clinic_count": 117,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/ghk-cu/",
    "clinics_by_city": {
@@ -925,7 +937,8 @@
      "amma-aesthetics-miami-fl",
      "apollo-wellness-coral-gables-fl",
      "aviva-medical-spa-miami-fl",
-     "dynamink-health-miami-fl"
+     "dynamink-health-miami-fl",
+     "south-florida-face-and-body-miami-beach-fl"
     ],
     "minneapolis": [
      "hypercharge-health-edina-mn",
@@ -1163,7 +1176,7 @@
    "slug": "tesamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 93,
+   "clinic_count": 96,
    "city_count": 23,
    "page_url": "https://getpept.io/peptides/tesamorelin/",
    "clinics_by_city": {
@@ -1237,8 +1250,11 @@
      "amado-clinic-doral-fl",
      "amma-aesthetics-miami-fl",
      "apollo-wellness-coral-gables-fl",
+     "apprize-medical-llc-miami-beach-fl",
      "dynamink-health-miami-fl",
-     "strong-health-miami-miami-fl"
+     "south-florida-face-and-body-miami-beach-fl",
+     "strong-health-miami-miami-fl",
+     "vitaflow-longevity-miami-beach-fl"
     ],
     "minneapolis": [
      "remedy-medical-aesthetics-wellness-maple-grove-mn",
@@ -1316,7 +1332,7 @@
     "TB 500",
     "TB500"
    ],
-   "clinic_count": 85,
+   "clinic_count": 88,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/tb-500/",
    "clinics_by_city": {
@@ -1393,8 +1409,11 @@
      "alchemized-biohealing-institute-miami-fl",
      "amado-clinic-doral-fl",
      "amma-aesthetics-miami-fl",
+     "apprize-medical-llc-miami-beach-fl",
      "dynamink-health-miami-fl",
-     "strong-health-miami-miami-fl"
+     "south-florida-face-and-body-miami-beach-fl",
+     "strong-health-miami-miami-fl",
+     "vitaflow-longevity-miami-beach-fl"
     ],
     "minneapolis": [
      "euverita-wellness-medical-weight-loss-wayzata-mn",
@@ -1457,7 +1476,7 @@
     "MOTS c",
     "MOTSc"
    ],
-   "clinic_count": 72,
+   "clinic_count": 73,
    "city_count": 23,
    "page_url": "https://getpept.io/peptides/mots-c/",
    "clinics_by_city": {
@@ -1522,7 +1541,8 @@
      "alchemized-biohealing-institute-miami-fl",
      "amado-clinic-doral-fl",
      "amma-aesthetics-miami-fl",
-     "dynamink-health-miami-fl"
+     "dynamink-health-miami-fl",
+     "vitaflow-longevity-miami-beach-fl"
     ],
     "minneapolis": [
      "beautox-bar-white-bear-lake-mn",
@@ -1589,7 +1609,7 @@
     "AOD 9604",
     "AOD9604"
    ],
-   "clinic_count": 52,
+   "clinic_count": 53,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/aod-9604/",
    "clinics_by_city": {
@@ -1637,7 +1657,8 @@
     ],
     "miami": [
      "alchemized-biohealing-institute-miami-fl",
-     "dynamink-health-miami-fl"
+     "dynamink-health-miami-fl",
+     "south-florida-face-and-body-miami-beach-fl"
     ],
     "minneapolis": [
      "hypercharge-health-edina-mn",
@@ -1700,8 +1721,8 @@
     "Thymosin α1",
     "Thymalfasin"
    ],
-   "clinic_count": 51,
-   "city_count": 21,
+   "clinic_count": 53,
+   "city_count": 22,
    "page_url": "https://getpept.io/peptides/thymosin-alpha-1/",
    "clinics_by_city": {
     "atlanta": [
@@ -1750,6 +1771,10 @@
      "modmd-wellness-medspa-los-angeles-ca",
      "biomd-balance-solutions-los-angeles-ca",
      "novus-center-studio-city-ca"
+    ],
+    "miami": [
+     "south-florida-face-and-body-miami-beach-fl",
+     "vitaflow-longevity-miami-beach-fl"
     ],
     "minneapolis": [
      "beautox-bar-white-bear-lake-mn",
@@ -2005,7 +2030,7 @@
     "Epithalon",
     "Epithalamin"
    ],
-   "clinic_count": 46,
+   "clinic_count": 47,
    "city_count": 19,
    "page_url": "https://getpept.io/peptides/epitalon/",
    "clinics_by_city": {
@@ -2042,7 +2067,8 @@
     ],
     "miami": [
      "alchemized-biohealing-institute-miami-fl",
-     "dynamink-health-miami-fl"
+     "dynamink-health-miami-fl",
+     "vitaflow-longevity-miami-beach-fl"
     ],
     "minneapolis": [
      "infinite-youth-medical-spa-minnetonka-mn",
@@ -2104,7 +2130,7 @@
     "Thymosin β-4",
     "Thymosin β4"
    ],
-   "clinic_count": 43,
+   "clinic_count": 44,
    "city_count": 18,
    "page_url": "https://getpept.io/peptides/thymosin-beta-4/",
    "clinics_by_city": {
@@ -2148,7 +2174,8 @@
      "novus-center-studio-city-ca"
     ],
     "miami": [
-     "rewind-anti-aging-of-miami-miami-fl"
+     "rewind-anti-aging-of-miami-miami-fl",
+     "south-florida-face-and-body-miami-beach-fl"
     ],
     "minneapolis": [
      "infinite-youth-medical-spa-minnetonka-mn"
@@ -2861,7 +2888,7 @@
     "Wegovy",
     "Rybelsus"
    ],
-   "clinic_count": 185,
+   "clinic_count": 188,
    "city_count": 27,
    "page_url": "https://getpept.io/peptides/semaglutide/",
    "clinics_by_city": {
@@ -2984,8 +3011,11 @@
      "rewind-anti-aging-of-miami-miami-fl",
      "amado-clinic-doral-fl",
      "apollo-wellness-coral-gables-fl",
+     "apprize-medical-llc-miami-beach-fl",
      "aviva-medical-spa-miami-fl",
-     "dynamink-health-miami-fl"
+     "dynamink-health-miami-fl",
+     "south-florida-face-and-body-miami-beach-fl",
+     "vitaflow-longevity-miami-beach-fl"
     ],
     "minneapolis": [
      "hypercharge-health-edina-mn",
@@ -3114,7 +3144,7 @@
     "Mounjaro",
     "Zepbound"
    ],
-   "clinic_count": 180,
+   "clinic_count": 183,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/tirzepatide/",
    "clinics_by_city": {
@@ -3235,8 +3265,11 @@
      "rewind-anti-aging-of-miami-miami-fl",
      "amado-clinic-doral-fl",
      "amma-aesthetics-miami-fl",
+     "apprize-medical-llc-miami-beach-fl",
      "aviva-medical-spa-miami-fl",
-     "dynamink-health-miami-fl"
+     "dynamink-health-miami-fl",
+     "south-florida-face-and-body-miami-beach-fl",
+     "vitaflow-longevity-miami-beach-fl"
     ],
     "minneapolis": [
      "hypercharge-health-edina-mn",
