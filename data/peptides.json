@@ -1,7 +1,7 @@
 {
  "name": "getpept — Peptides named on U.S. clinic websites",
  "version": "2026.12.09",
- "generated_at": "2026-12-09T04:03:18+00:00",
+ "generated_at": "2026-12-09T05:21:53+00:00",
  "checked_date": "2026-12-09",
  "note": "getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See https://getpept.io/guides/research-use-vs-prescribed/.",
  "groups": {
@@ -9,8 +9,8 @@
   "glp1": "GLP-1 medications",
   "other": "Other compounds clinics name"
  },
- "clinic_count_total": 278,
- "clinic_count_with_peptides": 245,
+ "clinic_count_total": 284,
+ "clinic_count_with_peptides": 249,
  "peptides": [
   {
    "name": "BPC-157",
@@ -22,7 +22,7 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 151,
+   "clinic_count": 155,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
@@ -118,6 +118,10 @@
     "los-angeles": [
      "radiant-sun-medical-irvine-ca",
      "modmd-wellness-medspa-los-angeles-ca",
+     "biomd-balance-solutions-los-angeles-ca",
+     "california-infusion-centers-arcadia-ca",
+     "novus-center-studio-city-ca",
+     "ortali-wellness-los-angeles-ca",
      "touch-of-vitality-los-angeles-ca"
     ],
     "miami": [
@@ -236,7 +240,7 @@
    "aliases": [
     "Semorelin"
    ],
-   "clinic_count": 147,
+   "clinic_count": 148,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/sermorelin/",
    "clinics_by_city": {
@@ -332,7 +336,8 @@
     ],
     "los-angeles": [
      "naya-wellness-chatsworth-ca",
-     "radiant-sun-medical-irvine-ca"
+     "radiant-sun-medical-irvine-ca",
+     "novus-center-studio-city-ca"
     ],
     "miami": [
      "nexsis-biohealth-miami-fl",
@@ -446,7 +451,7 @@
    "slug": "ipamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 125,
+   "clinic_count": 127,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/ipamorelin/",
    "clinics_by_city": {
@@ -532,6 +537,8 @@
     "los-angeles": [
      "radiant-sun-medical-irvine-ca",
      "modmd-wellness-medspa-los-angeles-ca",
+     "biomd-balance-solutions-los-angeles-ca",
+     "novus-center-studio-city-ca",
      "touch-of-vitality-los-angeles-ca"
     ],
     "miami": [
@@ -635,7 +642,7 @@
     "CJC 1295",
     "CJC1295"
    ],
-   "clinic_count": 114,
+   "clinic_count": 116,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/cjc-1295/",
    "clinics_by_city": {
@@ -713,6 +720,8 @@
     "los-angeles": [
      "radiant-sun-medical-irvine-ca",
      "modmd-wellness-medspa-los-angeles-ca",
+     "biomd-balance-solutions-los-angeles-ca",
+     "novus-center-studio-city-ca",
      "touch-of-vitality-los-angeles-ca"
     ],
     "miami": [
@@ -813,7 +822,7 @@
     "GHK Cu",
     "GHKCu"
    ],
-   "clinic_count": 112,
+   "clinic_count": 115,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/ghk-cu/",
    "clinics_by_city": {
@@ -898,7 +907,10 @@
     ],
     "los-angeles": [
      "radiant-sun-medical-irvine-ca",
-     "modmd-wellness-medspa-los-angeles-ca"
+     "modmd-wellness-medspa-los-angeles-ca",
+     "biomd-balance-solutions-los-angeles-ca",
+     "novus-center-studio-city-ca",
+     "ortali-wellness-los-angeles-ca"
     ],
     "miami": [
      "alchemized-biohealing-institute-miami-fl",
@@ -990,7 +1002,7 @@
     "PT141",
     "Bremelanotide"
    ],
-   "clinic_count": 95,
+   "clinic_count": 98,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/pt-141/",
    "clinics_by_city": {
@@ -1050,7 +1062,10 @@
      "a2-aesthetics-birmingham-mi"
     ],
     "los-angeles": [
-     "radiant-sun-medical-irvine-ca"
+     "radiant-sun-medical-irvine-ca",
+     "biomd-balance-solutions-los-angeles-ca",
+     "california-infusion-centers-arcadia-ca",
+     "novus-center-studio-city-ca"
     ],
     "miami": [
      "nexsis-biohealth-miami-fl",
@@ -1138,8 +1153,8 @@
    "slug": "tesamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 90,
-   "city_count": 22,
+   "clinic_count": 91,
+   "city_count": 23,
    "page_url": "https://getpept.io/peptides/tesamorelin/",
    "clinics_by_city": {
     "atlanta": [
@@ -1203,6 +1218,9 @@
     ],
     "houston": [
      "aevum-restorative-houston-tx"
+    ],
+    "los-angeles": [
+     "biomd-balance-solutions-los-angeles-ca"
     ],
     "miami": [
      "rewind-anti-aging-of-miami-miami-fl",
@@ -1425,7 +1443,7 @@
     "MOTS c",
     "MOTSc"
    ],
-   "clinic_count": 68,
+   "clinic_count": 70,
    "city_count": 23,
    "page_url": "https://getpept.io/peptides/mots-c/",
    "clinics_by_city": {
@@ -1481,7 +1499,9 @@
      "aevum-restorative-houston-tx"
     ],
     "los-angeles": [
-     "modmd-wellness-medspa-los-angeles-ca"
+     "modmd-wellness-medspa-los-angeles-ca",
+     "california-infusion-centers-arcadia-ca",
+     "novus-center-studio-city-ca"
     ],
     "miami": [
      "rewind-anti-aging-of-miami-miami-fl",
@@ -1556,7 +1576,7 @@
     "Thymosin α1",
     "Thymalfasin"
    ],
-   "clinic_count": 49,
+   "clinic_count": 51,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/thymosin-alpha-1/",
    "clinics_by_city": {
@@ -1603,7 +1623,9 @@
      "aevum-restorative-houston-tx"
     ],
     "los-angeles": [
-     "modmd-wellness-medspa-los-angeles-ca"
+     "modmd-wellness-medspa-los-angeles-ca",
+     "biomd-balance-solutions-los-angeles-ca",
+     "novus-center-studio-city-ca"
     ],
     "minneapolis": [
      "beautox-bar-white-bear-lake-mn",
@@ -1661,8 +1683,8 @@
     "AOD 9604",
     "AOD9604"
    ],
-   "clinic_count": 48,
-   "city_count": 20,
+   "clinic_count": 50,
+   "city_count": 21,
    "page_url": "https://getpept.io/peptides/aod-9604/",
    "clinics_by_city": {
     "atlanta": [
@@ -1702,6 +1724,10 @@
     ],
     "detroit": [
      "onyx-health-macomb-mi"
+    ],
+    "los-angeles": [
+     "biomd-balance-solutions-los-angeles-ca",
+     "novus-center-studio-city-ca"
     ],
     "miami": [
      "alchemized-biohealing-institute-miami-fl",
@@ -1756,6 +1782,101 @@
    }
   },
   {
+   "name": "selank",
+   "slug": "selank",
+   "group": "peptide",
+   "aliases": [
+    "N-Acetyl Selank Amidate",
+    "N-Acetyl Selank"
+   ],
+   "clinic_count": 47,
+   "city_count": 17,
+   "page_url": "https://getpept.io/peptides/selank/",
+   "clinics_by_city": {
+    "atlanta": [
+     "vital-living-healthcare-atlanta-ga",
+     "dr-nicholas-jones-atlanta-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga"
+    ],
+    "austin": [
+     "saving-face-austin-tx",
+     "victory-rejuvenate-austin-tx",
+     "p-r-life-medical-austin-tx"
+    ],
+    "baltimore": [
+     "unalome-house-severna-park-md"
+    ],
+    "chicago": [
+     "better-med-spa-wellness-chicago-il",
+     "pure-medical-spa-chicago-il",
+     "transformrx-chicago-il",
+     "liposuction-and-cosmetic-surgery-institute-oakbrook-terrace-il",
+     "defiant-health-lisle-il"
+    ],
+    "dallas": [
+     "infusalounge-integrative-functional-medicine-allen-tx",
+     "rejuvia-wellness-medical-spa-dallas-tx",
+     "core-rejuvenation-wellness-and-medspa-mansfield-tx",
+     "oasis-medical-clinic-spa-mckinney-tx",
+     "rockwall-weight-loss-rockwall-tx"
+    ],
+    "denver": [
+     "juventas-wellness-denver-co",
+     "dr-jones-dc-denver-co",
+     "gleam-medical-spa-denver-co",
+     "original-glam-denver-co"
+    ],
+    "houston": [
+     "aevum-restorative-houston-tx"
+    ],
+    "los-angeles": [
+     "biomd-balance-solutions-los-angeles-ca",
+     "novus-center-studio-city-ca"
+    ],
+    "miami": [
+     "amma-aesthetics-miami-fl"
+    ],
+    "minneapolis": [
+     "euverita-wellness-medical-weight-loss-wayzata-mn"
+    ],
+    "new-york": [
+     "skinney-medspa-nyc-new-york-ny",
+     "sue-decotiis-md-new-york-ny",
+     "michael-aziz-md-and-associates-new-york-ny",
+     "erectile-dysfunction-center-of-nyc-new-york-ny"
+    ],
+    "philadelphia": [
+     "youngermemd-conshohocken-pa",
+     "philly-iv-lounge-philadelphia-pa",
+     "philly-anti-aging-philadelphia-pa",
+     "healthgains-philadelphia-pa"
+    ],
+    "riverside": [
+     "derma-aesthetica-med-corona-ca"
+    ],
+    "san-antonio": [
+     "prime-vitality-care-san-antonio-tx",
+     "advanced-aesthetics-lopez-plastic-surgery-boerne-tx"
+    ],
+    "scottsdale": [
+     "focal-point-vitality-scottsdale-az"
+    ],
+    "st-louis": [
+     "kare-chiropractic-st-peters-mo",
+     "concierge-wellness-center-o-fallon-mo"
+    ],
+    "washington": [
+     "the-gajer-practice-vienna-va",
+     "dermestetics-vienna-va",
+     "center-for-plastic-surgery-tysons-corner-va",
+     "tavicare-functional-medicine-clinic-chevy-chase-md",
+     "eunoia-holistic-reston-va"
+    ]
+   }
+  },
+  {
    "name": "semax",
    "slug": "semax",
    "group": "peptide",
@@ -1763,8 +1884,8 @@
     "N-Acetyl Semax Amidate",
     "N-Acetyl Semax"
    ],
-   "clinic_count": 46,
-   "city_count": 16,
+   "clinic_count": 47,
+   "city_count": 17,
    "page_url": "https://getpept.io/peptides/semax/",
    "clinics_by_city": {
     "atlanta": [
@@ -1804,6 +1925,9 @@
     ],
     "houston": [
      "aevum-restorative-houston-tx"
+    ],
+    "los-angeles": [
+     "novus-center-studio-city-ca"
     ],
     "miami": [
      "amma-aesthetics-miami-fl"
@@ -1848,97 +1972,6 @@
    }
   },
   {
-   "name": "selank",
-   "slug": "selank",
-   "group": "peptide",
-   "aliases": [
-    "N-Acetyl Selank Amidate",
-    "N-Acetyl Selank"
-   ],
-   "clinic_count": 45,
-   "city_count": 16,
-   "page_url": "https://getpept.io/peptides/selank/",
-   "clinics_by_city": {
-    "atlanta": [
-     "vital-living-healthcare-atlanta-ga",
-     "dr-nicholas-jones-atlanta-ga",
-     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
-     "tidal-wave-wellness-alpharetta-ga",
-     "windward-healthcare-aesthetics-alpharetta-ga"
-    ],
-    "austin": [
-     "saving-face-austin-tx",
-     "victory-rejuvenate-austin-tx",
-     "p-r-life-medical-austin-tx"
-    ],
-    "baltimore": [
-     "unalome-house-severna-park-md"
-    ],
-    "chicago": [
-     "better-med-spa-wellness-chicago-il",
-     "pure-medical-spa-chicago-il",
-     "transformrx-chicago-il",
-     "liposuction-and-cosmetic-surgery-institute-oakbrook-terrace-il",
-     "defiant-health-lisle-il"
-    ],
-    "dallas": [
-     "infusalounge-integrative-functional-medicine-allen-tx",
-     "rejuvia-wellness-medical-spa-dallas-tx",
-     "core-rejuvenation-wellness-and-medspa-mansfield-tx",
-     "oasis-medical-clinic-spa-mckinney-tx",
-     "rockwall-weight-loss-rockwall-tx"
-    ],
-    "denver": [
-     "juventas-wellness-denver-co",
-     "dr-jones-dc-denver-co",
-     "gleam-medical-spa-denver-co",
-     "original-glam-denver-co"
-    ],
-    "houston": [
-     "aevum-restorative-houston-tx"
-    ],
-    "miami": [
-     "amma-aesthetics-miami-fl"
-    ],
-    "minneapolis": [
-     "euverita-wellness-medical-weight-loss-wayzata-mn"
-    ],
-    "new-york": [
-     "skinney-medspa-nyc-new-york-ny",
-     "sue-decotiis-md-new-york-ny",
-     "michael-aziz-md-and-associates-new-york-ny",
-     "erectile-dysfunction-center-of-nyc-new-york-ny"
-    ],
-    "philadelphia": [
-     "youngermemd-conshohocken-pa",
-     "philly-iv-lounge-philadelphia-pa",
-     "philly-anti-aging-philadelphia-pa",
-     "healthgains-philadelphia-pa"
-    ],
-    "riverside": [
-     "derma-aesthetica-med-corona-ca"
-    ],
-    "san-antonio": [
-     "prime-vitality-care-san-antonio-tx",
-     "advanced-aesthetics-lopez-plastic-surgery-boerne-tx"
-    ],
-    "scottsdale": [
-     "focal-point-vitality-scottsdale-az"
-    ],
-    "st-louis": [
-     "kare-chiropractic-st-peters-mo",
-     "concierge-wellness-center-o-fallon-mo"
-    ],
-    "washington": [
-     "the-gajer-practice-vienna-va",
-     "dermestetics-vienna-va",
-     "center-for-plastic-surgery-tysons-corner-va",
-     "tavicare-functional-medicine-clinic-chevy-chase-md",
-     "eunoia-holistic-reston-va"
-    ]
-   }
-  },
-  {
    "name": "epitalon",
    "slug": "epitalon",
    "group": "peptide",
@@ -1946,8 +1979,8 @@
     "Epithalon",
     "Epithalamin"
    ],
-   "clinic_count": 44,
-   "city_count": 18,
+   "clinic_count": 45,
+   "city_count": 19,
    "page_url": "https://getpept.io/peptides/epitalon/",
    "clinics_by_city": {
     "atlanta": [
@@ -1977,6 +2010,9 @@
      "rejuvia-wellness-medical-spa-dallas-tx",
      "rockwall-weight-loss-rockwall-tx",
      "md-specialty-group-irving-tx"
+    ],
+    "los-angeles": [
+     "california-infusion-centers-arcadia-ca"
     ],
     "miami": [
      "alchemized-biohealing-institute-miami-fl",
@@ -2041,8 +2077,8 @@
     "Thymosin β-4",
     "Thymosin β4"
    ],
-   "clinic_count": 41,
-   "city_count": 17,
+   "clinic_count": 43,
+   "city_count": 18,
    "page_url": "https://getpept.io/peptides/thymosin-beta-4/",
    "clinics_by_city": {
     "atlanta": [
@@ -2079,6 +2115,10 @@
     "denver": [
      "original-glam-denver-co",
      "r2-medical-clinic-castle-rock-co"
+    ],
+    "los-angeles": [
+     "biomd-balance-solutions-los-angeles-ca",
+     "novus-center-studio-city-ca"
     ],
     "miami": [
      "rewind-anti-aging-of-miami-miami-fl"
@@ -2216,7 +2256,7 @@
     "Delta Sleep Inducing Peptide",
     "Emideltide"
    ],
-   "clinic_count": 19,
+   "clinic_count": 22,
    "city_count": 12,
    "page_url": "https://getpept.io/peptides/dsip/",
    "clinics_by_city": {
@@ -2240,7 +2280,10 @@
      "gleam-medical-spa-denver-co"
     ],
     "los-angeles": [
-     "modmd-wellness-medspa-los-angeles-ca"
+     "modmd-wellness-medspa-los-angeles-ca",
+     "biomd-balance-solutions-los-angeles-ca",
+     "california-infusion-centers-arcadia-ca",
+     "novus-center-studio-city-ca"
     ],
     "miami": [
      "strong-health-miami-miami-fl"
@@ -2273,8 +2316,8 @@
     "Kisspeptin-10",
     "Kisspeptin 10"
    ],
-   "clinic_count": 16,
-   "city_count": 11,
+   "clinic_count": 17,
+   "city_count": 12,
    "page_url": "https://getpept.io/peptides/kisspeptin/",
    "clinics_by_city": {
     "atlanta": [
@@ -2299,6 +2342,9 @@
     "houston": [
      "aevum-restorative-houston-tx"
     ],
+    "los-angeles": [
+     "novus-center-studio-city-ca"
+    ],
     "minneapolis": [
      "infinite-youth-medical-spa-minnetonka-mn"
     ],
@@ -2322,8 +2368,8 @@
    "slug": "oxytocin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 15,
-   "city_count": 11,
+   "clinic_count": 16,
+   "city_count": 12,
    "page_url": "https://getpept.io/peptides/oxytocin/",
    "clinics_by_city": {
     "atlanta": [
@@ -2344,6 +2390,9 @@
     ],
     "detroit": [
      "a2-aesthetics-birmingham-mi"
+    ],
+    "los-angeles": [
+     "california-infusion-centers-arcadia-ca"
     ],
     "miami": [
      "dynamink-health-miami-fl"
@@ -2413,6 +2462,48 @@
    }
   },
   {
+   "name": "gonadorelin",
+   "slug": "gonadorelin",
+   "group": "peptide",
+   "aliases": [],
+   "clinic_count": 13,
+   "city_count": 9,
+   "page_url": "https://getpept.io/peptides/gonadorelin/",
+   "clinics_by_city": {
+    "baltimore": [
+     "unalome-house-severna-park-md",
+     "renew-vitality-annapolis-annapolis-md"
+    ],
+    "charlotte": [
+     "renew-vitality-charlotte-charlotte-nc"
+    ],
+    "chicago": [
+     "chicagoland-men-s-health-chicago-il",
+     "defiant-health-lisle-il",
+     "renew-vitality-chicago-chicago-il"
+    ],
+    "dallas": [
+     "hartwater-wellness-mckinney-tx"
+    ],
+    "los-angeles": [
+     "novus-center-studio-city-ca"
+    ],
+    "minneapolis": [
+     "renew-vitality-woodbury-woodbury-mn"
+    ],
+    "philadelphia": [
+     "renew-vitality-philadelphia-philadelphia-pa"
+    ],
+    "san-antonio": [
+     "prime-vitality-care-san-antonio-tx",
+     "new-wellness-san-antonio-tx"
+    ],
+    "washington": [
+     "renew-vitality-washington-washington-dc"
+    ]
+   }
+  },
+  {
    "name": "LL-37",
    "slug": "ll-37",
    "group": "peptide",
@@ -2454,45 +2545,6 @@
     "washington": [
      "dermestetics-vienna-va",
      "tavicare-functional-medicine-clinic-chevy-chase-md"
-    ]
-   }
-  },
-  {
-   "name": "gonadorelin",
-   "slug": "gonadorelin",
-   "group": "peptide",
-   "aliases": [],
-   "clinic_count": 12,
-   "city_count": 8,
-   "page_url": "https://getpept.io/peptides/gonadorelin/",
-   "clinics_by_city": {
-    "baltimore": [
-     "unalome-house-severna-park-md",
-     "renew-vitality-annapolis-annapolis-md"
-    ],
-    "charlotte": [
-     "renew-vitality-charlotte-charlotte-nc"
-    ],
-    "chicago": [
-     "chicagoland-men-s-health-chicago-il",
-     "defiant-health-lisle-il",
-     "renew-vitality-chicago-chicago-il"
-    ],
-    "dallas": [
-     "hartwater-wellness-mckinney-tx"
-    ],
-    "minneapolis": [
-     "renew-vitality-woodbury-woodbury-mn"
-    ],
-    "philadelphia": [
-     "renew-vitality-philadelphia-philadelphia-pa"
-    ],
-    "san-antonio": [
-     "prime-vitality-care-san-antonio-tx",
-     "new-wellness-san-antonio-tx"
-    ],
-    "washington": [
-     "renew-vitality-washington-washington-dc"
     ]
    }
   },
@@ -2766,7 +2818,7 @@
     "Wegovy",
     "Rybelsus"
    ],
-   "clinic_count": 180,
+   "clinic_count": 182,
    "city_count": 27,
    "page_url": "https://getpept.io/peptides/semaglutide/",
    "clinics_by_city": {
@@ -2880,7 +2932,9 @@
     "los-angeles": [
      "naya-wellness-chatsworth-ca",
      "rejuvalife-vitality-institute-los-angeles-ca",
-     "radiant-sun-medical-irvine-ca"
+     "radiant-sun-medical-irvine-ca",
+     "novus-center-studio-city-ca",
+     "ortali-wellness-los-angeles-ca"
     ],
     "miami": [
      "nexsis-biohealth-miami-fl",
@@ -3014,7 +3068,7 @@
     "Mounjaro",
     "Zepbound"
    ],
-   "clinic_count": 174,
+   "clinic_count": 176,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/tirzepatide/",
    "clinics_by_city": {
@@ -3126,7 +3180,9 @@
     "los-angeles": [
      "naya-wellness-chatsworth-ca",
      "rejuvalife-vitality-institute-los-angeles-ca",
-     "modmd-wellness-medspa-los-angeles-ca"
+     "modmd-wellness-medspa-los-angeles-ca",
+     "novus-center-studio-city-ca",
+     "ortali-wellness-los-angeles-ca"
     ],
     "miami": [
      "nexsis-biohealth-miami-fl",
