@@ -1,6 +1,6 @@
 # Check a peptide clinic by state
 
-Official state medical board, nursing board, federal NPI, 503A pharmacy, and FDA 503B verification links across 24 covered states. Across 343 audited U.S. clinics, 178 name an MD or DO and 243 of 680 named clinicians have an active license confirmed on state boards. Ranks follow getpept’s published formula (https://getpept.io/how-we-rank.md); payment plays no part. A rank is not medical advice or an endorsement. Google rating figures are shown on the linked pages with their source and are not repeated here.
+Official state medical board, nursing board, federal NPI, 503A pharmacy, and FDA 503B verification links across 25 covered states. Across 349 audited U.S. clinics, 182 name an MD or DO and 248 of 698 named clinicians have an active license confirmed on state boards. Ranks follow getpept’s published formula (https://getpept.io/how-we-rank.md); payment plays no part. A rank is not medical advice or an endorsement. Google rating figures are shown on the linked pages with their source and are not repeated here.
 
 ## National verification portals
 
@@ -14,12 +14,12 @@ Official state medical board, nursing board, federal NPI, 503A pharmacy, and FDA
 
 | State | Covered clinics | Official state board search | State directory |
 | --- | ---: | --- | --- |
-| Arizona | 5 | [Arizona Medical Board](https://www.azmd.gov/) · [Arizona State Board of Nursing license verification](https://azbn.gov/licenses-and-certifications/primary-source-verification) | [https://getpept.io/states/arizona/](https://getpept.io/states/arizona/) |
+| Arizona | 7 | [Arizona Medical Board](https://www.azmd.gov/) · [Arizona State Board of Nursing license verification](https://azbn.gov/licenses-and-certifications/primary-source-verification) | [https://getpept.io/states/arizona/](https://getpept.io/states/arizona/) |
 | California | 45 | [California DCA license search](https://search.dca.ca.gov/) | [https://getpept.io/states/california/](https://getpept.io/states/california/) |
 | Colorado | 15 | [Colorado DORA license search](https://apps2.colorado.gov/dora/licensing/Lookup/LicenseLookup.aspx) | [https://getpept.io/states/colorado/](https://getpept.io/states/colorado/) |
 | Delaware | 3 | [Delaware Division of Professional Regulation license look-up](https://delpros.delaware.gov/OH_VerifyLicense) | [https://getpept.io/states/delaware/](https://getpept.io/states/delaware/) |
 | District of Columbia | 2 | [DC Health license search](https://dohenterprise.my.site.com/ver/s/) | [https://getpept.io/states/district-of-columbia/](https://getpept.io/states/district-of-columbia/) |
-| Florida | 29 | [Florida Department of Health license search](https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders) | [https://getpept.io/states/florida/](https://getpept.io/states/florida/) |
+| Florida | 31 | [Florida Department of Health license search](https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders) | [https://getpept.io/states/florida/](https://getpept.io/states/florida/) |
 | Georgia | 9 | [Georgia Composite Medical Board license search](https://gateway.medicalboard.georgia.gov/verification/search.aspx) · [Georgia Secretary of State licensee search](https://goals.sos.ga.gov/GASOSOneStop/s/licensee-search) | [https://getpept.io/states/georgia/](https://getpept.io/states/georgia/) |
 | Illinois | 32 | [Illinois IDFPR license look-up](https://online-dfpr.micropact.com/lookup/licenselookup.aspx) | [https://getpept.io/states/illinois/](https://getpept.io/states/illinois/) |
 | Maryland | 17 | [Maryland Board of Physicians practitioner search](https://www.mbp.state.md.us/bpqapp/) · [Maryland Board of Nursing license verification](https://lookup.mbon.org/verification) | [https://getpept.io/states/maryland/](https://getpept.io/states/maryland/) |
@@ -27,6 +27,7 @@ Official state medical board, nursing board, federal NPI, 503A pharmacy, and FDA
 | Michigan | 12 | [Michigan LARA license verification](https://aca-prod.accela.com/MILARA/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO) | [https://getpept.io/states/michigan/](https://getpept.io/states/michigan/) |
 | Minnesota | 14 | [Minnesota Board of Medical Practice license search](https://mn.gov/boards/medical-practice/consumers/find-practitioner/) · [Minnesota Board of Nursing license verification](https://mn.gov/boards/nursing/verify-a-license/) | [https://getpept.io/states/minnesota/](https://getpept.io/states/minnesota/) |
 | Missouri | 9 | [Missouri Division of Professional Registration license search](https://mopro.mo.gov/license/s/license-search) · [Missouri State Board of Nursing license verification](https://pr.mo.gov/nursing-verification.asp) | [https://getpept.io/states/missouri/](https://getpept.io/states/missouri/) |
+| Nevada | 2 | [DocInfo.org physician search](https://www.docinfo.org/) · [Nursys license search](https://www.nursys.com/) | [https://getpept.io/states/nevada/](https://getpept.io/states/nevada/) |
 | New Jersey | 4 | [New Jersey Division of Consumer Affairs license verification](https://newjersey.mylicense.com/verification/) | [https://getpept.io/states/new-jersey/](https://getpept.io/states/new-jersey/) |
 | New York | 18 | [New York Office of the Professions license search](https://www.op.nysed.gov/verification-search) | [https://getpept.io/states/new-york/](https://getpept.io/states/new-york/) |
 | North Carolina | 13 | [North Carolina Medical Board licensee search](https://portal.ncmedboard.org/verification/search.aspx) · [North Carolina Board of Nursing license verification](https://portal.ncbon.com/LicenseVerification/search.aspx) | [https://getpept.io/states/north-carolina/](https://getpept.io/states/north-carolina/) |

@@ -1,7 +1,7 @@
 {
  "name": "getpept — Peptides named on U.S. clinic websites",
  "version": "2026.12.09",
- "generated_at": "2026-12-09T20:08:19+00:00",
+ "generated_at": "2026-12-09T21:21:28+00:00",
  "checked_date": "2026-12-09",
  "note": "getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See https://getpept.io/guides/research-use-vs-prescribed/.",
  "groups": {
@@ -9,8 +9,8 @@
   "glp1": "GLP-1 medications",
   "other": "Other compounds clinics name"
  },
- "clinic_count_total": 343,
- "clinic_count_with_peptides": 300,
+ "clinic_count_total": 349,
+ "clinic_count_with_peptides": 306,
  "peptides": [
   {
    "name": "BPC-157",
@@ -22,8 +22,8 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 188,
-   "city_count": 27,
+   "clinic_count": 192,
+   "city_count": 28,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
     "atlanta": [
@@ -193,7 +193,8 @@
     "orlando": [
      "aspire-rejuvenation-orlando-fl",
      "dr-kalidas-orlando-fl",
-     "choiceone-medspa-orlando-orlando-fl"
+     "choiceone-medspa-orlando-orlando-fl",
+     "you-just-better-medspa-orlando-fl"
     ],
     "palm-beach": [
      "stay-young-health-plus-wellness-institute-palm-beach-fl",
@@ -210,6 +211,10 @@
      "renew-vitality-philadelphia-philadelphia-pa",
      "care-center-of-south-jersey-cherry-hill-nj",
      "healthgains-philadelphia-pa"
+    ],
+    "phoenix": [
+     "beso-wellness-and-beauty-phoenix-az",
+     "four-peaks-primary-care-internal-medicine-phoenix-az"
     ],
     "riverside": [
      "derma-aesthetica-med-corona-ca",
@@ -254,7 +259,8 @@
     "tampa": [
      "thrivewell-tampa-fl",
      "roots-longevity-aesthetics-tampa-fl",
-     "pure-health-hormone-center-tampa-fl"
+     "pure-health-hormone-center-tampa-fl",
+     "ascend-functional-health-tampa-fl"
     ],
     "washington": [
      "the-gajer-practice-vienna-va",
@@ -277,8 +283,8 @@
    "aliases": [
     "Semorelin"
    ],
-   "clinic_count": 179,
-   "city_count": 28,
+   "clinic_count": 183,
+   "city_count": 29,
    "page_url": "https://getpept.io/peptides/sermorelin/",
    "clinics_by_city": {
     "atlanta": [
@@ -436,7 +442,8 @@
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl",
-     "choiceone-medspa-orlando-orlando-fl"
+     "choiceone-medspa-orlando-orlando-fl",
+     "you-just-better-medspa-orlando-fl"
     ],
     "palm-beach": [
      "stay-young-health-plus-wellness-institute-palm-beach-fl"
@@ -453,6 +460,10 @@
      "gameday-men-s-health-king-of-prussia-king-of-prussia-pa",
      "renew-vitality-philadelphia-philadelphia-pa",
      "healthgains-philadelphia-pa"
+    ],
+    "phoenix": [
+     "beso-wellness-and-beauty-phoenix-az",
+     "four-peaks-primary-care-internal-medicine-phoenix-az"
     ],
     "riverside": [
      "slender-me-medical-corona-ca",
@@ -501,7 +512,8 @@
     "tampa": [
      "thrivewell-tampa-fl",
      "roots-longevity-aesthetics-tampa-fl",
-     "pure-health-hormone-center-tampa-fl"
+     "pure-health-hormone-center-tampa-fl",
+     "ascend-functional-health-tampa-fl"
     ],
     "washington": [
      "the-gajer-practice-vienna-va",
@@ -523,8 +535,8 @@
    "slug": "ipamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 154,
-   "city_count": 27,
+   "clinic_count": 157,
+   "city_count": 28,
    "page_url": "https://getpept.io/peptides/ipamorelin/",
    "clinics_by_city": {
     "atlanta": [
@@ -688,6 +700,10 @@
      "renew-vitality-philadelphia-philadelphia-pa",
      "healthgains-philadelphia-pa"
     ],
+    "phoenix": [
+     "beso-wellness-and-beauty-phoenix-az",
+     "four-peaks-primary-care-internal-medicine-phoenix-az"
+    ],
     "riverside": [
      "so-cal-slim-riverside-ca"
     ],
@@ -724,7 +740,8 @@
      "concierge-wellness-center-o-fallon-mo"
     ],
     "tampa": [
-     "roots-longevity-aesthetics-tampa-fl"
+     "roots-longevity-aesthetics-tampa-fl",
+     "ascend-functional-health-tampa-fl"
     ],
     "washington": [
      "the-gajer-practice-vienna-va",
@@ -745,8 +762,8 @@
     "GHK Cu",
     "GHKCu"
    ],
-   "clinic_count": 141,
-   "city_count": 29,
+   "clinic_count": 143,
+   "city_count": 30,
    "page_url": "https://getpept.io/peptides/ghk-cu/",
    "clinics_by_city": {
     "atlanta": [
@@ -887,7 +904,8 @@
     "orlando": [
      "aspire-rejuvenation-orlando-fl",
      "dr-kalidas-orlando-fl",
-     "choiceone-medspa-orlando-orlando-fl"
+     "choiceone-medspa-orlando-orlando-fl",
+     "you-just-better-medspa-orlando-fl"
     ],
     "palm-beach": [
      "regenortho-palm-beach-fl"
@@ -897,6 +915,9 @@
      "meeting-point-health-philadelphia-pa",
      "philly-iv-lounge-philadelphia-pa",
      "healthgains-philadelphia-pa"
+    ],
+    "phoenix": [
+     "beso-wellness-and-beauty-phoenix-az"
     ],
     "portland": [
      "cosmetiq-medicine-portland-portland-or"
@@ -958,8 +979,8 @@
     "CJC 1295",
     "CJC1295"
    ],
-   "clinic_count": 139,
-   "city_count": 27,
+   "clinic_count": 142,
+   "city_count": 28,
    "page_url": "https://getpept.io/peptides/cjc-1295/",
    "clinics_by_city": {
     "atlanta": [
@@ -1109,6 +1130,10 @@
      "philly-anti-aging-philadelphia-pa",
      "healthgains-philadelphia-pa"
     ],
+    "phoenix": [
+     "beso-wellness-and-beauty-phoenix-az",
+     "four-peaks-primary-care-internal-medicine-phoenix-az"
+    ],
     "riverside": [
      "so-cal-slim-riverside-ca"
     ],
@@ -1144,7 +1169,8 @@
      "kare-chiropractic-st-peters-mo"
     ],
     "tampa": [
-     "roots-longevity-aesthetics-tampa-fl"
+     "roots-longevity-aesthetics-tampa-fl",
+     "ascend-functional-health-tampa-fl"
     ],
     "washington": [
      "the-gajer-practice-vienna-va",
@@ -1166,8 +1192,8 @@
     "PT141",
     "Bremelanotide"
    ],
-   "clinic_count": 119,
-   "city_count": 27,
+   "clinic_count": 123,
+   "city_count": 29,
    "page_url": "https://getpept.io/peptides/pt-141/",
    "clinics_by_city": {
     "atlanta": [
@@ -1277,6 +1303,9 @@
      "atlas-men-s-health-clinic-new-york-ny",
      "hrt-center-aberdeen-nj"
     ],
+    "orlando": [
+     "you-just-better-medspa-orlando-fl"
+    ],
     "palm-beach": [
      "regenortho-palm-beach-fl"
     ],
@@ -1290,6 +1319,10 @@
      "gameday-men-s-health-king-of-prussia-king-of-prussia-pa",
      "renew-vitality-philadelphia-philadelphia-pa",
      "healthgains-philadelphia-pa"
+    ],
+    "phoenix": [
+     "beso-wellness-and-beauty-phoenix-az",
+     "four-peaks-primary-care-internal-medicine-phoenix-az"
     ],
     "riverside": [
      "peak-performance-yucaipa-yucaipa-ca",
@@ -1331,7 +1364,8 @@
     ],
     "tampa": [
      "roots-longevity-aesthetics-tampa-fl",
-     "pure-health-hormone-center-tampa-fl"
+     "pure-health-hormone-center-tampa-fl",
+     "ascend-functional-health-tampa-fl"
     ],
     "washington": [
      "the-gajer-practice-vienna-va",
@@ -1350,8 +1384,8 @@
    "slug": "tesamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 110,
-   "city_count": 24,
+   "clinic_count": 112,
+   "city_count": 25,
    "page_url": "https://getpept.io/peptides/tesamorelin/",
    "clinics_by_city": {
     "atlanta": [
@@ -1468,7 +1502,8 @@
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl",
-     "choiceone-medspa-orlando-orlando-fl"
+     "choiceone-medspa-orlando-orlando-fl",
+     "you-just-better-medspa-orlando-fl"
     ],
     "palm-beach": [
      "stay-young-health-plus-wellness-institute-palm-beach-fl",
@@ -1480,6 +1515,9 @@
      "meeting-point-health-philadelphia-pa",
      "vitality-rejuvenation-cherry-hill-nj",
      "philly-anti-aging-philadelphia-pa"
+    ],
+    "phoenix": [
+     "beso-wellness-and-beauty-phoenix-az"
     ],
     "riverside": [
      "derma-aesthetica-med-corona-ca",
@@ -1522,8 +1560,8 @@
     "TB 500",
     "TB500"
    ],
-   "clinic_count": 108,
-   "city_count": 25,
+   "clinic_count": 111,
+   "city_count": 26,
    "page_url": "https://getpept.io/peptides/tb-500/",
    "clinics_by_city": {
     "atlanta": [
@@ -1639,7 +1677,8 @@
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl",
-     "choiceone-medspa-orlando-orlando-fl"
+     "choiceone-medspa-orlando-orlando-fl",
+     "you-just-better-medspa-orlando-fl"
     ],
     "palm-beach": [
      "regenortho-palm-beach-fl"
@@ -1651,6 +1690,9 @@
      "dr-charlie-seltzer-lifestyle-medicine-philadelphia-pa",
      "renew-integrative-health-newark-de",
      "philly-anti-aging-philadelphia-pa"
+    ],
+    "phoenix": [
+     "four-peaks-primary-care-internal-medicine-phoenix-az"
     ],
     "riverside": [
      "derma-aesthetica-med-corona-ca",
@@ -1676,7 +1718,8 @@
     ],
     "tampa": [
      "roots-longevity-aesthetics-tampa-fl",
-     "pure-health-hormone-center-tampa-fl"
+     "pure-health-hormone-center-tampa-fl",
+     "ascend-functional-health-tampa-fl"
     ],
     "washington": [
      "dermestetics-vienna-va",
@@ -1837,8 +1880,8 @@
     "AOD 9604",
     "AOD9604"
    ],
-   "clinic_count": 61,
-   "city_count": 22,
+   "clinic_count": 62,
+   "city_count": 23,
    "page_url": "https://getpept.io/peptides/aod-9604/",
    "clinics_by_city": {
     "atlanta": [
@@ -1922,6 +1965,9 @@
      "philly-anti-aging-philadelphia-pa",
      "healthgains-philadelphia-pa"
     ],
+    "phoenix": [
+     "beso-wellness-and-beauty-phoenix-az"
+    ],
     "riverside": [
      "gardenia-aesthetics-wellness-rancho-cucamonga-ca"
     ],
@@ -1959,8 +2005,8 @@
     "Thymosin α1",
     "Thymalfasin"
    ],
-   "clinic_count": 58,
-   "city_count": 23,
+   "clinic_count": 59,
+   "city_count": 24,
    "page_url": "https://getpept.io/peptides/thymosin-alpha-1/",
    "clinics_by_city": {
     "atlanta": [
@@ -2043,6 +2089,9 @@
      "philly-anti-aging-philadelphia-pa",
      "healthgains-philadelphia-pa"
     ],
+    "phoenix": [
+     "beso-wellness-and-beauty-phoenix-az"
+    ],
     "riverside": [
      "derma-aesthetica-med-corona-ca",
      "so-cal-slim-riverside-ca"
@@ -2077,8 +2126,8 @@
     "Epithalon",
     "Epithalamin"
    ],
-   "clinic_count": 55,
-   "city_count": 22,
+   "clinic_count": 57,
+   "city_count": 24,
    "page_url": "https://getpept.io/peptides/epitalon/",
    "clinics_by_city": {
     "atlanta": [
@@ -2154,6 +2203,9 @@
      "philly-iv-lounge-philadelphia-pa",
      "philly-anti-aging-philadelphia-pa"
     ],
+    "phoenix": [
+     "beso-wellness-and-beauty-phoenix-az"
+    ],
     "riverside": [
      "derma-aesthetica-med-corona-ca",
      "bff-health-temecula-temecula-ca"
@@ -2173,6 +2225,9 @@
     "st-louis": [
      "concierge-wellness-center-o-fallon-mo"
     ],
+    "tampa": [
+     "ascend-functional-health-tampa-fl"
+    ],
     "washington": [
      "the-gajer-practice-vienna-va",
      "dermestetics-vienna-va",
@@ -2190,8 +2245,8 @@
     "N-Acetyl Selank Amidate",
     "N-Acetyl Selank"
    ],
-   "clinic_count": 55,
-   "city_count": 20,
+   "clinic_count": 57,
+   "city_count": 22,
    "page_url": "https://getpept.io/peptides/selank/",
    "clinics_by_city": {
     "atlanta": [
@@ -2265,6 +2320,9 @@
      "philly-anti-aging-philadelphia-pa",
      "healthgains-philadelphia-pa"
     ],
+    "phoenix": [
+     "beso-wellness-and-beauty-phoenix-az"
+    ],
     "riverside": [
      "derma-aesthetica-med-corona-ca"
     ],
@@ -2281,6 +2339,9 @@
     "st-louis": [
      "kare-chiropractic-st-peters-mo",
      "concierge-wellness-center-o-fallon-mo"
+    ],
+    "tampa": [
+     "ascend-functional-health-tampa-fl"
     ],
     "washington": [
      "the-gajer-practice-vienna-va",
@@ -2299,8 +2360,8 @@
     "N-Acetyl Semax Amidate",
     "N-Acetyl Semax"
    ],
-   "clinic_count": 54,
-   "city_count": 19,
+   "clinic_count": 56,
+   "city_count": 21,
    "page_url": "https://getpept.io/peptides/semax/",
    "clinics_by_city": {
     "atlanta": [
@@ -2377,6 +2438,9 @@
      "philly-anti-aging-philadelphia-pa",
      "healthgains-philadelphia-pa"
     ],
+    "phoenix": [
+     "beso-wellness-and-beauty-phoenix-az"
+    ],
     "san-antonio": [
      "prime-vitality-care-san-antonio-tx",
      "advanced-aesthetics-lopez-plastic-surgery-boerne-tx"
@@ -2387,6 +2451,9 @@
     "st-louis": [
      "kare-chiropractic-st-peters-mo",
      "concierge-wellness-center-o-fallon-mo"
+    ],
+    "tampa": [
+     "ascend-functional-health-tampa-fl"
     ],
     "washington": [
      "the-gajer-practice-vienna-va",
@@ -2406,8 +2473,8 @@
     "Thymosin β-4",
     "Thymosin β4"
    ],
-   "clinic_count": 48,
-   "city_count": 19,
+   "clinic_count": 50,
+   "city_count": 21,
    "page_url": "https://getpept.io/peptides/thymosin-beta-4/",
    "clinics_by_city": {
     "atlanta": [
@@ -2475,6 +2542,9 @@
      "philly-anti-aging-philadelphia-pa",
      "healthgains-philadelphia-pa"
     ],
+    "phoenix": [
+     "four-peaks-primary-care-internal-medicine-phoenix-az"
+    ],
     "salt-lake-city": [
      "altitude-med-spa-salt-lake-city-ut"
     ],
@@ -2491,6 +2561,9 @@
     "seattle": [
      "2nd-nature-seattle-wa"
     ],
+    "tampa": [
+     "ascend-functional-health-tampa-fl"
+    ],
     "washington": [
      "the-gajer-practice-vienna-va",
      "dermestetics-vienna-va",
@@ -2503,7 +2576,7 @@
    "slug": "kpv",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 46,
+   "clinic_count": 47,
    "city_count": 22,
    "page_url": "https://getpept.io/peptides/kpv/",
    "clinics_by_city": {
@@ -2570,7 +2643,8 @@
      "prefusion-health-new-york-ny"
     ],
     "orlando": [
-     "dr-kalidas-orlando-fl"
+     "dr-kalidas-orlando-fl",
+     "you-just-better-medspa-orlando-fl"
     ],
     "palm-beach": [
      "regenortho-palm-beach-fl"
@@ -2608,8 +2682,8 @@
     "Delta Sleep Inducing Peptide",
     "Emideltide"
    ],
-   "clinic_count": 24,
-   "city_count": 12,
+   "clinic_count": 25,
+   "city_count": 13,
    "page_url": "https://getpept.io/peptides/dsip/",
    "clinics_by_city": {
     "atlanta": [
@@ -2650,6 +2724,9 @@
     "philadelphia": [
      "philly-anti-aging-philadelphia-pa"
     ],
+    "phoenix": [
+     "beso-wellness-and-beauty-phoenix-az"
+    ],
     "san-antonio": [
      "advanced-aesthetics-lopez-plastic-surgery-boerne-tx"
     ],
@@ -2670,8 +2747,8 @@
     "Kisspeptin-10",
     "Kisspeptin 10"
    ],
-   "clinic_count": 23,
-   "city_count": 15,
+   "clinic_count": 24,
+   "city_count": 16,
    "page_url": "https://getpept.io/peptides/kisspeptin/",
    "clinics_by_city": {
     "atlanta": [
@@ -2715,6 +2792,9 @@
      "skinney-medspa-nyc-new-york-ny",
      "sue-decotiis-md-new-york-ny"
     ],
+    "phoenix": [
+     "beso-wellness-and-beauty-phoenix-az"
+    ],
     "riverside": [
      "derma-aesthetica-med-corona-ca"
     ],
@@ -2734,8 +2814,8 @@
    "slug": "oxytocin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 22,
-   "city_count": 16,
+   "clinic_count": 24,
+   "city_count": 17,
    "page_url": "https://getpept.io/peptides/oxytocin/",
    "clinics_by_city": {
     "atlanta": [
@@ -2772,7 +2852,11 @@
      "shaw-chiropractic-medical-center-hendersonville-tn"
     ],
     "orlando": [
-     "dr-kalidas-orlando-fl"
+     "dr-kalidas-orlando-fl",
+     "you-just-better-medspa-orlando-fl"
+    ],
+    "phoenix": [
+     "beso-wellness-and-beauty-phoenix-az"
     ],
     "san-antonio": [
      "crown-health-wellness-san-antonio-tx"
@@ -2839,6 +2923,55 @@
    }
   },
   {
+   "name": "LL-37",
+   "slug": "ll-37",
+   "group": "peptide",
+   "aliases": [
+    "LL 37",
+    "LL37"
+   ],
+   "clinic_count": 15,
+   "city_count": 10,
+   "page_url": "https://getpept.io/peptides/ll-37/",
+   "clinics_by_city": {
+    "atlanta": [
+     "vital-living-healthcare-atlanta-ga",
+     "dr-nicholas-jones-atlanta-ga",
+     "tidal-wave-wellness-alpharetta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga"
+    ],
+    "chicago": [
+     "defiant-health-lisle-il"
+    ],
+    "dallas": [
+     "hush-medspa-frisco-tx",
+     "rockwall-weight-loss-rockwall-tx"
+    ],
+    "new-york": [
+     "sue-decotiis-md-new-york-ny"
+    ],
+    "palm-beach": [
+     "regenortho-palm-beach-fl"
+    ],
+    "philadelphia": [
+     "philly-anti-aging-philadelphia-pa"
+    ],
+    "san-antonio": [
+     "prime-vitality-care-san-antonio-tx"
+    ],
+    "st-louis": [
+     "concierge-wellness-center-o-fallon-mo"
+    ],
+    "tampa": [
+     "ascend-functional-health-tampa-fl"
+    ],
+    "washington": [
+     "dermestetics-vienna-va",
+     "tavicare-functional-medicine-clinic-chevy-chase-md"
+    ]
+   }
+  },
+  {
    "name": "SS-31",
    "slug": "ss-31",
    "group": "peptide",
@@ -2885,52 +3018,6 @@
     ],
     "washington": [
      "center-for-plastic-surgery-tysons-corner-va"
-    ]
-   }
-  },
-  {
-   "name": "LL-37",
-   "slug": "ll-37",
-   "group": "peptide",
-   "aliases": [
-    "LL 37",
-    "LL37"
-   ],
-   "clinic_count": 14,
-   "city_count": 9,
-   "page_url": "https://getpept.io/peptides/ll-37/",
-   "clinics_by_city": {
-    "atlanta": [
-     "vital-living-healthcare-atlanta-ga",
-     "dr-nicholas-jones-atlanta-ga",
-     "tidal-wave-wellness-alpharetta-ga",
-     "windward-healthcare-aesthetics-alpharetta-ga"
-    ],
-    "chicago": [
-     "defiant-health-lisle-il"
-    ],
-    "dallas": [
-     "hush-medspa-frisco-tx",
-     "rockwall-weight-loss-rockwall-tx"
-    ],
-    "new-york": [
-     "sue-decotiis-md-new-york-ny"
-    ],
-    "palm-beach": [
-     "regenortho-palm-beach-fl"
-    ],
-    "philadelphia": [
-     "philly-anti-aging-philadelphia-pa"
-    ],
-    "san-antonio": [
-     "prime-vitality-care-san-antonio-tx"
-    ],
-    "st-louis": [
-     "concierge-wellness-center-o-fallon-mo"
-    ],
-    "washington": [
-     "dermestetics-vienna-va",
-     "tavicare-functional-medicine-clinic-chevy-chase-md"
     ]
    }
   },
@@ -3063,6 +3150,26 @@
    }
   },
   {
+   "name": "thymalin",
+   "slug": "thymalin",
+   "group": "peptide",
+   "aliases": [],
+   "clinic_count": 3,
+   "city_count": 3,
+   "page_url": "https://getpept.io/peptides/thymalin/",
+   "clinics_by_city": {
+    "chicago": [
+     "defiant-health-lisle-il"
+    ],
+    "phoenix": [
+     "beso-wellness-and-beauty-phoenix-az"
+    ],
+    "washington": [
+     "tavicare-functional-medicine-clinic-chevy-chase-md"
+    ]
+   }
+  },
+  {
    "name": "vasoactive intestinal peptide",
    "slug": "vasoactive-intestinal-peptide",
    "group": "peptide",
@@ -3141,23 +3248,6 @@
    }
   },
   {
-   "name": "thymalin",
-   "slug": "thymalin",
-   "group": "peptide",
-   "aliases": [],
-   "clinic_count": 2,
-   "city_count": 2,
-   "page_url": null,
-   "clinics_by_city": {
-    "chicago": [
-     "defiant-health-lisle-il"
-    ],
-    "washington": [
-     "tavicare-functional-medicine-clinic-chevy-chase-md"
-    ]
-   }
-  },
-  {
    "name": "follistatin",
    "slug": "follistatin",
    "group": "peptide",
@@ -3213,8 +3303,8 @@
     "Wegovy",
     "Rybelsus"
    ],
-   "clinic_count": 221,
-   "city_count": 29,
+   "clinic_count": 227,
+   "city_count": 31,
    "page_url": "https://getpept.io/peptides/semaglutide/",
    "clinics_by_city": {
     "atlanta": [
@@ -3338,6 +3428,10 @@
      "ivitality-md-houston-tx",
      "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx"
     ],
+    "las-vegas": [
+     "healor-primary-care-las-vegas-nv",
+     "juvemd-las-vegas-nv"
+    ],
     "los-angeles": [
      "naya-wellness-chatsworth-ca",
      "rejuvalife-vitality-institute-los-angeles-ca",
@@ -3400,7 +3494,8 @@
     ],
     "orlando": [
      "dr-kalidas-orlando-fl",
-     "choiceone-medspa-orlando-orlando-fl"
+     "choiceone-medspa-orlando-orlando-fl",
+     "you-just-better-medspa-orlando-fl"
     ],
     "palm-beach": [
      "tringali-vibrant-health-palm-beach-fl",
@@ -3420,6 +3515,10 @@
      "gameday-men-s-health-king-of-prussia-king-of-prussia-pa",
      "optimal-weight-loss-wilmington-de",
      "care-center-of-south-jersey-cherry-hill-nj"
+    ],
+    "phoenix": [
+     "beso-wellness-and-beauty-phoenix-az",
+     "four-peaks-primary-care-internal-medicine-phoenix-az"
     ],
     "riverside": [
      "slender-me-medical-corona-ca",
@@ -3480,7 +3579,8 @@
     "tampa": [
      "thrivewell-tampa-fl",
      "roots-longevity-aesthetics-tampa-fl",
-     "pure-health-hormone-center-tampa-fl"
+     "pure-health-hormone-center-tampa-fl",
+     "ascend-functional-health-tampa-fl"
     ],
     "washington": [
      "dermestetics-vienna-va",
@@ -3506,8 +3606,8 @@
     "Mounjaro",
     "Zepbound"
    ],
-   "clinic_count": 213,
-   "city_count": 29,
+   "clinic_count": 219,
+   "city_count": 31,
    "page_url": "https://getpept.io/peptides/tirzepatide/",
    "clinics_by_city": {
     "atlanta": [
@@ -3628,6 +3728,10 @@
      "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx",
      "ricardo-m-bonnor-md-facs-houston-tx"
     ],
+    "las-vegas": [
+     "healor-primary-care-las-vegas-nv",
+     "juvemd-las-vegas-nv"
+    ],
     "los-angeles": [
      "naya-wellness-chatsworth-ca",
      "rejuvalife-vitality-institute-los-angeles-ca",
@@ -3689,7 +3793,8 @@
      "prefusion-health-new-york-ny"
     ],
     "orlando": [
-     "choiceone-medspa-orlando-orlando-fl"
+     "choiceone-medspa-orlando-orlando-fl",
+     "you-just-better-medspa-orlando-fl"
     ],
     "palm-beach": [
      "tringali-vibrant-health-palm-beach-fl",
@@ -3707,6 +3812,10 @@
      "vitality-rejuvenation-cherry-hill-nj",
      "philly-anti-aging-philadelphia-pa",
      "gameday-men-s-health-king-of-prussia-king-of-prussia-pa"
+    ],
+    "phoenix": [
+     "beso-wellness-and-beauty-phoenix-az",
+     "four-peaks-primary-care-internal-medicine-phoenix-az"
     ],
     "riverside": [
      "slender-me-medical-corona-ca",
@@ -3764,7 +3873,8 @@
     "tampa": [
      "thrivewell-tampa-fl",
      "roots-longevity-aesthetics-tampa-fl",
-     "pure-health-hormone-center-tampa-fl"
+     "pure-health-hormone-center-tampa-fl",
+     "ascend-functional-health-tampa-fl"
     ],
     "washington": [
      "the-gajer-practice-vienna-va",
