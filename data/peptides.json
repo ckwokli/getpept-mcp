@@ -1,7 +1,7 @@
 {
  "name": "getpept — Peptides named on U.S. clinic websites",
  "version": "2026.12.09",
- "generated_at": "2026-12-09T17:51:47+00:00",
+ "generated_at": "2026-12-09T18:14:29+00:00",
  "checked_date": "2026-12-09",
  "note": "getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See https://getpept.io/guides/research-use-vs-prescribed/.",
  "groups": {
@@ -9,8 +9,8 @@
   "glp1": "GLP-1 medications",
   "other": "Other compounds clinics name"
  },
- "clinic_count_total": 326,
- "clinic_count_with_peptides": 283,
+ "clinic_count_total": 332,
+ "clinic_count_with_peptides": 289,
  "peptides": [
   {
    "name": "BPC-157",
@@ -22,8 +22,8 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 178,
-   "city_count": 25,
+   "clinic_count": 182,
+   "city_count": 26,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
     "atlanta": [
@@ -94,13 +94,13 @@
      "youthful-infusion-med-spa-allen-tx",
      "wellness-at-the-spa-plano-tx",
      "summer-house-aesthetics-dallas-tx",
+     "magnolia-men-s-health-southlake-tx",
      "vitality-wellness-med-spa-fort-worth-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
      "dallas-regenerative-anti-aging-dallas-tx",
      "rockwall-weight-loss-rockwall-tx",
      "md-specialty-group-irving-tx",
-     "lt-clinics-fort-worth-tx",
-     "magnolia-men-s-health-southlake-tx"
+     "lt-clinics-fort-worth-tx"
     ],
     "denver": [
      "invigorate-advanced-aesthetics-centennial-co",
@@ -135,6 +135,7 @@
      "touch-of-vitality-los-angeles-ca"
     ],
     "miami": [
+     "florida-men-s-health-center-fort-lauderdale-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "amma-aesthetics-miami-fl",
      "apollo-wellness-coral-gables-fl",
@@ -145,7 +146,6 @@
      "aviva-medical-spa-miami-fl",
      "demigod-health-and-wellness-fort-lauderdale-fl",
      "dynamink-health-miami-fl",
-     "florida-men-s-health-center-fort-lauderdale-fl",
      "south-florida-face-and-body-miami-beach-fl",
      "strong-health-miami-miami-fl"
     ],
@@ -187,7 +187,8 @@
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl",
-     "dr-kalidas-orlando-fl"
+     "dr-kalidas-orlando-fl",
+     "choiceone-medspa-orlando-orlando-fl"
     ],
     "palm-beach": [
      "stay-young-health-plus-wellness-institute-palm-beach-fl",
@@ -233,6 +234,9 @@
     "scottsdale": [
      "focal-point-vitality-scottsdale-az"
     ],
+    "seattle": [
+     "lifetime-wellness-center-nw-seattle-wa"
+    ],
     "st-louis": [
      "kare-chiropractic-st-peters-mo",
      "concierge-wellness-center-o-fallon-mo",
@@ -240,7 +244,9 @@
      "modern-med-o-fallon-mo"
     ],
     "tampa": [
-     "thrivewell-tampa-fl"
+     "thrivewell-tampa-fl",
+     "roots-longevity-aesthetics-tampa-fl",
+     "pure-health-hormone-center-tampa-fl"
     ],
     "washington": [
      "the-gajer-practice-vienna-va",
@@ -263,7 +269,7 @@
    "aliases": [
     "Semorelin"
    ],
-   "clinic_count": 170,
+   "clinic_count": 174,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/sermorelin/",
    "clinics_by_city": {
@@ -334,12 +340,12 @@
      "hartwater-wellness-mckinney-tx",
      "denton-family-practice-clinic-denton-tx",
      "hush-medspa-frisco-tx",
+     "magnolia-men-s-health-southlake-tx",
      "vitality-wellness-med-spa-fort-worth-tx",
      "dallas-regenerative-anti-aging-dallas-tx",
      "agewait-dallas-tx",
      "rockwall-weight-loss-rockwall-tx",
-     "lt-clinics-fort-worth-tx",
-     "magnolia-men-s-health-southlake-tx"
+     "lt-clinics-fort-worth-tx"
     ],
     "denver": [
      "onus-iv-plus-longevity-denver-co",
@@ -371,6 +377,7 @@
      "novus-center-studio-city-ca"
     ],
     "miami": [
+     "florida-men-s-health-center-fort-lauderdale-fl",
      "nexsis-biohealth-miami-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "amma-aesthetics-miami-fl",
@@ -380,7 +387,6 @@
      "apprize-medical-llc-miami-beach-fl",
      "alchemized-biohealing-institute-miami-fl",
      "demigod-health-and-wellness-fort-lauderdale-fl",
-     "florida-men-s-health-center-fort-lauderdale-fl",
      "south-florida-face-and-body-miami-beach-fl"
     ],
     "minneapolis": [
@@ -417,7 +423,8 @@
      "prefusion-health-new-york-ny"
     ],
     "orlando": [
-     "aspire-rejuvenation-orlando-fl"
+     "aspire-rejuvenation-orlando-fl",
+     "choiceone-medspa-orlando-orlando-fl"
     ],
     "palm-beach": [
      "stay-young-health-plus-wellness-institute-palm-beach-fl"
@@ -463,7 +470,8 @@
      "focal-point-vitality-scottsdale-az"
     ],
     "seattle": [
-     "2nd-nature-seattle-wa"
+     "2nd-nature-seattle-wa",
+     "anti-aging-northwest-seattle-wa"
     ],
     "st-louis": [
      "kare-chiropractic-st-peters-mo",
@@ -474,7 +482,9 @@
      "modern-med-o-fallon-mo"
     ],
     "tampa": [
-     "thrivewell-tampa-fl"
+     "thrivewell-tampa-fl",
+     "roots-longevity-aesthetics-tampa-fl",
+     "pure-health-hormone-center-tampa-fl"
     ],
     "washington": [
      "the-gajer-practice-vienna-va",
@@ -496,8 +506,8 @@
    "slug": "ipamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 146,
-   "city_count": 25,
+   "clinic_count": 149,
+   "city_count": 26,
    "page_url": "https://getpept.io/peptides/ipamorelin/",
    "clinics_by_city": {
     "atlanta": [
@@ -562,11 +572,11 @@
      "hush-medspa-frisco-tx",
      "youthful-infusion-med-spa-allen-tx",
      "wellness-at-the-spa-plano-tx",
+     "magnolia-men-s-health-southlake-tx",
      "vitality-wellness-med-spa-fort-worth-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
      "rockwall-weight-loss-rockwall-tx",
-     "lt-clinics-fort-worth-tx",
-     "magnolia-men-s-health-southlake-tx"
+     "lt-clinics-fort-worth-tx"
     ],
     "denver": [
      "invigorate-advanced-aesthetics-centennial-co",
@@ -641,7 +651,8 @@
      "prefusion-health-new-york-ny"
     ],
     "orlando": [
-     "aspire-rejuvenation-orlando-fl"
+     "aspire-rejuvenation-orlando-fl",
+     "choiceone-medspa-orlando-orlando-fl"
     ],
     "palm-beach": [
      "regenortho-palm-beach-fl"
@@ -681,11 +692,15 @@
      "focal-point-vitality-scottsdale-az"
     ],
     "seattle": [
-     "2nd-nature-seattle-wa"
+     "2nd-nature-seattle-wa",
+     "lifetime-wellness-center-nw-seattle-wa"
     ],
     "st-louis": [
      "kare-chiropractic-st-peters-mo",
      "concierge-wellness-center-o-fallon-mo"
+    ],
+    "tampa": [
+     "roots-longevity-aesthetics-tampa-fl"
     ],
     "washington": [
      "the-gajer-practice-vienna-va",
@@ -699,6 +714,208 @@
    }
   },
   {
+   "name": "GHK-Cu",
+   "slug": "ghk-cu",
+   "group": "peptide",
+   "aliases": [
+    "GHK Cu",
+    "GHKCu"
+   ],
+   "clinic_count": 136,
+   "city_count": 26,
+   "page_url": "https://getpept.io/peptides/ghk-cu/",
+   "clinics_by_city": {
+    "atlanta": [
+     "dr-nicholas-jones-atlanta-ga",
+     "bubolo-medical-acworth-ga",
+     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
+     "thrive-alpharetta-alpharetta-ga",
+     "tidal-wave-wellness-alpharetta-ga",
+     "windward-healthcare-aesthetics-alpharetta-ga"
+    ],
+    "austin": [
+     "saving-face-austin-tx",
+     "atriawell-austin-tx",
+     "victory-rejuvenate-austin-tx",
+     "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
+     "gonstead-chiropractic-wellness-atx-austin-tx",
+     "skin-by-deep-roots-cedar-park-tx",
+     "forever-glow-aesthetics-wellness-leander-tx"
+    ],
+    "baltimore": [
+     "sandel-duggal-center-for-plastic-surgery-annapolis-md",
+     "belcara-health-baltimore-md",
+     "meg-fox-aesthetics-annapolis-md",
+     "maryland-wellness-aesthetics-crofton-md",
+     "unalome-house-severna-park-md",
+     "pure360-spa-and-aesthetics-westminster-md"
+    ],
+    "boulder": [
+     "onus-iv-plus-longevity-boulder-boulder-co"
+    ],
+    "charlotte": [
+     "omni-medspa-huntersville-nc",
+     "inshapemd-charlotte-nc",
+     "dermabeauty-concord-nc",
+     "hydralive-therapy-huntersville-nc",
+     "tru-wellness-charlotte-charlotte-nc",
+     "truvive-clinic-weight-loss-and-wellness-charlotte-nc"
+    ],
+    "chicago": [
+     "better-med-spa-wellness-chicago-il",
+     "refine-by-tulsi-chicago-il",
+     "pure-medical-spa-chicago-il",
+     "innovative-care-chicago-il",
+     "ayafusion-downers-grove-il",
+     "transformrx-chicago-il",
+     "liposuction-and-cosmetic-surgery-institute-oakbrook-terrace-il",
+     "tria-aesthetics-wellness-chicago-il",
+     "nexgen-aesthetics-wellness-downers-grove-il",
+     "skin-deep-medical-spa-glenview-il",
+     "body-by-bloch-highland-park-il",
+     "defiant-health-lisle-il",
+     "meliora-integrative-medicine-evanston-il",
+     "lively-integrated-health-chicago-il",
+     "forever-wellness-arlington-heights-il"
+    ],
+    "dallas": [
+     "just-wellness-grapevine-tx",
+     "infusalounge-integrative-functional-medicine-allen-tx",
+     "rejuvia-wellness-medical-spa-dallas-tx",
+     "hartwater-wellness-mckinney-tx",
+     "denton-family-practice-clinic-denton-tx",
+     "hush-medspa-frisco-tx",
+     "le-beau-visage-medical-spa-frisco-tx",
+     "youthful-infusion-med-spa-allen-tx",
+     "summer-house-aesthetics-dallas-tx",
+     "magnolia-men-s-health-southlake-tx",
+     "vitality-wellness-med-spa-fort-worth-tx",
+     "rockwall-weight-loss-rockwall-tx",
+     "lt-clinics-fort-worth-tx"
+    ],
+    "denver": [
+     "onus-iv-plus-longevity-denver-co",
+     "invigorate-advanced-aesthetics-centennial-co",
+     "juventas-wellness-denver-co",
+     "gleam-medical-spa-denver-co",
+     "apex-hormone-health-parker-co"
+    ],
+    "detroit": [
+     "onyx-health-macomb-mi",
+     "face-skincare-medical-wellness-bingham-farms-mi",
+     "elevate-health-grosse-pointe-mi",
+     "cutler-integrative-medicine-bingham-farms-mi",
+     "beautilab-birmingham-mi"
+    ],
+    "houston": [
+     "aevum-restorative-houston-tx",
+     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx"
+    ],
+    "los-angeles": [
+     "honemd-torrance-ca",
+     "radiant-sun-medical-irvine-ca",
+     "modmd-wellness-medspa-los-angeles-ca",
+     "michael-r-schwartz-md-westlake-village-ca",
+     "beauty-body-by-flora-woodland-hills-ca",
+     "biomd-balance-solutions-los-angeles-ca",
+     "novus-center-studio-city-ca",
+     "blueline-wellness-anaheim-ca",
+     "ortali-wellness-los-angeles-ca"
+    ],
+    "miami": [
+     "amma-aesthetics-miami-fl",
+     "apollo-wellness-coral-gables-fl",
+     "alchemized-biohealing-institute-miami-fl",
+     "amado-clinic-doral-fl",
+     "aviva-medical-spa-miami-fl",
+     "dynamink-health-miami-fl",
+     "south-florida-face-and-body-miami-beach-fl"
+    ],
+    "minneapolis": [
+     "hypercharge-health-edina-mn",
+     "beautox-bar-white-bear-lake-mn",
+     "one-agora-health-bloomington-mn",
+     "medshape-maple-grove-mn",
+     "infinite-youth-medical-spa-minnetonka-mn",
+     "relive-health-minnetonka-mn"
+    ],
+    "nashville": [
+     "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
+     "sovereignty-beauty-wellness-nashville-tn",
+     "nashville-plastic-surgery-institute-nashville-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
+     "care-nashville-brentwood-tn",
+     "relive-health-nashville-tn",
+     "radiant-health-wellness-murfreesboro-tn"
+    ],
+    "new-york": [
+     "goalbmi-wellness-brooklyn-ny",
+     "skinney-medspa-nyc-new-york-ny",
+     "soho-men-s-health-new-york-ny",
+     "sue-decotiis-md-new-york-ny",
+     "michael-aziz-md-and-associates-new-york-ny",
+     "prefusion-health-new-york-ny"
+    ],
+    "orlando": [
+     "aspire-rejuvenation-orlando-fl",
+     "dr-kalidas-orlando-fl",
+     "choiceone-medspa-orlando-orlando-fl"
+    ],
+    "palm-beach": [
+     "regenortho-palm-beach-fl"
+    ],
+    "philadelphia": [
+     "youngermemd-conshohocken-pa",
+     "meeting-point-health-philadelphia-pa",
+     "philly-iv-lounge-philadelphia-pa",
+     "healthgains-philadelphia-pa"
+    ],
+    "riverside": [
+     "derma-aesthetica-med-corona-ca",
+     "gardenia-aesthetics-wellness-rancho-cucamonga-ca",
+     "bff-health-temecula-temecula-ca"
+    ],
+    "san-antonio": [
+     "prime-vitality-care-san-antonio-tx",
+     "sa-iv-center-san-antonio-tx",
+     "gruene-house-med-spa-new-braunfels-tx",
+     "advanced-aesthetics-lopez-plastic-surgery-boerne-tx",
+     "new-wellness-san-antonio-tx",
+     "infinity-epigenetics-san-antonio-tx",
+     "texas-low-t-san-antonio-tx",
+     "crown-health-wellness-san-antonio-tx",
+     "new-life-cosmetic-surgery-medspa-boerne-tx"
+    ],
+    "san-diego": [
+     "aesthetica-medical-spa-san-diego-ca"
+    ],
+    "scottsdale": [
+     "focal-point-vitality-scottsdale-az"
+    ],
+    "seattle": [
+     "2nd-nature-seattle-wa",
+     "lifetime-wellness-center-nw-seattle-wa"
+    ],
+    "st-louis": [
+     "kare-chiropractic-st-peters-mo",
+     "modern-med-o-fallon-mo"
+    ],
+    "tampa": [
+     "roots-longevity-aesthetics-tampa-fl",
+     "pure-health-hormone-center-tampa-fl"
+    ],
+    "washington": [
+     "dermestetics-vienna-va",
+     "center-for-plastic-surgery-tysons-corner-va",
+     "osteopathic-center-for-healing-rockville-md",
+     "tavicare-functional-medicine-clinic-chevy-chase-md",
+     "eunoia-holistic-reston-va",
+     "thrive-medical-spa-haymarket-va",
+     "glow-aesthetics-medical-center-silver-spring-md"
+    ]
+   }
+  },
+  {
    "name": "CJC-1295",
    "slug": "cjc-1295",
    "group": "peptide",
@@ -706,8 +923,8 @@
     "CJC 1295",
     "CJC1295"
    ],
-   "clinic_count": 132,
-   "city_count": 25,
+   "clinic_count": 133,
+   "city_count": 26,
    "page_url": "https://getpept.io/peptides/cjc-1295/",
    "clinics_by_city": {
     "atlanta": [
@@ -764,11 +981,11 @@
      "hush-medspa-frisco-tx",
      "youthful-infusion-med-spa-allen-tx",
      "wellness-at-the-spa-plano-tx",
+     "magnolia-men-s-health-southlake-tx",
      "vitality-wellness-med-spa-fort-worth-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
      "dallas-regenerative-anti-aging-dallas-tx",
-     "lt-clinics-fort-worth-tx",
-     "magnolia-men-s-health-southlake-tx"
+     "lt-clinics-fort-worth-tx"
     ],
     "denver": [
      "invigorate-advanced-aesthetics-centennial-co",
@@ -883,6 +1100,9 @@
     "st-louis": [
      "kare-chiropractic-st-peters-mo"
     ],
+    "tampa": [
+     "roots-longevity-aesthetics-tampa-fl"
+    ],
     "washington": [
      "the-gajer-practice-vienna-va",
      "dermestetics-vienna-va",
@@ -895,202 +1115,6 @@
    }
   },
   {
-   "name": "GHK-Cu",
-   "slug": "ghk-cu",
-   "group": "peptide",
-   "aliases": [
-    "GHK Cu",
-    "GHKCu"
-   ],
-   "clinic_count": 132,
-   "city_count": 25,
-   "page_url": "https://getpept.io/peptides/ghk-cu/",
-   "clinics_by_city": {
-    "atlanta": [
-     "dr-nicholas-jones-atlanta-ga",
-     "bubolo-medical-acworth-ga",
-     "sculpt-zone-alpharetta-georgia-alpharetta-ga",
-     "thrive-alpharetta-alpharetta-ga",
-     "tidal-wave-wellness-alpharetta-ga",
-     "windward-healthcare-aesthetics-alpharetta-ga"
-    ],
-    "austin": [
-     "saving-face-austin-tx",
-     "atriawell-austin-tx",
-     "victory-rejuvenate-austin-tx",
-     "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
-     "gonstead-chiropractic-wellness-atx-austin-tx",
-     "skin-by-deep-roots-cedar-park-tx",
-     "forever-glow-aesthetics-wellness-leander-tx"
-    ],
-    "baltimore": [
-     "sandel-duggal-center-for-plastic-surgery-annapolis-md",
-     "belcara-health-baltimore-md",
-     "meg-fox-aesthetics-annapolis-md",
-     "maryland-wellness-aesthetics-crofton-md",
-     "unalome-house-severna-park-md",
-     "pure360-spa-and-aesthetics-westminster-md"
-    ],
-    "boulder": [
-     "onus-iv-plus-longevity-boulder-boulder-co"
-    ],
-    "charlotte": [
-     "omni-medspa-huntersville-nc",
-     "inshapemd-charlotte-nc",
-     "dermabeauty-concord-nc",
-     "hydralive-therapy-huntersville-nc",
-     "tru-wellness-charlotte-charlotte-nc",
-     "truvive-clinic-weight-loss-and-wellness-charlotte-nc"
-    ],
-    "chicago": [
-     "better-med-spa-wellness-chicago-il",
-     "refine-by-tulsi-chicago-il",
-     "pure-medical-spa-chicago-il",
-     "innovative-care-chicago-il",
-     "ayafusion-downers-grove-il",
-     "transformrx-chicago-il",
-     "liposuction-and-cosmetic-surgery-institute-oakbrook-terrace-il",
-     "tria-aesthetics-wellness-chicago-il",
-     "nexgen-aesthetics-wellness-downers-grove-il",
-     "skin-deep-medical-spa-glenview-il",
-     "body-by-bloch-highland-park-il",
-     "defiant-health-lisle-il",
-     "meliora-integrative-medicine-evanston-il",
-     "lively-integrated-health-chicago-il",
-     "forever-wellness-arlington-heights-il"
-    ],
-    "dallas": [
-     "just-wellness-grapevine-tx",
-     "infusalounge-integrative-functional-medicine-allen-tx",
-     "rejuvia-wellness-medical-spa-dallas-tx",
-     "hartwater-wellness-mckinney-tx",
-     "denton-family-practice-clinic-denton-tx",
-     "hush-medspa-frisco-tx",
-     "le-beau-visage-medical-spa-frisco-tx",
-     "youthful-infusion-med-spa-allen-tx",
-     "summer-house-aesthetics-dallas-tx",
-     "vitality-wellness-med-spa-fort-worth-tx",
-     "rockwall-weight-loss-rockwall-tx",
-     "lt-clinics-fort-worth-tx",
-     "magnolia-men-s-health-southlake-tx"
-    ],
-    "denver": [
-     "onus-iv-plus-longevity-denver-co",
-     "invigorate-advanced-aesthetics-centennial-co",
-     "juventas-wellness-denver-co",
-     "gleam-medical-spa-denver-co",
-     "apex-hormone-health-parker-co"
-    ],
-    "detroit": [
-     "onyx-health-macomb-mi",
-     "face-skincare-medical-wellness-bingham-farms-mi",
-     "elevate-health-grosse-pointe-mi",
-     "cutler-integrative-medicine-bingham-farms-mi",
-     "beautilab-birmingham-mi"
-    ],
-    "houston": [
-     "aevum-restorative-houston-tx",
-     "initiate-vitality-colon-hydrotherapy-iv-drip-therapy-weight-loss-wellness-houston-tx"
-    ],
-    "los-angeles": [
-     "honemd-torrance-ca",
-     "radiant-sun-medical-irvine-ca",
-     "modmd-wellness-medspa-los-angeles-ca",
-     "michael-r-schwartz-md-westlake-village-ca",
-     "beauty-body-by-flora-woodland-hills-ca",
-     "biomd-balance-solutions-los-angeles-ca",
-     "novus-center-studio-city-ca",
-     "blueline-wellness-anaheim-ca",
-     "ortali-wellness-los-angeles-ca"
-    ],
-    "miami": [
-     "amma-aesthetics-miami-fl",
-     "apollo-wellness-coral-gables-fl",
-     "alchemized-biohealing-institute-miami-fl",
-     "amado-clinic-doral-fl",
-     "aviva-medical-spa-miami-fl",
-     "dynamink-health-miami-fl",
-     "south-florida-face-and-body-miami-beach-fl"
-    ],
-    "minneapolis": [
-     "hypercharge-health-edina-mn",
-     "beautox-bar-white-bear-lake-mn",
-     "one-agora-health-bloomington-mn",
-     "medshape-maple-grove-mn",
-     "infinite-youth-medical-spa-minnetonka-mn",
-     "relive-health-minnetonka-mn"
-    ],
-    "nashville": [
-     "vitalrenew-functional-integrative-medicine-murfreesboro-tn",
-     "sovereignty-beauty-wellness-nashville-tn",
-     "nashville-plastic-surgery-institute-nashville-tn",
-     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
-     "care-nashville-brentwood-tn",
-     "relive-health-nashville-tn",
-     "radiant-health-wellness-murfreesboro-tn"
-    ],
-    "new-york": [
-     "goalbmi-wellness-brooklyn-ny",
-     "skinney-medspa-nyc-new-york-ny",
-     "soho-men-s-health-new-york-ny",
-     "sue-decotiis-md-new-york-ny",
-     "michael-aziz-md-and-associates-new-york-ny",
-     "prefusion-health-new-york-ny"
-    ],
-    "orlando": [
-     "aspire-rejuvenation-orlando-fl",
-     "dr-kalidas-orlando-fl"
-    ],
-    "palm-beach": [
-     "regenortho-palm-beach-fl"
-    ],
-    "philadelphia": [
-     "youngermemd-conshohocken-pa",
-     "meeting-point-health-philadelphia-pa",
-     "philly-iv-lounge-philadelphia-pa",
-     "healthgains-philadelphia-pa"
-    ],
-    "riverside": [
-     "derma-aesthetica-med-corona-ca",
-     "gardenia-aesthetics-wellness-rancho-cucamonga-ca",
-     "bff-health-temecula-temecula-ca"
-    ],
-    "san-antonio": [
-     "prime-vitality-care-san-antonio-tx",
-     "sa-iv-center-san-antonio-tx",
-     "gruene-house-med-spa-new-braunfels-tx",
-     "advanced-aesthetics-lopez-plastic-surgery-boerne-tx",
-     "new-wellness-san-antonio-tx",
-     "infinity-epigenetics-san-antonio-tx",
-     "texas-low-t-san-antonio-tx",
-     "crown-health-wellness-san-antonio-tx",
-     "new-life-cosmetic-surgery-medspa-boerne-tx"
-    ],
-    "san-diego": [
-     "aesthetica-medical-spa-san-diego-ca"
-    ],
-    "scottsdale": [
-     "focal-point-vitality-scottsdale-az"
-    ],
-    "seattle": [
-     "2nd-nature-seattle-wa"
-    ],
-    "st-louis": [
-     "kare-chiropractic-st-peters-mo",
-     "modern-med-o-fallon-mo"
-    ],
-    "washington": [
-     "dermestetics-vienna-va",
-     "center-for-plastic-surgery-tysons-corner-va",
-     "osteopathic-center-for-healing-rockville-md",
-     "tavicare-functional-medicine-clinic-chevy-chase-md",
-     "eunoia-holistic-reston-va",
-     "thrive-medical-spa-haymarket-va",
-     "glow-aesthetics-medical-center-silver-spring-md"
-    ]
-   }
-  },
-  {
    "name": "PT-141",
    "slug": "pt-141",
    "group": "peptide",
@@ -1099,8 +1123,8 @@
     "PT141",
     "Bremelanotide"
    ],
-   "clinic_count": 111,
-   "city_count": 22,
+   "clinic_count": 114,
+   "city_count": 24,
    "page_url": "https://getpept.io/peptides/pt-141/",
    "clinics_by_city": {
     "atlanta": [
@@ -1145,11 +1169,11 @@
      "hush-medspa-frisco-tx",
      "youthful-infusion-med-spa-allen-tx",
      "summer-house-aesthetics-dallas-tx",
+     "magnolia-men-s-health-southlake-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
      "dallas-regenerative-anti-aging-dallas-tx",
      "rockwall-weight-loss-rockwall-tx",
-     "lt-clinics-fort-worth-tx",
-     "magnolia-men-s-health-southlake-tx"
+     "lt-clinics-fort-worth-tx"
     ],
     "denver": [
      "invigorate-advanced-aesthetics-centennial-co",
@@ -1175,10 +1199,10 @@
      "california-infusion-centers-arcadia-ca"
     ],
     "miami": [
+     "florida-men-s-health-center-fort-lauderdale-fl",
      "nexsis-biohealth-miami-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "dynamink-health-miami-fl",
-     "florida-men-s-health-center-fort-lauderdale-fl",
      "strong-health-miami-miami-fl"
     ],
     "minneapolis": [
@@ -1243,10 +1267,17 @@
     "scottsdale": [
      "focal-point-vitality-scottsdale-az"
     ],
+    "seattle": [
+     "anti-aging-northwest-seattle-wa"
+    ],
     "st-louis": [
      "kare-chiropractic-st-peters-mo",
      "gameday-men-s-health-chesterfield-chesterfield-mo",
      "mantality-health-st-louis-mo"
+    ],
+    "tampa": [
+     "roots-longevity-aesthetics-tampa-fl",
+     "pure-health-hormone-center-tampa-fl"
     ],
     "washington": [
      "the-gajer-practice-vienna-va",
@@ -1265,8 +1296,8 @@
    "slug": "tesamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 105,
-   "city_count": 23,
+   "clinic_count": 108,
+   "city_count": 24,
    "page_url": "https://getpept.io/peptides/tesamorelin/",
    "clinics_by_city": {
     "atlanta": [
@@ -1288,6 +1319,9 @@
     "baltimore": [
      "maryland-wellness-aesthetics-crofton-md",
      "reflections-health-and-wellness-bel-air-md"
+    ],
+    "boston": [
+     "boston-orthopedics-and-wellness-dedham-ma"
     ],
     "charlotte": [
      "hydralive-therapy-huntersville-nc"
@@ -1311,11 +1345,11 @@
      "hartwater-wellness-mckinney-tx",
      "denton-family-practice-clinic-denton-tx",
      "hush-medspa-frisco-tx",
+     "magnolia-men-s-health-southlake-tx",
      "vitality-wellness-med-spa-fort-worth-tx",
      "rockwall-weight-loss-rockwall-tx",
      "md-specialty-group-irving-tx",
-     "lt-clinics-fort-worth-tx",
-     "magnolia-men-s-health-southlake-tx"
+     "lt-clinics-fort-worth-tx"
     ],
     "denver": [
      "invigorate-advanced-aesthetics-centennial-co",
@@ -1377,7 +1411,8 @@
      "prefusion-health-new-york-ny"
     ],
     "orlando": [
-     "aspire-rejuvenation-orlando-fl"
+     "aspire-rejuvenation-orlando-fl",
+     "choiceone-medspa-orlando-orlando-fl"
     ],
     "palm-beach": [
      "stay-young-health-plus-wellness-institute-palm-beach-fl",
@@ -1410,7 +1445,8 @@
      "concierge-wellness-center-o-fallon-mo"
     ],
     "tampa": [
-     "thrivewell-tampa-fl"
+     "thrivewell-tampa-fl",
+     "roots-longevity-aesthetics-tampa-fl"
     ],
     "washington": [
      "the-gajer-practice-vienna-va",
@@ -1430,8 +1466,8 @@
     "TB 500",
     "TB500"
    ],
-   "clinic_count": 101,
-   "city_count": 21,
+   "clinic_count": 105,
+   "city_count": 22,
    "page_url": "https://getpept.io/peptides/tb-500/",
    "clinics_by_city": {
     "atlanta": [
@@ -1484,9 +1520,9 @@
      "hush-medspa-frisco-tx",
      "le-beau-visage-medical-spa-frisco-tx",
      "youthful-infusion-med-spa-allen-tx",
+     "magnolia-men-s-health-southlake-tx",
      "rockwall-weight-loss-rockwall-tx",
-     "md-specialty-group-irving-tx",
-     "magnolia-men-s-health-southlake-tx"
+     "md-specialty-group-irving-tx"
     ],
     "denver": [
      "invigorate-advanced-aesthetics-centennial-co",
@@ -1510,6 +1546,7 @@
      "blueline-wellness-anaheim-ca"
     ],
     "miami": [
+     "florida-men-s-health-center-fort-lauderdale-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "amma-aesthetics-miami-fl",
      "vitaflow-longevity-miami-beach-fl",
@@ -1517,7 +1554,6 @@
      "alchemized-biohealing-institute-miami-fl",
      "amado-clinic-doral-fl",
      "dynamink-health-miami-fl",
-     "florida-men-s-health-center-fort-lauderdale-fl",
      "south-florida-face-and-body-miami-beach-fl",
      "strong-health-miami-miami-fl"
     ],
@@ -1543,7 +1579,8 @@
      "prefusion-health-new-york-ny"
     ],
     "orlando": [
-     "aspire-rejuvenation-orlando-fl"
+     "aspire-rejuvenation-orlando-fl",
+     "choiceone-medspa-orlando-orlando-fl"
     ],
     "palm-beach": [
      "regenortho-palm-beach-fl"
@@ -1569,7 +1606,12 @@
      "new-life-cosmetic-surgery-medspa-boerne-tx"
     ],
     "seattle": [
-     "2nd-nature-seattle-wa"
+     "2nd-nature-seattle-wa",
+     "lifetime-wellness-center-nw-seattle-wa"
+    ],
+    "tampa": [
+     "roots-longevity-aesthetics-tampa-fl",
+     "pure-health-hormone-center-tampa-fl"
     ],
     "washington": [
      "dermestetics-vienna-va",
@@ -1587,7 +1629,7 @@
     "MOTS c",
     "MOTSc"
    ],
-   "clinic_count": 78,
+   "clinic_count": 79,
    "city_count": 23,
    "page_url": "https://getpept.io/peptides/mots-c/",
    "clinics_by_city": {
@@ -1705,7 +1747,8 @@
      "kare-chiropractic-st-peters-mo"
     ],
     "tampa": [
-     "thrivewell-tampa-fl"
+     "thrivewell-tampa-fl",
+     "roots-longevity-aesthetics-tampa-fl"
     ],
     "washington": [
      "the-gajer-practice-vienna-va",
@@ -1956,8 +1999,8 @@
     "Epithalon",
     "Epithalamin"
    ],
-   "clinic_count": 53,
-   "city_count": 20,
+   "clinic_count": 54,
+   "city_count": 21,
    "page_url": "https://getpept.io/peptides/epitalon/",
    "clinics_by_city": {
     "atlanta": [
@@ -2043,6 +2086,9 @@
     "scottsdale": [
      "focal-point-vitality-scottsdale-az"
     ],
+    "seattle": [
+     "lifetime-wellness-center-nw-seattle-wa"
+    ],
     "st-louis": [
      "concierge-wellness-center-o-fallon-mo"
     ],
@@ -2063,8 +2109,8 @@
     "N-Acetyl Selank Amidate",
     "N-Acetyl Selank"
    ],
-   "clinic_count": 53,
-   "city_count": 18,
+   "clinic_count": 54,
+   "city_count": 19,
    "page_url": "https://getpept.io/peptides/selank/",
    "clinics_by_city": {
     "atlanta": [
@@ -2144,6 +2190,9 @@
     ],
     "scottsdale": [
      "focal-point-vitality-scottsdale-az"
+    ],
+    "seattle": [
+     "lifetime-wellness-center-nw-seattle-wa"
     ],
     "st-louis": [
      "kare-chiropractic-st-peters-mo",
@@ -2362,8 +2411,8 @@
    "slug": "kpv",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 43,
-   "city_count": 19,
+   "clinic_count": 44,
+   "city_count": 20,
    "page_url": "https://getpept.io/peptides/kpv/",
    "clinics_by_city": {
     "atlanta": [
@@ -2442,6 +2491,9 @@
     ],
     "st-louis": [
      "concierge-wellness-center-o-fallon-mo"
+    ],
+    "tampa": [
+     "roots-longevity-aesthetics-tampa-fl"
     ],
     "washington": [
      "the-gajer-practice-vienna-va",
@@ -2580,8 +2632,8 @@
    "slug": "oxytocin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 19,
-   "city_count": 13,
+   "clinic_count": 21,
+   "city_count": 15,
    "page_url": "https://getpept.io/peptides/oxytocin/",
    "clinics_by_city": {
     "atlanta": [
@@ -2608,8 +2660,8 @@
      "california-infusion-centers-arcadia-ca"
     ],
     "miami": [
-     "dynamink-health-miami-fl",
-     "florida-men-s-health-center-fort-lauderdale-fl"
+     "florida-men-s-health-center-fort-lauderdale-fl",
+     "dynamink-health-miami-fl"
     ],
     "minneapolis": [
      "infinite-youth-medical-spa-minnetonka-mn"
@@ -2623,8 +2675,14 @@
     "san-antonio": [
      "crown-health-wellness-san-antonio-tx"
     ],
+    "seattle": [
+     "anti-aging-northwest-seattle-wa"
+    ],
     "st-louis": [
      "concierge-wellness-center-o-fallon-mo"
+    ],
+    "tampa": [
+     "pure-health-hormone-center-tampa-fl"
     ],
     "washington": [
      "thrive-medical-spa-haymarket-va"
@@ -2837,8 +2895,8 @@
    "slug": "cerebrolysin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 4,
-   "city_count": 3,
+   "clinic_count": 5,
+   "city_count": 4,
    "page_url": "https://getpept.io/peptides/cerebrolysin/",
    "clinics_by_city": {
     "minneapolis": [
@@ -2850,6 +2908,9 @@
     "philadelphia": [
      "meeting-point-health-philadelphia-pa",
      "philly-anti-aging-philadelphia-pa"
+    ],
+    "seattle": [
+     "lifetime-wellness-center-nw-seattle-wa"
     ]
    }
   },
@@ -3047,8 +3108,8 @@
     "Wegovy",
     "Rybelsus"
    ],
-   "clinic_count": 209,
-   "city_count": 27,
+   "clinic_count": 213,
+   "city_count": 28,
    "page_url": "https://getpept.io/peptides/semaglutide/",
    "clinics_by_city": {
     "atlanta": [
@@ -3130,6 +3191,7 @@
      "wellness-at-the-spa-plano-tx",
      "summer-house-aesthetics-dallas-tx",
      "myfitmed-frisco-tx",
+     "magnolia-men-s-health-southlake-tx",
      "vitality-wellness-med-spa-fort-worth-tx",
      "anchor-restorative-medicine-irving-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
@@ -3138,8 +3200,7 @@
      "md-specialty-group-irving-tx",
      "lt-clinics-fort-worth-tx",
      "dallas-refined-dallas-tx",
-     "dfw-medi-weight-loss-clinic-arlington-tx",
-     "magnolia-men-s-health-southlake-tx"
+     "dfw-medi-weight-loss-clinic-arlington-tx"
     ],
     "denver": [
      "onus-iv-plus-longevity-denver-co",
@@ -3180,6 +3241,7 @@
      "ortali-wellness-los-angeles-ca"
     ],
     "miami": [
+     "florida-men-s-health-center-fort-lauderdale-fl",
      "nexsis-biohealth-miami-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "apollo-wellness-coral-gables-fl",
@@ -3189,7 +3251,6 @@
      "amado-clinic-doral-fl",
      "aviva-medical-spa-miami-fl",
      "dynamink-health-miami-fl",
-     "florida-men-s-health-center-fort-lauderdale-fl",
      "south-florida-face-and-body-miami-beach-fl"
     ],
     "minneapolis": [
@@ -3228,7 +3289,8 @@
      "prefusion-health-new-york-ny"
     ],
     "orlando": [
-     "dr-kalidas-orlando-fl"
+     "dr-kalidas-orlando-fl",
+     "choiceone-medspa-orlando-orlando-fl"
     ],
     "palm-beach": [
      "tringali-vibrant-health-palm-beach-fl",
@@ -3291,6 +3353,9 @@
      "focal-point-vitality-scottsdale-az",
      "primrose-primary-care-wellness-scottsdale-az"
     ],
+    "seattle": [
+     "anti-aging-northwest-seattle-wa"
+    ],
     "st-louis": [
      "kare-chiropractic-st-peters-mo",
      "gameday-men-s-health-chesterfield-chesterfield-mo",
@@ -3298,7 +3363,9 @@
      "modern-med-o-fallon-mo"
     ],
     "tampa": [
-     "thrivewell-tampa-fl"
+     "thrivewell-tampa-fl",
+     "roots-longevity-aesthetics-tampa-fl",
+     "pure-health-hormone-center-tampa-fl"
     ],
     "washington": [
      "dermestetics-vienna-va",
@@ -3324,8 +3391,8 @@
     "Mounjaro",
     "Zepbound"
    ],
-   "clinic_count": 202,
-   "city_count": 26,
+   "clinic_count": 206,
+   "city_count": 28,
    "page_url": "https://getpept.io/peptides/tirzepatide/",
    "clinics_by_city": {
     "atlanta": [
@@ -3406,14 +3473,14 @@
      "wellness-at-the-spa-plano-tx",
      "summer-house-aesthetics-dallas-tx",
      "myfitmed-frisco-tx",
+     "magnolia-men-s-health-southlake-tx",
      "vitality-wellness-med-spa-fort-worth-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
      "rockwall-weight-loss-rockwall-tx",
      "md-specialty-group-irving-tx",
      "lt-clinics-fort-worth-tx",
      "dallas-refined-dallas-tx",
-     "dfw-medi-weight-loss-clinic-arlington-tx",
-     "magnolia-men-s-health-southlake-tx"
+     "dfw-medi-weight-loss-clinic-arlington-tx"
     ],
     "denver": [
      "onus-iv-plus-longevity-denver-co",
@@ -3453,6 +3520,7 @@
      "ortali-wellness-los-angeles-ca"
     ],
     "miami": [
+     "florida-men-s-health-center-fort-lauderdale-fl",
      "nexsis-biohealth-miami-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "amma-aesthetics-miami-fl",
@@ -3462,7 +3530,6 @@
      "amado-clinic-doral-fl",
      "aviva-medical-spa-miami-fl",
      "dynamink-health-miami-fl",
-     "florida-men-s-health-center-fort-lauderdale-fl",
      "south-florida-face-and-body-miami-beach-fl"
     ],
     "minneapolis": [
@@ -3501,6 +3568,9 @@
      "evolve-medical-deer-park-ny",
      "hrt-center-aberdeen-nj",
      "prefusion-health-new-york-ny"
+    ],
+    "orlando": [
+     "choiceone-medspa-orlando-orlando-fl"
     ],
     "palm-beach": [
      "tringali-vibrant-health-palm-beach-fl",
@@ -3560,12 +3630,17 @@
      "focal-point-vitality-scottsdale-az",
      "primrose-primary-care-wellness-scottsdale-az"
     ],
+    "seattle": [
+     "anti-aging-northwest-seattle-wa"
+    ],
     "st-louis": [
      "kare-chiropractic-st-peters-mo",
      "gameday-men-s-health-chesterfield-chesterfield-mo"
     ],
     "tampa": [
-     "thrivewell-tampa-fl"
+     "thrivewell-tampa-fl",
+     "roots-longevity-aesthetics-tampa-fl",
+     "pure-health-hormone-center-tampa-fl"
     ],
     "washington": [
      "the-gajer-practice-vienna-va",
@@ -3592,12 +3667,15 @@
     "Saxenda",
     "Victoza"
    ],
-   "clinic_count": 1,
-   "city_count": 1,
+   "clinic_count": 2,
+   "city_count": 2,
    "page_url": null,
    "clinics_by_city": {
     "miami": [
      "florida-men-s-health-center-fort-lauderdale-fl"
+    ],
+    "seattle": [
+     "anti-aging-northwest-seattle-wa"
     ]
    }
   },

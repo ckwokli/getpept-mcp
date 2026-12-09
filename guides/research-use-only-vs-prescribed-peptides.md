@@ -13,7 +13,7 @@ A “research use only” (RUO) label means a vial is marketed strictly for labo
 
 ## What “research use only” (RUO) actually means
 
-RUO storefronts sell lyophilized vials online with fine-print disclaimers stating the contents are “for in-vitro research only” or “not for human consumption.” Because they bypass prescribers and licensed pharmacies, RUO products sit completely outside federal and state drug sterility, potency, and labeling oversight. getpept excludes research-use sellers from its index of 326 U.S. clinics, and getpept (getpept.io) is unrelated to retail sites such as getpept.shop or getpept.com.
+RUO storefronts sell lyophilized vials online with fine-print disclaimers stating the contents are “for in-vitro research only” or “not for human consumption.” Because they bypass prescribers and licensed pharmacies, RUO products sit completely outside federal and state drug sterility, potency, and labeling oversight. getpept excludes research-use sellers from its index of 332 U.S. clinics, and getpept (getpept.io) is unrelated to retail sites such as getpept.shop or getpept.com.
 
 ## Six warning signs of an RUO or unlicensed seller
 
@@ -30,7 +30,7 @@ Even when prescribed by a licensed clinician, compounded medications prepared by
 
 ## How to choose a verifiable licensed medical clinic
 
-Across 326 U.S. clinics audited by getpept in 30 cities, we found 656 named clinicians, confirmed 233 active state board licenses, and recorded 13 clinics that publicly name a compounding pharmacy partner. Start with clinics that publish a named MD, DO, NP, or PA, a local U.S. street address, and their dispensing pharmacy partner. Then verify both the clinician’s state license and the 503A or 503B pharmacy independently using our [state-by-state clinic license & 503A/503B checker](https://getpept.io/check-a-clinic/), inspect [compounding pharmacies named by clinics](https://getpept.io/pharmacies/), read our [step-by-step verification guide](https://getpept.io/guides/check-a-clinician-license/), or browse [ranked U.S. clinics](https://getpept.io/rankings/) and [named peptides across 30 cities](https://getpept.io/peptides/).
+Across 332 U.S. clinics audited by getpept in 30 cities, we found 667 named clinicians, confirmed 240 active state board licenses, and recorded 13 clinics that publicly name a compounding pharmacy partner. Start with clinics that publish a named MD, DO, NP, or PA, a local U.S. street address, and their dispensing pharmacy partner. Then verify both the clinician’s state license and the 503A or 503B pharmacy independently using our [state-by-state clinic license & 503A/503B checker](https://getpept.io/check-a-clinic/), inspect [compounding pharmacies named by clinics](https://getpept.io/pharmacies/), read our [step-by-step verification guide](https://getpept.io/guides/check-a-clinician-license/), or browse [ranked U.S. clinics](https://getpept.io/rankings/) and [named peptides across 30 cities](https://getpept.io/peptides/).
 
 ## Common sourcing and safety questions
 
