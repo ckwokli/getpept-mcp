@@ -1,7 +1,7 @@
 {
  "name": "getpept — Peptides named on U.S. clinic websites",
  "version": "2026.12.09",
- "generated_at": "2026-12-09T07:53:44+00:00",
+ "generated_at": "2026-12-09T08:47:25+00:00",
  "checked_date": "2026-12-09",
  "note": "getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See https://getpept.io/guides/research-use-vs-prescribed/.",
  "groups": {
@@ -9,8 +9,8 @@
   "glp1": "GLP-1 medications",
   "other": "Other compounds clinics name"
  },
- "clinic_count_total": 293,
- "clinic_count_with_peptides": 256,
+ "clinic_count_total": 296,
+ "clinic_count_with_peptides": 258,
  "peptides": [
   {
    "name": "BPC-157",
@@ -2888,7 +2888,7 @@
     "Wegovy",
     "Rybelsus"
    ],
-   "clinic_count": 188,
+   "clinic_count": 190,
    "city_count": 27,
    "page_url": "https://getpept.io/peptides/semaglutide/",
    "clinics_by_city": {
@@ -2904,11 +2904,13 @@
     "austin": [
      "atriawell-austin-tx",
      "blur-med-spa-austin-tx",
+     "360-md-austin-tx",
      "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
      "gonstead-chiropractic-wellness-atx-austin-tx",
      "p-r-life-medical-austin-tx",
      "regenhealth-wellness-austin-tx",
-     "skin-by-deep-roots-cedar-park-tx"
+     "skin-by-deep-roots-cedar-park-tx",
+     "vessel-longevity-cedar-park-tx"
     ],
     "baltimore": [
      "chesapeake-express-iv-wellness-and-aesthetics-annapolis-md",
@@ -3144,7 +3146,7 @@
     "Mounjaro",
     "Zepbound"
    ],
-   "clinic_count": 183,
+   "clinic_count": 184,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/tirzepatide/",
    "clinics_by_city": {
@@ -3161,6 +3163,7 @@
     "austin": [
      "atriawell-austin-tx",
      "blur-med-spa-austin-tx",
+     "360-md-austin-tx",
      "austin-plastic-surgery-institute-skin-care-clinic-austin-tx",
      "gonstead-chiropractic-wellness-atx-austin-tx",
      "p-r-life-medical-austin-tx",
