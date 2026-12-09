@@ -1,7 +1,7 @@
 {
  "name": "getpept — Peptides named on U.S. clinic websites",
  "version": "2026.12.09",
- "generated_at": "2026-12-09T15:49:54+00:00",
+ "generated_at": "2026-12-09T17:07:02+00:00",
  "checked_date": "2026-12-09",
  "note": "getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See https://getpept.io/guides/research-use-vs-prescribed/.",
  "groups": {
@@ -9,8 +9,8 @@
   "glp1": "GLP-1 medications",
   "other": "Other compounds clinics name"
  },
- "clinic_count_total": 316,
- "clinic_count_with_peptides": 275,
+ "clinic_count_total": 321,
+ "clinic_count_with_peptides": 278,
  "peptides": [
   {
    "name": "BPC-157",
@@ -22,7 +22,7 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 171,
+   "clinic_count": 174,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
@@ -88,9 +88,12 @@
      "hartwater-wellness-mckinney-tx",
      "core-rejuvenation-wellness-and-medspa-mansfield-tx",
      "denton-family-practice-clinic-denton-tx",
+     "hush-medspa-frisco-tx",
      "le-beau-visage-medical-spa-frisco-tx",
      "youthful-infusion-med-spa-allen-tx",
      "wellness-at-the-spa-plano-tx",
+     "summer-house-aesthetics-dallas-tx",
+     "vitality-wellness-med-spa-fort-worth-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
      "dallas-regenerative-anti-aging-dallas-tx",
      "rockwall-weight-loss-rockwall-tx",
@@ -256,7 +259,7 @@
    "aliases": [
     "Semorelin"
    ],
-   "clinic_count": 163,
+   "clinic_count": 165,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/sermorelin/",
    "clinics_by_city": {
@@ -325,6 +328,8 @@
      "rejuvia-wellness-medical-spa-dallas-tx",
      "hartwater-wellness-mckinney-tx",
      "denton-family-practice-clinic-denton-tx",
+     "hush-medspa-frisco-tx",
+     "vitality-wellness-med-spa-fort-worth-tx",
      "dallas-regenerative-anti-aging-dallas-tx",
      "agewait-dallas-tx",
      "rockwall-weight-loss-rockwall-tx",
@@ -482,7 +487,7 @@
    "slug": "ipamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 140,
+   "clinic_count": 142,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/ipamorelin/",
    "clinics_by_city": {
@@ -544,8 +549,10 @@
      "hartwater-wellness-mckinney-tx",
      "core-rejuvenation-wellness-and-medspa-mansfield-tx",
      "denton-family-practice-clinic-denton-tx",
+     "hush-medspa-frisco-tx",
      "youthful-infusion-med-spa-allen-tx",
      "wellness-at-the-spa-plano-tx",
+     "vitality-wellness-med-spa-fort-worth-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
      "rockwall-weight-loss-rockwall-tx",
      "lt-clinics-fort-worth-tx"
@@ -686,7 +693,7 @@
     "CJC 1295",
     "CJC1295"
    ],
-   "clinic_count": 126,
+   "clinic_count": 128,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/cjc-1295/",
    "clinics_by_city": {
@@ -740,8 +747,10 @@
      "hartwater-wellness-mckinney-tx",
      "core-rejuvenation-wellness-and-medspa-mansfield-tx",
      "denton-family-practice-clinic-denton-tx",
+     "hush-medspa-frisco-tx",
      "youthful-infusion-med-spa-allen-tx",
      "wellness-at-the-spa-plano-tx",
+     "vitality-wellness-med-spa-fort-worth-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
      "dallas-regenerative-anti-aging-dallas-tx",
      "lt-clinics-fort-worth-tx"
@@ -876,7 +885,7 @@
     "GHK Cu",
     "GHKCu"
    ],
-   "clinic_count": 125,
+   "clinic_count": 128,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/ghk-cu/",
    "clinics_by_city": {
@@ -938,8 +947,11 @@
      "rejuvia-wellness-medical-spa-dallas-tx",
      "hartwater-wellness-mckinney-tx",
      "denton-family-practice-clinic-denton-tx",
+     "hush-medspa-frisco-tx",
      "le-beau-visage-medical-spa-frisco-tx",
      "youthful-infusion-med-spa-allen-tx",
+     "summer-house-aesthetics-dallas-tx",
+     "vitality-wellness-med-spa-fort-worth-tx",
      "rockwall-weight-loss-rockwall-tx",
      "lt-clinics-fort-worth-tx"
     ],
@@ -1066,7 +1078,7 @@
     "PT141",
     "Bremelanotide"
    ],
-   "clinic_count": 106,
+   "clinic_count": 108,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/pt-141/",
    "clinics_by_city": {
@@ -1108,7 +1120,9 @@
     "dallas": [
      "infusalounge-integrative-functional-medicine-allen-tx",
      "rejuvia-wellness-medical-spa-dallas-tx",
+     "hush-medspa-frisco-tx",
      "youthful-infusion-med-spa-allen-tx",
+     "summer-house-aesthetics-dallas-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
      "dallas-regenerative-anti-aging-dallas-tx",
      "rockwall-weight-loss-rockwall-tx",
@@ -1225,7 +1239,7 @@
    "slug": "tesamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 100,
+   "clinic_count": 102,
    "city_count": 23,
    "page_url": "https://getpept.io/peptides/tesamorelin/",
    "clinics_by_city": {
@@ -1270,6 +1284,8 @@
      "rejuvia-wellness-medical-spa-dallas-tx",
      "hartwater-wellness-mckinney-tx",
      "denton-family-practice-clinic-denton-tx",
+     "hush-medspa-frisco-tx",
+     "vitality-wellness-med-spa-fort-worth-tx",
      "rockwall-weight-loss-rockwall-tx",
      "md-specialty-group-irving-tx",
      "lt-clinics-fort-worth-tx"
@@ -1385,7 +1401,7 @@
     "TB 500",
     "TB500"
    ],
-   "clinic_count": 96,
+   "clinic_count": 97,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/tb-500/",
    "clinics_by_city": {
@@ -1435,6 +1451,7 @@
      "rejuvia-wellness-medical-spa-dallas-tx",
      "hartwater-wellness-mckinney-tx",
      "core-rejuvenation-wellness-and-medspa-mansfield-tx",
+     "hush-medspa-frisco-tx",
      "le-beau-visage-medical-spa-frisco-tx",
      "youthful-infusion-med-spa-allen-tx",
      "rockwall-weight-loss-rockwall-tx",
@@ -1537,7 +1554,7 @@
     "MOTS c",
     "MOTSc"
    ],
-   "clinic_count": 76,
+   "clinic_count": 77,
    "city_count": 23,
    "page_url": "https://getpept.io/peptides/mots-c/",
    "clinics_by_city": {
@@ -1576,6 +1593,7 @@
      "infusalounge-integrative-functional-medicine-allen-tx",
      "rejuvia-wellness-medical-spa-dallas-tx",
      "hartwater-wellness-mckinney-tx",
+     "hush-medspa-frisco-tx",
      "the-riegel-center-plano-tx",
      "rockwall-weight-loss-rockwall-tx",
      "md-specialty-group-irving-tx"
@@ -1673,7 +1691,7 @@
     "AOD 9604",
     "AOD9604"
    ],
-   "clinic_count": 57,
+   "clinic_count": 58,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/aod-9604/",
    "clinics_by_city": {
@@ -1705,6 +1723,7 @@
      "infusalounge-integrative-functional-medicine-allen-tx",
      "rejuvia-wellness-medical-spa-dallas-tx",
      "hartwater-wellness-mckinney-tx",
+     "hush-medspa-frisco-tx",
      "rockwall-weight-loss-rockwall-tx"
     ],
     "denver": [
@@ -1902,7 +1921,7 @@
     "N-Acetyl Selank Amidate",
     "N-Acetyl Selank"
    ],
-   "clinic_count": 52,
+   "clinic_count": 53,
    "city_count": 18,
    "page_url": "https://getpept.io/peptides/selank/",
    "clinics_by_city": {
@@ -1932,6 +1951,7 @@
      "infusalounge-integrative-functional-medicine-allen-tx",
      "rejuvia-wellness-medical-spa-dallas-tx",
      "core-rejuvenation-wellness-and-medspa-mansfield-tx",
+     "hush-medspa-frisco-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
      "rockwall-weight-loss-rockwall-tx"
     ],
@@ -2004,7 +2024,7 @@
     "N-Acetyl Semax Amidate",
     "N-Acetyl Semax"
    ],
-   "clinic_count": 52,
+   "clinic_count": 53,
    "city_count": 18,
    "page_url": "https://getpept.io/peptides/semax/",
    "clinics_by_city": {
@@ -2034,6 +2054,7 @@
      "rejuvia-wellness-medical-spa-dallas-tx",
      "hartwater-wellness-mckinney-tx",
      "core-rejuvenation-wellness-and-medspa-mansfield-tx",
+     "hush-medspa-frisco-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
      "rockwall-weight-loss-rockwall-tx",
      "md-specialty-group-irving-tx"
@@ -2106,7 +2127,7 @@
     "Epithalon",
     "Epithalamin"
    ],
-   "clinic_count": 51,
+   "clinic_count": 52,
    "city_count": 20,
    "page_url": "https://getpept.io/peptides/epitalon/",
    "clinics_by_city": {
@@ -2135,6 +2156,7 @@
     "dallas": [
      "infusalounge-integrative-functional-medicine-allen-tx",
      "rejuvia-wellness-medical-spa-dallas-tx",
+     "hush-medspa-frisco-tx",
      "rockwall-weight-loss-rockwall-tx",
      "md-specialty-group-irving-tx"
     ],
@@ -2303,7 +2325,7 @@
    "slug": "kpv",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 41,
+   "clinic_count": 42,
    "city_count": 19,
    "page_url": "https://getpept.io/peptides/kpv/",
    "clinics_by_city": {
@@ -2333,6 +2355,7 @@
     "dallas": [
      "infusalounge-integrative-functional-medicine-allen-tx",
      "rejuvia-wellness-medical-spa-dallas-tx",
+     "hush-medspa-frisco-tx",
      "rockwall-weight-loss-rockwall-tx",
      "md-specialty-group-irving-tx"
     ],
@@ -2397,7 +2420,7 @@
     "Delta Sleep Inducing Peptide",
     "Emideltide"
    ],
-   "clinic_count": 22,
+   "clinic_count": 23,
    "city_count": 12,
    "page_url": "https://getpept.io/peptides/dsip/",
    "clinics_by_city": {
@@ -2414,6 +2437,7 @@
     "dallas": [
      "infusalounge-integrative-functional-medicine-allen-tx",
      "rejuvia-wellness-medical-spa-dallas-tx",
+     "hush-medspa-frisco-tx",
      "rockwall-weight-loss-rockwall-tx"
     ],
     "denver": [
@@ -2457,7 +2481,7 @@
     "Kisspeptin-10",
     "Kisspeptin 10"
    ],
-   "clinic_count": 19,
+   "clinic_count": 21,
    "city_count": 14,
    "page_url": "https://getpept.io/peptides/kisspeptin/",
    "clinics_by_city": {
@@ -2475,6 +2499,8 @@
     ],
     "dallas": [
      "hartwater-wellness-mckinney-tx",
+     "hush-medspa-frisco-tx",
+     "vitality-wellness-med-spa-fort-worth-tx",
      "rockwall-weight-loss-rockwall-tx"
     ],
     "denver": [
@@ -2621,7 +2647,7 @@
    "slug": "gonadorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 13,
+   "clinic_count": 14,
    "city_count": 9,
    "page_url": "https://getpept.io/peptides/gonadorelin/",
    "clinics_by_city": {
@@ -2638,7 +2664,8 @@
      "renew-vitality-chicago-chicago-il"
     ],
     "dallas": [
-     "hartwater-wellness-mckinney-tx"
+     "hartwater-wellness-mckinney-tx",
+     "hush-medspa-frisco-tx"
     ],
     "los-angeles": [
      "novus-center-studio-city-ca"
@@ -2666,7 +2693,7 @@
     "LL 37",
     "LL37"
    ],
-   "clinic_count": 13,
+   "clinic_count": 14,
    "city_count": 9,
    "page_url": "https://getpept.io/peptides/ll-37/",
    "clinics_by_city": {
@@ -2680,6 +2707,7 @@
      "defiant-health-lisle-il"
     ],
     "dallas": [
+     "hush-medspa-frisco-tx",
      "rockwall-weight-loss-rockwall-tx"
     ],
     "new-york": [
@@ -2979,7 +3007,7 @@
     "Wegovy",
     "Rybelsus"
    ],
-   "clinic_count": 201,
+   "clinic_count": 204,
    "city_count": 27,
    "page_url": "https://getpept.io/peptides/semaglutide/",
    "clinics_by_city": {
@@ -3056,9 +3084,12 @@
      "hartwater-wellness-mckinney-tx",
      "core-rejuvenation-wellness-and-medspa-mansfield-tx",
      "denton-family-practice-clinic-denton-tx",
+     "hush-medspa-frisco-tx",
      "le-beau-visage-medical-spa-frisco-tx",
      "wellness-at-the-spa-plano-tx",
+     "summer-house-aesthetics-dallas-tx",
      "myfitmed-frisco-tx",
+     "vitality-wellness-med-spa-fort-worth-tx",
      "anchor-restorative-medicine-irving-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
      "agewait-dallas-tx",
@@ -3248,7 +3279,7 @@
     "Mounjaro",
     "Zepbound"
    ],
-   "clinic_count": 194,
+   "clinic_count": 197,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/tirzepatide/",
    "clinics_by_city": {
@@ -3324,9 +3355,12 @@
      "hartwater-wellness-mckinney-tx",
      "core-rejuvenation-wellness-and-medspa-mansfield-tx",
      "denton-family-practice-clinic-denton-tx",
+     "hush-medspa-frisco-tx",
      "le-beau-visage-medical-spa-frisco-tx",
      "wellness-at-the-spa-plano-tx",
+     "summer-house-aesthetics-dallas-tx",
      "myfitmed-frisco-tx",
+     "vitality-wellness-med-spa-fort-worth-tx",
      "oasis-medical-clinic-spa-mckinney-tx",
      "rockwall-weight-loss-rockwall-tx",
      "md-specialty-group-irving-tx",
