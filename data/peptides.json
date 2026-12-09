@@ -1,7 +1,7 @@
 {
  "name": "getpept — Peptides named on U.S. clinic websites",
  "version": "2026.12.09",
- "generated_at": "2026-12-09T10:22:01+00:00",
+ "generated_at": "2026-12-09T11:23:24+00:00",
  "checked_date": "2026-12-09",
  "note": "getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See https://getpept.io/guides/research-use-vs-prescribed/.",
  "groups": {
@@ -9,8 +9,8 @@
   "glp1": "GLP-1 medications",
   "other": "Other compounds clinics name"
  },
- "clinic_count_total": 299,
- "clinic_count_with_peptides": 261,
+ "clinic_count_total": 302,
+ "clinic_count_with_peptides": 264,
  "peptides": [
   {
    "name": "BPC-157",
@@ -22,7 +22,7 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 161,
+   "clinic_count": 162,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
@@ -166,6 +166,7 @@
      "labiaplasty-vaginal-surgery-nyc-new-york-ny",
      "manhattan-primary-care-new-york-ny",
      "prefusion-health-new-york-ny",
+     "shore-parkway-wellness-brooklyn-brooklyn-ny",
      "soho-men-s-health-new-york-ny"
     ],
     "orlando": [
@@ -246,7 +247,7 @@
    "aliases": [
     "Semorelin"
    ],
-   "clinic_count": 155,
+   "clinic_count": 157,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/sermorelin/",
    "clinics_by_city": {
@@ -381,7 +382,9 @@
      "dr-alexander-golberg-md-do-functional-aesthetic-medicine-new-york-ny",
      "erectile-dysfunction-center-of-nyc-new-york-ny",
      "hrt-center-aberdeen-nj",
+     "port-md-wellness-center-east-islip-ny",
      "prefusion-health-new-york-ny",
+     "shore-parkway-wellness-brooklyn-brooklyn-ny",
      "soho-men-s-health-new-york-ny"
     ],
     "orlando": [
@@ -464,7 +467,7 @@
    "slug": "ipamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 133,
+   "clinic_count": 135,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/ipamorelin/",
    "clinics_by_city": {
@@ -592,7 +595,9 @@
      "hrt-center-aberdeen-nj",
      "labiaplasty-vaginal-surgery-nyc-new-york-ny",
      "manhattan-primary-care-new-york-ny",
+     "port-md-wellness-center-east-islip-ny",
      "prefusion-health-new-york-ny",
+     "shore-parkway-wellness-brooklyn-brooklyn-ny",
      "soho-men-s-health-new-york-ny"
     ],
     "orlando": [
@@ -1184,7 +1189,7 @@
    "slug": "tesamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 96,
+   "clinic_count": 97,
    "city_count": 23,
    "page_url": "https://getpept.io/peptides/tesamorelin/",
    "clinics_by_city": {
@@ -1284,7 +1289,8 @@
      "michael-aziz-md-and-associates-new-york-ny",
      "atlas-men-s-health-clinic-new-york-ny",
      "erectile-dysfunction-center-of-nyc-new-york-ny",
-     "prefusion-health-new-york-ny"
+     "prefusion-health-new-york-ny",
+     "shore-parkway-wellness-brooklyn-brooklyn-ny"
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl"
@@ -1340,7 +1346,7 @@
     "TB 500",
     "TB500"
    ],
-   "clinic_count": 89,
+   "clinic_count": 90,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/tb-500/",
    "clinics_by_city": {
@@ -1438,7 +1444,8 @@
      "sue-decotiis-md-new-york-ny",
      "dr-alexander-golberg-md-do-functional-aesthetic-medicine-new-york-ny",
      "manhattan-primary-care-new-york-ny",
-     "prefusion-health-new-york-ny"
+     "prefusion-health-new-york-ny",
+     "shore-parkway-wellness-brooklyn-brooklyn-ny"
     ],
     "orlando": [
      "aspire-rejuvenation-orlando-fl"
@@ -2905,7 +2912,7 @@
     "Wegovy",
     "Rybelsus"
    ],
-   "clinic_count": 192,
+   "clinic_count": 194,
    "city_count": 27,
    "page_url": "https://getpept.io/peptides/semaglutide/",
    "clinics_by_city": {
@@ -3064,9 +3071,11 @@
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
      "atlas-men-s-health-clinic-new-york-ny",
+     "evolve-medical-deer-park-ny",
      "hrt-center-aberdeen-nj",
      "labiaplasty-vaginal-surgery-nyc-new-york-ny",
-     "prefusion-health-new-york-ny"
+     "prefusion-health-new-york-ny",
+     "shore-parkway-wellness-brooklyn-brooklyn-ny"
     ],
     "orlando": [
      "dr-kalidas-orlando-fl"
@@ -3165,7 +3174,7 @@
     "Mounjaro",
     "Zepbound"
    ],
-   "clinic_count": 186,
+   "clinic_count": 188,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/tirzepatide/",
    "clinics_by_city": {
@@ -3323,9 +3332,11 @@
      "sue-decotiis-md-new-york-ny",
      "michael-aziz-md-and-associates-new-york-ny",
      "atlas-men-s-health-clinic-new-york-ny",
+     "evolve-medical-deer-park-ny",
      "hrt-center-aberdeen-nj",
      "labiaplasty-vaginal-surgery-nyc-new-york-ny",
-     "prefusion-health-new-york-ny"
+     "prefusion-health-new-york-ny",
+     "shore-parkway-wellness-brooklyn-brooklyn-ny"
     ],
     "palm-beach": [
      "tringali-vibrant-health-palm-beach-fl",
