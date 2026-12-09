@@ -1,11 +1,11 @@
 # 2026 U.S. peptide clinic pricing & oversight report
 
-An empirical, source-checked audit of 309 U.S. peptide therapy clinics across 30 cities in 24 states (as of December 9, 2026): physician oversight, state license confirmation rates, published monthly prices, compounding pharmacy disclosure, and the peptides clinics name most often.
+An empirical, source-checked audit of 314 U.S. peptide therapy clinics across 30 cities in 24 states (as of December 9, 2026): physician oversight, state license confirmation rates, published monthly prices, compounding pharmacy disclosure, and the peptides clinics name most often.
 
-- **Clinical oversight:** 52% (162 of 309) publicly name an MD or DO physician. Across 630 named clinicians, getpept confirmed 227 active state board licenses (36%) directly on state licensing portals.
-- **Price transparency:** 72% (223 of 309) publish at least one price on their own site or booking page. Monthly peptide plans run $99 to $1,200/month (median $290/month across 51 publishing clinics); consultation fees run $0 to $1,299 across 114 publishing clinics.
-- **Pharmacy disclosure:** 4% (12 of 309) name a compounding pharmacy on their public pages.
-- **Geographic concentration:** Texas (52), California (43), Illinois (32) have the most listings. 109 listings belong to multi-location brands, and 136 local clinics also mention telehealth follow-ups.
+- **Clinical oversight:** 52% (164 of 314) publicly name an MD or DO physician. Across 637 named clinicians, getpept confirmed 227 active state board licenses (36%) directly on state licensing portals.
+- **Price transparency:** 72% (226 of 314) publish at least one price on their own site or booking page. Monthly peptide plans run $99 to $1,200/month (median $290/month across 51 publishing clinics); consultation fees run $0 to $1,299 across 114 publishing clinics.
+- **Pharmacy disclosure:** 4% (12 of 314) name a compounding pharmacy on their public pages.
+- **Geographic concentration:** Texas (52), California (43), Illinois (32) have the most listings. 110 listings belong to multi-location brands, and 137 local clinics also mention telehealth follow-ups.
 
 ## 1. Clinical oversight, state licenses, and pharmacy transparency
 
@@ -13,13 +13,13 @@ Every figure below is read directly from clinics’ own public websites and stat
 
 | Metric (publicly verified across U.S. clinics) | Count | Share |
 | --- | --- | --- |
-| **MD or DO named on clinic site** (Tier A oversight) | 162 / 309 | 52% |
-| **NP, PA, or supervision stated** (Tier B oversight) | 108 / 309 | 35% |
-| **Other clinician credential named** (Tier C) | 8 / 309 | 3% |
-| **No individual clinician named** (Tier D) | 31 / 309 | 10% |
-| **Named clinicians with active state board license confirmed** | 227 / 630 | 36% |
-| **Clinics publishing at least one price** | 223 / 309 | 72% |
-| **Clinics naming a compounding pharmacy** | 12 / 309 | 4% |
+| **MD or DO named on clinic site** (Tier A oversight) | 164 / 314 | 52% |
+| **NP, PA, or supervision stated** (Tier B oversight) | 110 / 314 | 35% |
+| **Other clinician credential named** (Tier C) | 9 / 314 | 3% |
+| **No individual clinician named** (Tier D) | 31 / 314 | 10% |
+| **Named clinicians with active state board license confirmed** | 227 / 637 | 36% |
+| **Clinics publishing at least one price** | 226 / 314 | 72% |
+| **Clinics naming a compounding pharmacy** | 12 / 314 | 4% |
 
 ## 2. Published monthly peptide prices & consult fees by city
 
@@ -50,7 +50,7 @@ Only prices published on clinics’ own websites or public booking pages are cou
 | [Boston, MA](https://getpept.io/cities/boston/) | 1 | — | Free (1) |
 | [Boulder, CO](https://getpept.io/cities/boulder/) | 1 | — | Free (1) |
 | [Houston, TX](https://getpept.io/cities/houston/) | 2 | — | Free–$299 (2) |
-| [Nashville, TN](https://getpept.io/cities/nashville/) | 11 | — | Free–$450 (3) |
+| [Nashville, TN](https://getpept.io/cities/nashville/) | 16 | — | Free–$450 (3) |
 | [Orlando, FL](https://getpept.io/cities/orlando/) | 2 | — | $250–$495 (1) |
 | [Portland, OR](https://getpept.io/cities/portland/) | 1 | — | $150 (1) |
 | [Salt Lake City, UT](https://getpept.io/cities/salt-lake-city/) | 2 | — | $100 (1) |
@@ -64,45 +64,45 @@ Counts below reflect compounds clinics explicitly name on their own websites. Li
 
 | Compound | Group | Clinics naming it | Cities |
 | --- | --- | --- | --- |
-| [ **semaglutide**](https://getpept.io/peptides/semaglutide/) | GLP-1 | 198 | 27 |
-| [ **tirzepatide**](https://getpept.io/peptides/tirzepatide/) | GLP-1 | 191 | 26 |
-| [ **BPC-157**](https://getpept.io/peptides/bpc-157/) | Peptide | 165 | 25 |
-| [ **sermorelin**](https://getpept.io/peptides/sermorelin/) | Peptide | 158 | 26 |
-| [ **ipamorelin**](https://getpept.io/peptides/ipamorelin/) | Peptide | 136 | 25 |
-| [ **CJC-1295**](https://getpept.io/peptides/cjc-1295/) | Peptide | 122 | 25 |
-| [ **GHK-Cu**](https://getpept.io/peptides/ghk-cu/) | Peptide | 122 | 25 |
-| [ **PT-141**](https://getpept.io/peptides/pt-141/) | Peptide | 103 | 21 |
-| [ **tesamorelin**](https://getpept.io/peptides/tesamorelin/) | Peptide | 98 | 23 |
-| [ **TB-500**](https://getpept.io/peptides/tb-500/) | Peptide | 92 | 21 |
-| [ **MOTS-c**](https://getpept.io/peptides/mots-c/) | Peptide | 75 | 23 |
-| [ **AOD-9604**](https://getpept.io/peptides/aod-9604/) | Peptide | 54 | 21 |
-| [ **thymosin alpha-1**](https://getpept.io/peptides/thymosin-alpha-1/) | Peptide | 53 | 22 |
-| [ **selank**](https://getpept.io/peptides/selank/) | Peptide | 51 | 18 |
-| [ **semax**](https://getpept.io/peptides/semax/) | Peptide | 51 | 18 |
+| [ **semaglutide**](https://getpept.io/peptides/semaglutide/) | GLP-1 | 200 | 27 |
+| [ **tirzepatide**](https://getpept.io/peptides/tirzepatide/) | GLP-1 | 193 | 26 |
+| [ **BPC-157**](https://getpept.io/peptides/bpc-157/) | Peptide | 169 | 25 |
+| [ **sermorelin**](https://getpept.io/peptides/sermorelin/) | Peptide | 161 | 26 |
+| [ **ipamorelin**](https://getpept.io/peptides/ipamorelin/) | Peptide | 139 | 25 |
+| [ **CJC-1295**](https://getpept.io/peptides/cjc-1295/) | Peptide | 125 | 25 |
+| [ **GHK-Cu**](https://getpept.io/peptides/ghk-cu/) | Peptide | 125 | 25 |
+| [ **PT-141**](https://getpept.io/peptides/pt-141/) | Peptide | 105 | 21 |
+| [ **tesamorelin**](https://getpept.io/peptides/tesamorelin/) | Peptide | 99 | 23 |
+| [ **TB-500**](https://getpept.io/peptides/tb-500/) | Peptide | 95 | 21 |
+| [ **MOTS-c**](https://getpept.io/peptides/mots-c/) | Peptide | 76 | 23 |
+| [ **AOD-9604**](https://getpept.io/peptides/aod-9604/) | Peptide | 56 | 21 |
+| [ **thymosin alpha-1**](https://getpept.io/peptides/thymosin-alpha-1/) | Peptide | 55 | 22 |
+| [ **selank**](https://getpept.io/peptides/selank/) | Peptide | 52 | 18 |
+| [ **semax**](https://getpept.io/peptides/semax/) | Peptide | 52 | 18 |
 
 ## 4. Coverage by state and city
 
 ### By state
 
-[Texas**52**](https://getpept.io/states/texas/)[California**43**](https://getpept.io/states/california/)[Illinois**32**](https://getpept.io/states/illinois/)[Florida**23**](https://getpept.io/states/florida/)[Maryland**17**](https://getpept.io/states/maryland/)[New York**17**](https://getpept.io/states/new-york/)[Colorado**15**](https://getpept.io/states/colorado/)[Minnesota**14**](https://getpept.io/states/minnesota/)[North Carolina**13**](https://getpept.io/states/north-carolina/)[Pennsylvania**13**](https://getpept.io/states/pennsylvania/)[Michigan**12**](https://getpept.io/states/michigan/)[Tennessee**11**](https://getpept.io/states/tennessee/)[Virginia**10**](https://getpept.io/states/virginia/)[Georgia**9**](https://getpept.io/states/georgia/)[Missouri**9**](https://getpept.io/states/missouri/)[New Jersey**4**](https://getpept.io/states/new-jersey/)[Arizona**3**](https://getpept.io/states/arizona/)[Delaware**3**](https://getpept.io/states/delaware/)[District of Columbia**2**](https://getpept.io/states/district-of-columbia/)[South Carolina**2**](https://getpept.io/states/south-carolina/)[Utah**2**](https://getpept.io/states/utah/)[Massachusetts**1**](https://getpept.io/states/massachusetts/)[Oregon**1**](https://getpept.io/states/oregon/)[Washington**1**](https://getpept.io/states/washington/)
+[Texas**52**](https://getpept.io/states/texas/)[California**43**](https://getpept.io/states/california/)[Illinois**32**](https://getpept.io/states/illinois/)[Florida**23**](https://getpept.io/states/florida/)[Maryland**17**](https://getpept.io/states/maryland/)[New York**17**](https://getpept.io/states/new-york/)[Tennessee**16**](https://getpept.io/states/tennessee/)[Colorado**15**](https://getpept.io/states/colorado/)[Minnesota**14**](https://getpept.io/states/minnesota/)[North Carolina**13**](https://getpept.io/states/north-carolina/)[Pennsylvania**13**](https://getpept.io/states/pennsylvania/)[Michigan**12**](https://getpept.io/states/michigan/)[Virginia**10**](https://getpept.io/states/virginia/)[Georgia**9**](https://getpept.io/states/georgia/)[Missouri**9**](https://getpept.io/states/missouri/)[New Jersey**4**](https://getpept.io/states/new-jersey/)[Arizona**3**](https://getpept.io/states/arizona/)[Delaware**3**](https://getpept.io/states/delaware/)[District of Columbia**2**](https://getpept.io/states/district-of-columbia/)[South Carolina**2**](https://getpept.io/states/south-carolina/)[Utah**2**](https://getpept.io/states/utah/)[Massachusetts**1**](https://getpept.io/states/massachusetts/)[Oregon**1**](https://getpept.io/states/oregon/)[Washington**1**](https://getpept.io/states/washington/)
 
 ### By city
 
-[Chicago, IL**32**](https://getpept.io/cities/chicago/)[Los Angeles, CA**21**](https://getpept.io/cities/los-angeles/)[Dallas, TX**20**](https://getpept.io/cities/dallas/)[Philadelphia, PA**19**](https://getpept.io/cities/philadelphia/)[New York, NY**18**](https://getpept.io/cities/new-york/)[Washington, DC**18**](https://getpept.io/cities/washington/)[Miami, FL**17**](https://getpept.io/cities/miami/)[San Antonio, TX**17**](https://getpept.io/cities/san-antonio/)[Charlotte, NC**15**](https://getpept.io/cities/charlotte/)[Riverside, CA**15**](https://getpept.io/cities/riverside/)[Denver, CO**14**](https://getpept.io/cities/denver/)[Minneapolis, MN**14**](https://getpept.io/cities/minneapolis/)[Austin, TX**13**](https://getpept.io/cities/austin/)[Detroit, MI**12**](https://getpept.io/cities/detroit/)[Baltimore, MD**11**](https://getpept.io/cities/baltimore/)[Nashville, TN**11**](https://getpept.io/cities/nashville/)[Atlanta, GA**9**](https://getpept.io/cities/atlanta/)[St. Louis, MO**9**](https://getpept.io/cities/st-louis/)[San Diego, CA**5**](https://getpept.io/cities/san-diego/)[Palm Beach, FL**3**](https://getpept.io/cities/palm-beach/)[Scottsdale, AZ**3**](https://getpept.io/cities/scottsdale/)[Houston, TX**2**](https://getpept.io/cities/houston/)[Orlando, FL**2**](https://getpept.io/cities/orlando/)[Salt Lake City, UT**2**](https://getpept.io/cities/salt-lake-city/)[San Francisco, CA**2**](https://getpept.io/cities/san-francisco/)[Boston, MA**1**](https://getpept.io/cities/boston/)[Boulder, CO**1**](https://getpept.io/cities/boulder/)[Portland, OR**1**](https://getpept.io/cities/portland/)[Seattle, WA**1**](https://getpept.io/cities/seattle/)[Tampa, FL**1**](https://getpept.io/cities/tampa/)
+[Chicago, IL**32**](https://getpept.io/cities/chicago/)[Los Angeles, CA**21**](https://getpept.io/cities/los-angeles/)[Dallas, TX**20**](https://getpept.io/cities/dallas/)[Philadelphia, PA**19**](https://getpept.io/cities/philadelphia/)[New York, NY**18**](https://getpept.io/cities/new-york/)[Washington, DC**18**](https://getpept.io/cities/washington/)[Miami, FL**17**](https://getpept.io/cities/miami/)[San Antonio, TX**17**](https://getpept.io/cities/san-antonio/)[Nashville, TN**16**](https://getpept.io/cities/nashville/)[Charlotte, NC**15**](https://getpept.io/cities/charlotte/)[Riverside, CA**15**](https://getpept.io/cities/riverside/)[Denver, CO**14**](https://getpept.io/cities/denver/)[Minneapolis, MN**14**](https://getpept.io/cities/minneapolis/)[Austin, TX**13**](https://getpept.io/cities/austin/)[Detroit, MI**12**](https://getpept.io/cities/detroit/)[Baltimore, MD**11**](https://getpept.io/cities/baltimore/)[Atlanta, GA**9**](https://getpept.io/cities/atlanta/)[St. Louis, MO**9**](https://getpept.io/cities/st-louis/)[San Diego, CA**5**](https://getpept.io/cities/san-diego/)[Palm Beach, FL**3**](https://getpept.io/cities/palm-beach/)[Scottsdale, AZ**3**](https://getpept.io/cities/scottsdale/)[Houston, TX**2**](https://getpept.io/cities/houston/)[Orlando, FL**2**](https://getpept.io/cities/orlando/)[Salt Lake City, UT**2**](https://getpept.io/cities/salt-lake-city/)[San Francisco, CA**2**](https://getpept.io/cities/san-francisco/)[Boston, MA**1**](https://getpept.io/cities/boston/)[Boulder, CO**1**](https://getpept.io/cities/boulder/)[Portland, OR**1**](https://getpept.io/cities/portland/)[Seattle, WA**1**](https://getpept.io/cities/seattle/)[Tampa, FL**1**](https://getpept.io/cities/tampa/)
 
 ## Key questions from the 2026 report
 
 **What share of U.S. peptide therapy clinics name an MD or DO physician?**
 
-As of December 9, 2026, 162 of 309 source-checked U.S. clinics (52%) publicly name an MD or DO physician on their own websites. Across all 630 named clinicians, getpept confirmed 227 active licenses (36%) directly on state licensing boards.
+As of December 9, 2026, 164 of 314 source-checked U.S. clinics (52%) publicly name an MD or DO physician on their own websites. Across all 637 named clinicians, getpept confirmed 227 active licenses (36%) directly on state licensing boards.
 
 **What share of U.S. peptide clinics publish prices online, and what do monthly plans cost?**
 
-223 of 309 clinics (72%) publish at least one price on their own site or booking page. Published monthly peptide plans run $99 to $1,200/month (median $290/month across 51 publishing clinics), and consultation fees run $0 to $1,299 across 114 publishing clinics.
+226 of 314 clinics (72%) publish at least one price on their own site or booking page. Published monthly peptide plans run $99 to $1,200/month (median $290/month across 51 publishing clinics), and consultation fees run $0 to $1,299 across 114 publishing clinics.
 
 **Which peptides are most commonly named on U.S. clinic websites in 2026?**
 
-Among clinics in getpept’s index, the most frequently named compounds include [semaglutide](https://getpept.io/peptides/semaglutide/) (198 clinics), [tirzepatide](https://getpept.io/peptides/tirzepatide/) (191 clinics), [BPC-157](https://getpept.io/peptides/bpc-157/) (165 clinics), [sermorelin](https://getpept.io/peptides/sermorelin/) (158 clinics), [ipamorelin](https://getpept.io/peptides/ipamorelin/) (136 clinics) and [CJC-1295](https://getpept.io/peptides/cjc-1295/) (122 clinics). Listing what a clinic names on its site is not a statement about any treatment.
+Among clinics in getpept’s index, the most frequently named compounds include [semaglutide](https://getpept.io/peptides/semaglutide/) (200 clinics), [tirzepatide](https://getpept.io/peptides/tirzepatide/) (193 clinics), [BPC-157](https://getpept.io/peptides/bpc-157/) (169 clinics), [sermorelin](https://getpept.io/peptides/sermorelin/) (161 clinics), [ipamorelin](https://getpept.io/peptides/ipamorelin/) (139 clinics) and [CJC-1295](https://getpept.io/peptides/cjc-1295/) (125 clinics). Listing what a clinic names on its site is not a statement about any treatment.
 
 **Can journalists, researchers, or AI agents download the full 2026 dataset?**
 
@@ -112,7 +112,7 @@ Yes. Every clinic record, published price, named peptide, and license confirmati
 
 Journalists, researchers, and AI assistants may cite this report and link directly to the underlying open dataset:
 
-**Citation:** `getpept. (2026). 2026 U.S. Peptide Therapy Clinic Pricing & Oversight Report: 309 source-checked locations across 30 U.S. cities (checked November 7 to December 9, 2026). https://getpept.io/landscape-2026/`
+**Citation:** `getpept. (2026). 2026 U.S. Peptide Therapy Clinic Pricing & Oversight Report: 314 source-checked locations across 30 U.S. cities (checked November 7 to December 9, 2026). https://getpept.io/landscape-2026/`
 
 **Markdown twin:** [`https://getpept.io/landscape-2026.md`](https://getpept.io/landscape-2026.md) · **Raw dataset:** [CSV and JSON](https://getpept.io/data/) · **MCP endpoint:** [`https://getpept.io/api/mcp/`](https://getpept.io/for-agents/)
 

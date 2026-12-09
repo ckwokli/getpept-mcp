@@ -1,7 +1,7 @@
 {
  "name": "getpept — Peptides named on U.S. clinic websites",
  "version": "2026.12.09",
- "generated_at": "2026-12-09T12:35:49+00:00",
+ "generated_at": "2026-12-09T13:55:10+00:00",
  "checked_date": "2026-12-09",
  "note": "getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See https://getpept.io/guides/research-use-vs-prescribed/.",
  "groups": {
@@ -9,8 +9,8 @@
   "glp1": "GLP-1 medications",
   "other": "Other compounds clinics name"
  },
- "clinic_count_total": 309,
- "clinic_count_with_peptides": 269,
+ "clinic_count_total": 314,
+ "clinic_count_with_peptides": 273,
  "peptides": [
   {
    "name": "BPC-157",
@@ -22,7 +22,7 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 165,
+   "clinic_count": 169,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
@@ -153,9 +153,13 @@
     ],
     "nashville": [
      "core-wellness-longevity-nashville-tn",
+     "aps-aesthetics-and-wellness-medical-spa-franklin-tn",
      "belcourt-aesthetics-nashville-tn",
      "care-nashville-brentwood-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "nashville-plastic-surgery-institute-nashville-tn",
+     "radiant-health-wellness-murfreesboro-tn",
+     "relive-health-nashville-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
      "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
@@ -250,7 +254,7 @@
    "aliases": [
     "Semorelin"
    ],
-   "clinic_count": 158,
+   "clinic_count": 161,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/sermorelin/",
    "clinics_by_city": {
@@ -375,6 +379,9 @@
     ],
     "nashville": [
      "core-wellness-longevity-nashville-tn",
+     "aps-aesthetics-and-wellness-medical-spa-franklin-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
+     "relive-health-nashville-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
      "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
@@ -471,7 +478,7 @@
    "slug": "ipamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 136,
+   "clinic_count": 139,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/ipamorelin/",
    "clinics_by_city": {
@@ -587,7 +594,10 @@
     ],
     "nashville": [
      "sovereignty-beauty-wellness-nashville-tn",
+     "aps-aesthetics-and-wellness-medical-spa-franklin-tn",
      "belcourt-aesthetics-nashville-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
+     "relive-health-nashville-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
      "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
@@ -671,7 +681,7 @@
     "CJC 1295",
     "CJC1295"
    ],
-   "clinic_count": 122,
+   "clinic_count": 125,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/cjc-1295/",
    "clinics_by_city": {
@@ -779,7 +789,10 @@
      "relive-health-minnetonka-mn"
     ],
     "nashville": [
+     "aps-aesthetics-and-wellness-medical-spa-franklin-tn",
      "belcourt-aesthetics-nashville-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
+     "relive-health-nashville-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn"
     ],
     "new-york": [
@@ -857,7 +870,7 @@
     "GHK Cu",
     "GHKCu"
    ],
-   "clinic_count": 122,
+   "clinic_count": 125,
    "city_count": 25,
    "page_url": "https://getpept.io/peptides/ghk-cu/",
    "clinics_by_city": {
@@ -972,7 +985,10 @@
     "nashville": [
      "sovereignty-beauty-wellness-nashville-tn",
      "care-nashville-brentwood-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "nashville-plastic-surgery-institute-nashville-tn",
+     "radiant-health-wellness-murfreesboro-tn",
+     "relive-health-nashville-tn",
      "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
     "new-york": [
@@ -1044,7 +1060,7 @@
     "PT141",
     "Bremelanotide"
    ],
-   "clinic_count": 103,
+   "clinic_count": 105,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/pt-141/",
    "clinics_by_city": {
@@ -1129,6 +1145,8 @@
     ],
     "nashville": [
      "care-nashville-brentwood-tn",
+     "radiant-health-wellness-murfreesboro-tn",
+     "relive-health-nashville-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
      "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
@@ -1200,7 +1218,7 @@
    "slug": "tesamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 98,
+   "clinic_count": 99,
    "city_count": 23,
    "page_url": "https://getpept.io/peptides/tesamorelin/",
    "clinics_by_city": {
@@ -1291,6 +1309,7 @@
      "sovereignty-beauty-wellness-nashville-tn",
      "belcourt-aesthetics-nashville-tn",
      "nashville-plastic-surgery-institute-nashville-tn",
+     "relive-health-nashville-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
      "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
@@ -1358,7 +1377,7 @@
     "TB 500",
     "TB500"
    ],
-   "clinic_count": 92,
+   "clinic_count": 95,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/tb-500/",
    "clinics_by_city": {
@@ -1450,7 +1469,10 @@
     ],
     "nashville": [
      "care-nashville-brentwood-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "nashville-plastic-surgery-institute-nashville-tn",
+     "radiant-health-wellness-murfreesboro-tn",
+     "relive-health-nashville-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
      "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
@@ -1506,7 +1528,7 @@
     "MOTS c",
     "MOTSc"
    ],
-   "clinic_count": 75,
+   "clinic_count": 76,
    "city_count": 23,
    "page_url": "https://getpept.io/peptides/mots-c/",
    "clinics_by_city": {
@@ -1585,6 +1607,7 @@
      "sovereignty-beauty-wellness-nashville-tn",
      "belcourt-aesthetics-nashville-tn",
      "nashville-plastic-surgery-institute-nashville-tn",
+     "relive-health-nashville-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
      "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
@@ -1641,7 +1664,7 @@
     "AOD 9604",
     "AOD9604"
    ],
-   "clinic_count": 54,
+   "clinic_count": 56,
    "city_count": 21,
    "page_url": "https://getpept.io/peptides/aod-9604/",
    "clinics_by_city": {
@@ -1701,7 +1724,9 @@
      "infinite-youth-medical-spa-minnetonka-mn"
     ],
     "nashville": [
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "nashville-plastic-surgery-institute-nashville-tn",
+     "relive-health-nashville-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
      "sieveking-plastic-surgery-franklin-tn"
     ],
@@ -1754,7 +1779,7 @@
     "Thymosin α1",
     "Thymalfasin"
    ],
-   "clinic_count": 53,
+   "clinic_count": 55,
    "city_count": 22,
    "page_url": "https://getpept.io/peptides/thymosin-alpha-1/",
    "clinics_by_city": {
@@ -1814,7 +1839,9 @@
      "relive-health-minnetonka-mn"
     ],
     "nashville": [
-     "care-nashville-brentwood-tn"
+     "care-nashville-brentwood-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
+     "relive-health-nashville-tn"
     ],
     "new-york": [
      "sue-decotiis-md-new-york-ny",
@@ -1865,7 +1892,7 @@
     "N-Acetyl Selank Amidate",
     "N-Acetyl Selank"
    ],
-   "clinic_count": 51,
+   "clinic_count": 52,
    "city_count": 18,
    "page_url": "https://getpept.io/peptides/selank/",
    "clinics_by_city": {
@@ -1920,6 +1947,7 @@
      "euverita-wellness-medical-weight-loss-wayzata-mn"
     ],
     "nashville": [
+     "relive-health-nashville-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
      "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
@@ -1966,7 +1994,7 @@
     "N-Acetyl Semax Amidate",
     "N-Acetyl Semax"
    ],
-   "clinic_count": 51,
+   "clinic_count": 52,
    "city_count": 18,
    "page_url": "https://getpept.io/peptides/semax/",
    "clinics_by_city": {
@@ -2020,6 +2048,7 @@
      "euverita-wellness-medical-weight-loss-wayzata-mn"
     ],
     "nashville": [
+     "relive-health-nashville-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
      "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
@@ -2067,7 +2096,7 @@
     "Epithalon",
     "Epithalamin"
    ],
-   "clinic_count": 49,
+   "clinic_count": 51,
    "city_count": 20,
    "page_url": "https://getpept.io/peptides/epitalon/",
    "clinics_by_city": {
@@ -2117,6 +2146,8 @@
     ],
     "nashville": [
      "sovereignty-beauty-wellness-nashville-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
+     "relive-health-nashville-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn"
     ],
     "new-york": [
@@ -2262,7 +2293,7 @@
    "slug": "kpv",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 40,
+   "clinic_count": 41,
    "city_count": 19,
    "page_url": "https://getpept.io/peptides/kpv/",
    "clinics_by_city": {
@@ -2315,6 +2346,7 @@
     "nashville": [
      "care-nashville-brentwood-tn",
      "nashville-plastic-surgery-institute-nashville-tn",
+     "relive-health-nashville-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn"
     ],
     "new-york": [
@@ -2933,7 +2965,7 @@
     "Wegovy",
     "Rybelsus"
    ],
-   "clinic_count": 198,
+   "clinic_count": 200,
    "city_count": 27,
    "page_url": "https://getpept.io/peptides/semaglutide/",
    "clinics_by_city": {
@@ -3086,7 +3118,9 @@
     "nashville": [
      "belcourt-aesthetics-nashville-tn",
      "care-nashville-brentwood-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "outreach-wellness-murfreesboro-tn",
+     "radiant-health-wellness-murfreesboro-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
      "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
     ],
@@ -3199,7 +3233,7 @@
     "Mounjaro",
     "Zepbound"
    ],
-   "clinic_count": 191,
+   "clinic_count": 193,
    "city_count": 26,
    "page_url": "https://getpept.io/peptides/tirzepatide/",
    "clinics_by_city": {
@@ -3349,7 +3383,9 @@
      "core-wellness-longevity-nashville-tn",
      "belcourt-aesthetics-nashville-tn",
      "care-nashville-brentwood-tn",
+     "dr-ethan-kellum-regenerative-solutions-franklin-tn",
      "outreach-wellness-murfreesboro-tn",
+     "radiant-health-wellness-murfreesboro-tn",
      "shaw-chiropractic-medical-center-hendersonville-tn",
      "sieveking-plastic-surgery-franklin-tn",
      "vitalrenew-functional-integrative-medicine-murfreesboro-tn"
