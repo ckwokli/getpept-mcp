@@ -1,6 +1,6 @@
 # Compounding pharmacies named by U.S. peptide clinics
 
-As of December 10, 2026, 34 of 653 audited U.S. peptide clinics publicly name a compounding pharmacy on their own website (54 distinct pharmacy names recorded). Ranks follow getpept’s published formula (https://getpept.io/how-we-rank.md); payment plays no part. A rank is not medical advice or an endorsement. Google rating figures are shown on the linked pages with their source and are not repeated here.
+As of December 10, 2026, 34 of 678 audited U.S. peptide clinics publicly name a compounding pharmacy on their own website (54 distinct pharmacy names recorded). Ranks follow getpept’s published formula (https://getpept.io/how-we-rank.md); payment plays no part. A rank is not medical advice or an endorsement. Google rating figures are shown on the linked pages with their source and are not repeated here.
 
 | Pharmacy as named by clinic | Audited clinics naming it | State board record | Verify directly |
 | --- | --- | --- | --- |

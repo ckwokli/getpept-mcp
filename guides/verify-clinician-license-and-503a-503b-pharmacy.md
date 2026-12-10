@@ -4,7 +4,7 @@ Before booking at a peptide therapy clinic, verify two separate public records: 
 
 ## What public records show across U.S. peptide clinics
 
-Across 653 U.S. peptide clinics in 53 cities, getpept found 1294 named clinicians, confirmed 352 active licenses directly on state licensing boards (plus 710 single-match federal NPI records), and found 34 clinics that publicly name a compounding pharmacy. Many clinics still omit a clinician’s full name or pharmacy partner online, so asking directly and checking official registries yourself takes under five minutes. For direct official board links in all 24 covered states, open our [state-by-state clinic license & 503A/503B checker](https://getpept.io/check-a-clinic/) or browse [compounding pharmacies named by clinics](https://getpept.io/pharmacies/).
+Across 678 U.S. peptide clinics in 53 cities, getpept found 1345 named clinicians, confirmed 364 active licenses directly on state licensing boards (plus 734 single-match federal NPI records), and found 34 clinics that publicly name a compounding pharmacy. Many clinics still omit a clinician’s full name or pharmacy partner online, so asking directly and checking official registries yourself takes under five minutes. For direct official board links in all 24 covered states, open our [state-by-state clinic license & 503A/503B checker](https://getpept.io/check-a-clinic/) or browse [compounding pharmacies named by clinics](https://getpept.io/pharmacies/).
 
 ## Step 1: Verify physicians (MD, DO)
 
@@ -56,7 +56,7 @@ No. The federal [NPPES NPI registry](https://npiregistry.cms.hhs.gov/) records a
 
 **How many clinician licenses has getpept confirmed?**
 
-Across 653 U.S. peptide clinics in 53 cities, getpept found 1294 named clinicians and confirmed 352 active licenses directly on state licensing boards (plus 710 single-match NPI identity records). 34 clinics publicly name at least one compounding pharmacy on their own websites.
+Across 678 U.S. peptide clinics in 53 cities, getpept found 1345 named clinicians and confirmed 364 active licenses directly on state licensing boards (plus 734 single-match NPI identity records). 34 clinics publicly name at least one compounding pharmacy on their own websites.
 
 **Not medical advice.** This guide explains how to check public licensing and pharmacy registries and makes no claims about any clinic or treatment. Talk to a licensed clinician about your own care.
 
