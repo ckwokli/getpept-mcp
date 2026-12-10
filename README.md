@@ -2,6 +2,8 @@
 
 [![getpept MCP connector](https://glama.ai/mcp/connectors/io.getpept/clinics/badges/score.svg)](https://glama.ai/mcp/connectors/io.getpept/clinics) [![ckwokli/getpept-mcp MCP server](https://glama.ai/mcp/servers/ckwokli/getpept-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ckwokli/getpept-mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/getpept-io-for-agents-ea945606/badge.svg)](https://www.tensorblock.co/mcp/servers/getpept-io-for-agents-ea945606)
+
 Official public MCP server, Agent Skill (`SKILL.md`), Agent2Agent (A2A) interface, and open dataset mirror for **[getpept.io](https://getpept.io/)** — the independent, source-checked index of U.S. peptide therapy clinics.
 
 
