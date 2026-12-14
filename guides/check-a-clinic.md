@@ -1,6 +1,6 @@
 # Check a peptide clinic by state
 
-Official state medical board, nursing board, federal NPI, 503A pharmacy, and FDA 503B verification links across 34 covered states. Across 678 audited U.S. clinics, 341 name an MD or DO and 364 of 1345 named clinicians have an active license confirmed on state boards. Ranks follow getpept’s published formula (https://getpept.io/how-we-rank.md); payment plays no part. A rank is not medical advice or an endorsement. Google rating figures are shown on the linked pages with their source and are not repeated here.
+Official state medical board, nursing board, federal NPI, 503A pharmacy, and FDA 503B verification links across 34 covered states. Across 678 audited U.S. clinics, 341 name an MD or DO and 367 of 1345 named clinicians have an active license confirmed on state boards. Ranks follow getpept’s published formula (https://getpept.io/how-we-rank.md); payment plays no part. A rank is not medical advice or an endorsement. Google rating figures are shown on the linked pages with their source and are not repeated here.
 
 ## National verification portals
 

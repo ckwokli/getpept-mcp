@@ -2,7 +2,7 @@
 
 An empirical, source-checked audit of 678 U.S. peptide therapy clinics across 53 cities in 34 states (as of December 10, 2026): physician oversight, state license confirmation rates, published monthly prices, compounding pharmacy disclosure, and the peptides clinics name most often.
 
-- **Clinical oversight:** 50% (341 of 678) publicly name an MD or DO physician. Across 1345 named clinicians, getpept confirmed 364 active state board licenses (27%) directly on state licensing portals.
+- **Clinical oversight:** 50% (341 of 678) publicly name an MD or DO physician. Across 1345 named clinicians, getpept confirmed 367 active state board licenses (27%) directly on state licensing portals.
 - **Price transparency:** 70% (474 of 678) publish at least one price on their own site or booking page. Monthly peptide plans run $49 to $1,200/month (median $299/month across 88 publishing clinics); consultation fees run $0 to $4,500 across 226 publishing clinics.
 - **Pharmacy disclosure:** 5% (34 of 678) name a compounding pharmacy on their public pages.
 - **Geographic concentration:** Florida (88), Texas (84), California (81) have the most listings. 210 listings belong to multi-location brands, and 320 local clinics also mention telehealth follow-ups.
@@ -17,7 +17,7 @@ Every figure below is read directly from clinics’ own public websites and stat
 | **NP, PA, or supervision stated** (Tier B oversight) | 235 / 678 | 35% |
 | **Other clinician credential named** (Tier C) | 24 / 678 | 4% |
 | **No individual clinician named** (Tier D) | 78 / 678 | 12% |
-| **Named clinicians with active state board license confirmed** | 364 / 1345 | 27% |
+| **Named clinicians with active state board license confirmed** | 367 / 1345 | 27% |
 | **Clinics publishing at least one price** | 474 / 678 | 70% |
 | **Clinics naming a compounding pharmacy** | 34 / 678 | 5% |
 
@@ -115,7 +115,7 @@ Counts below reflect compounds clinics explicitly name on their own websites. Li
 
 **What share of U.S. peptide therapy clinics name an MD or DO physician?**
 
-As of December 10, 2026, 341 of 678 source-checked U.S. clinics (50%) publicly name an MD or DO physician on their own websites. Across all 1345 named clinicians, getpept confirmed 364 active licenses (27%) directly on state licensing boards.
+As of December 10, 2026, 341 of 678 source-checked U.S. clinics (50%) publicly name an MD or DO physician on their own websites. Across all 1345 named clinicians, getpept confirmed 367 active licenses (27%) directly on state licensing boards.
 
 **What share of U.S. peptide clinics publish prices online, and what do monthly plans cost?**
 
