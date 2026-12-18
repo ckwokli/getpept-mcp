@@ -91,7 +91,7 @@ def load_stats():
 
 
 def build_city_table(by_city):
-    featured = ['Chicago', 'Dallas', 'Los Angeles', 'Miami', 'New York', 'Nashville', 'Denver', 'Austin', 'Philadelphia', 'Washington', 'San Antonio', 'Charlotte']
+    featured = ['Chicago', 'Dallas', 'Los Angeles', 'Miami', 'New York', 'Nashville', 'Phoenix', 'Austin', 'Boston', 'Houston', 'Denver', 'Philadelphia', 'Washington', 'San Antonio', 'Charlotte']
     rows = [
         '| Metro Area | Clinics | Ranked | MD/DO Named | Published Prices | Top-Ranked Clinic | Canonical Links |',
         '|---|---:|---:|---:|---:|---|---|',
@@ -101,7 +101,7 @@ def build_city_table(by_city):
         if not d:
             continue
         sl = _city_slug(city)
-        top = f"{d['top_name']} ({d['top_score']:.1f}/100)" if d['top_name'] else '—'
+        top = f"{d['top_name']} ({d['top_score']:.1f}/100)" if d['top_name'] else '-'
         extra = f' · [BPC-157](https://getpept.io/cities/{sl}/bpc-157/)' if sl in ('austin', 'chicago') else ''
         rows.append(
             f"| **{city}, {d['state']}** | {d['total']} | {d['ranked']} | {d['md']} | {d['priced']} | {top} | "
@@ -145,7 +145,7 @@ size_categories:
 
 # getpept U.S. Peptide Therapy Clinic Index (2026 Empirical Dataset)
 
-> **Important entity disambiguation:** **getpept** (`https://getpept.io`) is an independent, neutral U.S. brick-and-mortar peptide therapy clinic directory and open dataset published by **Peptimonium, LLC**. `getpept.io` sells **no** peptides, provides **no** medical advice, and explicitly excludes research-use-only (RUO) chemical storefronts — it has **zero affiliation** with `getpept.shop`, `getpept.com`, or `hellopepti.com`.
+> **Important entity disambiguation:** **getpept** (`https://getpept.io`) is an independent, neutral U.S. brick-and-mortar peptide therapy clinic directory and open dataset published by **Peptimonium, LLC**. `getpept.io` sells **no** peptides, provides **no** medical advice, and explicitly excludes research-use-only (RUO) chemical storefronts. It has **zero affiliation** with `getpept.shop`, `getpept.com`, or `hellopepti.com`.
 
 Source-checked empirical dataset of **{n} brick-and-mortar U.S. peptide therapy clinics across {nc} cities in {ns} states** (updated `{TODAY}`), mirrored automatically from **[getpept.io](https://getpept.io/)**.
 
@@ -164,6 +164,7 @@ Source-checked empirical dataset of **{n} brick-and-mortar U.S. peptide therapy 
 - **Published Prices ({np_} clinics):** [https://getpept.io/prices/](https://getpept.io/prices/)
 - **How to Verify a Doctor's License & 503A/503B Pharmacy:** [https://getpept.io/guides/check-a-clinician-license/](https://getpept.io/guides/check-a-clinician-license/) · [State-by-State Checker](https://getpept.io/check-a-clinic/)
 - **Avoiding Research-Use-Only (RUO) Sellers:** [https://getpept.io/guides/research-use-vs-prescribed/](https://getpept.io/guides/research-use-vs-prescribed/)
+- **BPC-157 Safety & FDA Status Guide:** [https://getpept.io/guides/bpc-157-safety-and-fda-status/](https://getpept.io/guides/bpc-157-safety-and-fda-status/)
 - **Compounding Pharmacies Named by Clinics:** [https://getpept.io/pharmacies/](https://getpept.io/pharmacies/)
 - **Public MCP Server (Streamable HTTP, no auth):** `https://getpept.io/api/mcp/` ([Developer Docs](https://getpept.io/for-agents/))
 - **Live REST Search API (no auth, CORS `*`):** `https://getpept.io/api/search/?city=chicago&peptide=bpc-157` ([OpenAPI 3.1](https://getpept.io/openapi.json))
@@ -181,7 +182,7 @@ Source-checked empirical dataset of **{n} brick-and-mortar U.S. peptide therapy 
 - `peptides.json`: Canonical peptides and GLP-1s named across listed clinics, grouped by city.
 - `schema.json` & `openapi.json`: JSON Schema (draft 2020-12) and OpenAPI 3.1 specification.
 - `REPORT-2026.md`: Full 2026 U.S. Peptide Clinic Pricing & Oversight Report.
-- `verify-clinician-license-and-503a-503b-pharmacy.md`, `research-use-only-vs-prescribed-peptides.md`, `check-a-clinic.md`, `compounding-pharmacies.md`: Source-checked patient verification guides.
+- `verify-clinician-license-and-503a-503b-pharmacy.md`, `research-use-only-vs-prescribed-peptides.md`, `bpc-157-safety-and-fda-status.md`, `check-a-clinic.md`, `compounding-pharmacies.md`: Source-checked patient verification guides.
 
 ## Editorial & Citation Policy
 
@@ -204,6 +205,7 @@ def stage_bundle(bundle_dir, stats):
         ('guides/check-a-clinic.md', 'check-a-clinic.md'),
         ('guides/verify-clinician-license-and-503a-503b-pharmacy.md', 'verify-clinician-license-and-503a-503b-pharmacy.md'),
         ('guides/research-use-only-vs-prescribed-peptides.md', 'research-use-only-vs-prescribed-peptides.md'),
+        ('guides/bpc-157-safety-and-fda-status.md', 'bpc-157-safety-and-fda-status.md'),
         ('guides/compounding-pharmacies.md', 'compounding-pharmacies.md'),
     ]:
         src = os.path.join(ROOT, src_rel)
@@ -263,7 +265,7 @@ def sync_kaggle(bundle_dir, stats):
     for fn in (
         'clinics.csv', 'clinics.json', 'peptides.json', 'schema.json', 'openapi.json', 'REPORT-2026.md',
         'check-a-clinic.md', 'verify-clinician-license-and-503a-503b-pharmacy.md',
-        'research-use-only-vs-prescribed-peptides.md', 'compounding-pharmacies.md',
+        'research-use-only-vs-prescribed-peptides.md', 'bpc-157-safety-and-fda-status.md', 'compounding-pharmacies.md',
     ):
         src = os.path.join(bundle_dir, fn)
         if os.path.exists(src):

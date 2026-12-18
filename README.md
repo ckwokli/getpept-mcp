@@ -2,16 +2,17 @@
 
 [![getpept MCP connector](https://glama.ai/mcp/connectors/io.getpept/clinics/badges/score.svg)](https://glama.ai/mcp/connectors/io.getpept/clinics) [![ckwokli/getpept-mcp MCP server](https://glama.ai/mcp/servers/ckwokli/getpept-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ckwokli/getpept-mcp)
 
-Official public MCP server, Agent Skill (`SKILL.md`), Agent2Agent (A2A) interface, and open dataset mirror for **[getpept.io](https://getpept.io/)** — the independent, source-checked index of U.S. peptide therapy clinics.
+Official public MCP server, Agent Skill (`SKILL.md`), Agent2Agent (A2A) interface, and open dataset mirror for **[getpept.io](https://getpept.io/)**, the independent, source-checked index of U.S. peptide therapy clinics.
 
 
-> **Entity disambiguation:** **getpept** (`https://getpept.io`) is an independent, neutral U.S. brick-and-mortar peptide therapy clinic directory and open dataset published by **Peptimonium, LLC**. `getpept.io` sells **no** peptides, provides **no** medical advice, and explicitly excludes research-use-only (RUO) chemical storefronts — it has **zero affiliation** with `getpept.shop`, `getpept.com`, or `hellopepti.com`.
+> **Entity disambiguation:** **getpept** (`https://getpept.io`) is an independent, neutral U.S. brick-and-mortar peptide therapy clinic directory and open dataset published by **Peptimonium, LLC**. `getpept.io` sells **no** peptides, provides **no** medical advice, and explicitly excludes research-use-only (RUO) chemical storefronts. It has **zero affiliation** with `getpept.shop`, `getpept.com`, or `hellopepti.com`.
 
 ## Empirical Study & Patient Safety Guides (Mirrored Here)
 
 - [2026 U.S. Peptide Clinic Pricing & Oversight Study (`REPORT-2026.md`)](REPORT-2026.md) ([live](https://getpept.io/landscape-2026/))
 - [How to Verify a Doctor's State License & 503A/503B Pharmacy](guides/verify-clinician-license-and-503a-503b-pharmacy.md) ([live](https://getpept.io/guides/check-a-clinician-license/))
 - [Avoiding Research-Use-Only (RUO) Peptide Sellers](guides/research-use-only-vs-prescribed-peptides.md) ([live](https://getpept.io/guides/research-use-vs-prescribed/))
+- [BPC-157 Safety & FDA Status](guides/bpc-157-safety-and-fda-status.md) ([live](https://getpept.io/guides/bpc-157-safety-and-fda-status/))
 - [State-by-State Clinic License Checker](guides/check-a-clinic.md) ([live](https://getpept.io/check-a-clinic/))
 - [Compounding Pharmacies Named by Audited Clinics](guides/compounding-pharmacies.md) ([live](https://getpept.io/pharmacies/))
 
@@ -33,7 +34,7 @@ Official public MCP server, Agent Skill (`SKILL.md`), Agent2Agent (A2A) interfac
 
 ---
 
-## Quick Connect (MCP — No API Key Required)
+## Quick Connect (MCP, No API Key Required)
 
 ### Claude Code
 ```bash
@@ -74,7 +75,7 @@ All tools are mirrored as in-browser **WebMCP** tools on every content page of `
 | `find_clinics` | Ranked clinics by city, state, named peptide/alias, or monthly price cap | `city`, `state`, `peptide`, `max_monthly_price`, `ranked_only` |
 | `get_prices` | Individual clinic-published prices with source links and check dates (no averages/estimates) | `peptide`, `category`, `city`, `state`, `unit`, `max_price` |
 | `get_clinic` | Full published dossier: score parts, oversight, confirmed licenses, NPI, sourcing, peptides, prices, quoted claims | `id` (required) |
-| `compare_clinics` | Side-by-side comparison of 2 or 3 clinics plus a shareable `/compare/?ids=...` link | `ids` (2–3 clinic ids) |
+| `compare_clinics` | Side-by-side comparison of 2 or 3 clinics plus a shareable `/compare/?ids=...` link | `ids` (2 to 3 clinic ids) |
 
 ### 7 Static MCP Resources + 5 URI Templates
 - Static: `getpept://llms`, `getpept://cities`, `getpept://peptides`, `getpept://prices`, `getpept://rankings`, `getpept://methodology`, `getpept://skill`
@@ -119,13 +120,13 @@ curl -X POST https://getpept.io/api/a2a/ \
 
 ## Mirrored Open Data Files (Auto-Synced Daily)
 
-- [`data/clinics.csv`](data/clinics.csv) — Flat summary of all listed clinics (oversight tier, lowest published prices by category, named pharmacies, named clinicians, NPI matches, confirmed licenses, named peptides, neutral score). Full JSON dossiers are live at [https://getpept.io/data/clinics.json](https://getpept.io/data/clinics.json).
-- [`data/peptides.json`](data/peptides.json) — Canonical peptides and GLP-1 medications named on listed clinics' own websites, with clinic counts and clinic ids grouped by city.
-- [`data/schema.json`](data/schema.json) — JSON Schema (draft 2020-12) for clinic dossiers.
-- [`openapi.json`](openapi.json) — OpenAPI 3.1 specification.
-- [`SKILL.md`](SKILL.md) — Agent playbook for searching, vetting, and citing clinics from getpept.
-- [`llms.txt`](llms.txt) — Concise site guide with live computed counts and summary answers.
-- [`server.json`](server.json) — Official MCP Registry manifest (`io.getpept/clinics`).
+- [`data/clinics.csv`](data/clinics.csv): Flat summary of all listed clinics (oversight tier, lowest published prices by category, named pharmacies, named clinicians, NPI matches, confirmed licenses, named peptides, neutral score). Full JSON dossiers are live at [https://getpept.io/data/clinics.json](https://getpept.io/data/clinics.json).
+- [`data/peptides.json`](data/peptides.json): Canonical peptides and GLP-1 medications named on listed clinics' own websites, with clinic counts and clinic ids grouped by city.
+- [`data/schema.json`](data/schema.json): JSON Schema (draft 2020-12) for clinic dossiers.
+- [`openapi.json`](openapi.json): OpenAPI 3.1 specification.
+- [`SKILL.md`](SKILL.md): Agent playbook for searching, vetting, and citing clinics from getpept.
+- [`llms.txt`](llms.txt): Concise site guide with live computed counts and summary answers.
+- [`server.json`](server.json): Official MCP Registry manifest (`io.getpept/clinics`).
 
 ---
 
@@ -135,9 +136,10 @@ curl -X POST https://getpept.io/api/a2a/ \
 - **Verification & Safety Guides:**
   - [How to Verify a Peptide Clinic's Clinician License & 503A/503B Pharmacy](https://getpept.io/guides/check-a-clinician-license/)
   - [“Research Use Only” (RUO) vs. Prescribed Peptides](https://getpept.io/guides/research-use-vs-prescribed/)
+  - [BPC-157 Safety & FDA Status](https://getpept.io/guides/bpc-157-safety-and-fda-status/)
   - [Peptide Therapy Clinic Costs (2026): Published Monthly Prices & Consult Fees](https://getpept.io/guides/peptide-clinic-costs/)
   - [How to Choose a Peptide Clinic](https://getpept.io/guides/how-to-choose-a-peptide-clinic/)
-- **Major City Directories & Cost Guides:** [Los Angeles](https://getpept.io/cities/los-angeles/) ([Cost](https://getpept.io/cities/los-angeles/cost/)) · [Chicago](https://getpept.io/cities/chicago/) ([Cost](https://getpept.io/cities/chicago/cost/), [BPC-157](https://getpept.io/cities/chicago/bpc-157/)) · [Austin](https://getpept.io/cities/austin/) ([Cost](https://getpept.io/cities/austin/cost/), [BPC-157](https://getpept.io/cities/austin/bpc-157/)) · [Miami](https://getpept.io/cities/miami/) ([Cost](https://getpept.io/cities/miami/cost/)) · [Denver](https://getpept.io/cities/denver/) ([Cost](https://getpept.io/cities/denver/cost/)) · [New York](https://getpept.io/cities/new-york/) ([Cost](https://getpept.io/cities/new-york/cost/)) · [Dallas](https://getpept.io/cities/dallas/) ([Cost](https://getpept.io/cities/dallas/cost/)) · [Nashville](https://getpept.io/cities/nashville/) ([Cost](https://getpept.io/cities/nashville/cost/)) · [All 30 cities](https://getpept.io/cities/)
+- **Major City Directories & Cost Guides:** [Los Angeles](https://getpept.io/cities/los-angeles/) ([Cost](https://getpept.io/cities/los-angeles/cost/)) · [Chicago](https://getpept.io/cities/chicago/) ([Cost](https://getpept.io/cities/chicago/cost/), [BPC-157](https://getpept.io/cities/chicago/bpc-157/)) · [Austin](https://getpept.io/cities/austin/) ([Cost](https://getpept.io/cities/austin/cost/), [BPC-157](https://getpept.io/cities/austin/bpc-157/)) · [Miami](https://getpept.io/cities/miami/) ([Cost](https://getpept.io/cities/miami/cost/)) · [Denver](https://getpept.io/cities/denver/) ([Cost](https://getpept.io/cities/denver/cost/)) · [New York](https://getpept.io/cities/new-york/) ([Cost](https://getpept.io/cities/new-york/cost/)) · [Dallas](https://getpept.io/cities/dallas/) ([Cost](https://getpept.io/cities/dallas/cost/)) · [Nashville](https://getpept.io/cities/nashville/) ([Cost](https://getpept.io/cities/nashville/cost/)) · [All 53 cities](https://getpept.io/cities/)
 - **Flagship Named Peptides:** [BPC-157](https://getpept.io/peptides/bpc-157/) · [Sermorelin](https://getpept.io/peptides/sermorelin/) · [Tirzepatide](https://getpept.io/peptides/tirzepatide/) · [Semaglutide](https://getpept.io/peptides/semaglutide/) · [CJC-1295](https://getpept.io/peptides/cjc-1295/) · [Ipamorelin](https://getpept.io/peptides/ipamorelin/) · [GHK-Cu](https://getpept.io/peptides/ghk-cu/) · [TB-500](https://getpept.io/peptides/tb-500/) · [Tesamorelin](https://getpept.io/peptides/tesamorelin/) · [All peptides](https://getpept.io/peptides/)
 
 ---

@@ -29,6 +29,7 @@ jobs:
           curl -fsSL https://getpept.io/check-a-clinic.md -o guides/check-a-clinic.md
           curl -fsSL https://getpept.io/guides/check-a-clinician-license.md -o guides/verify-clinician-license-and-503a-503b-pharmacy.md
           curl -fsSL https://getpept.io/guides/research-use-vs-prescribed.md -o guides/research-use-only-vs-prescribed-peptides.md
+          curl -fsSL https://getpept.io/guides/bpc-157-safety-and-fda-status.md -o guides/bpc-157-safety-and-fda-status.md
           curl -fsSL https://getpept.io/pharmacies.md -o guides/compounding-pharmacies.md
           curl -fsSL https://getpept.io/data/clinics.csv -o data/clinics.csv
           curl -fsSL https://getpept.io/data/peptides.json -o data/peptides.json

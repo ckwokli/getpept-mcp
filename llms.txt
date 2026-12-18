@@ -53,6 +53,7 @@ Every number and date below is computed from the published dataset (version 2026
 - [Compounding pharmacies named by clinics](https://getpept.io/pharmacies/): 503A and 503B pharmacies publicly named on listed clinics' sites, with clinic sourcing links
 - [How to verify a peptide clinic doctor's license & 503A/503B pharmacy](https://getpept.io/guides/check-a-clinician-license/) ([Markdown](https://getpept.io/guides/check-a-clinician-license.md)): step-by-step verification via state medical boards, DocInfo, Nursys, CMS NPI, NABP Safe.Pharmacy, and FDA 503B outsourcing facility lists
 - [Research-use-only (RUO) vs. prescribed peptides](https://getpept.io/guides/research-use-vs-prescribed/) ([Markdown](https://getpept.io/guides/research-use-vs-prescribed.md)): how patients avoid gray-market RUO sellers and choose a licensed medical clinic
+- [BPC-157 safety and FDA status](https://getpept.io/guides/bpc-157-safety-and-fda-status/) ([Markdown](https://getpept.io/guides/bpc-157-safety-and-fda-status.md)): regulatory facts on BPC-157 (not FDA-approved, compounding limits, WADA listing) and how to verify a clinic and pharmacy
 - City × peptide pages: /cities/{city-slug}/{peptide-slug}/ for flagship peptides (BPC-157, sermorelin, GHK-Cu, CJC-1295, ipamorelin, TB-500, PT-141, tesamorelin, semaglutide, tirzepatide) in every city where audited clinics name them
 - [Methodology](https://getpept.io/methodology/): inclusion rules, flags, what is not checked
 - [FAQ](https://getpept.io/faq/): short answers
