@@ -25,8 +25,17 @@ def _city_slug(name):
     return re.sub(r'[^a-z0-9]+', '-', (name or '').strip().lower()).strip('-')
 
 
+def states_phrase(states):
+    sts = {s for s in states if s}
+    if 'DC' in sts:
+        n_st = len(sts) - 1
+        return 'D.C.' if n_st == 0 else f'{n_st} states and D.C.'
+    return f'{len(sts)} states'
+
+
 def load_stats():
     csv_path = os.path.join(ROOT, 'data', 'clinics.csv')
+    agg_path = os.path.join(ROOT, 'data', 'aggregates.json')
     n_clinics, cities, states = 0, set(), set()
     n_ranked = n_priced = n_md = n_licensed_clinics = n_licensed_people = 0
     by_city = defaultdict(lambda: {'total': 0, 'ranked': 0, 'md': 0, 'priced': 0, 'state': '', 'min_mo': None, 'top_name': None, 'top_score': -1.0})
@@ -77,15 +86,28 @@ def load_stats():
                         except ValueError:
                             pass
 
+    agg_nat = {}
+    if os.path.exists(agg_path):
+        try:
+            with open(agg_path, encoding='utf-8') as f:
+                agg_nat = (json.load(f) or {}).get('national') or {}
+        except Exception:
+            agg_nat = {}
+
     return {
         'n_clinics': n_clinics,
         'n_cities': len(cities),
         'n_states': len(states),
+        'states_phrase': agg_nat.get('states_label') or states_phrase(states),
         'n_ranked': n_ranked,
         'n_priced': n_priced,
         'n_md': n_md,
         'n_licensed_clinics': n_licensed_clinics,
         'n_licensed_people': n_licensed_people,
+        'n_pep_cat_price': agg_nat.get('clinics_peptide_price_any_unit'),
+        'n_mon_pep_clinics': agg_nat.get('clinics_monthly_peptide_price'),
+        'mon_row_median': agg_nat.get('monthly_peptide_row_median_usd'),
+        'mon_clinic_min_median': agg_nat.get('monthly_peptide_clinic_min_median_usd'),
         'by_city': by_city,
     }
 
@@ -113,7 +135,7 @@ def build_city_table(by_city):
 def build_hf_readme(stats):
     n = stats['n_clinics']
     nc = stats['n_cities']
-    ns = stats['n_states']
+    st_phrase = stats['states_phrase']
     nr = stats['n_ranked']
     np_ = stats['n_priced']
     nmd = stats['n_md']
@@ -121,6 +143,18 @@ def build_hf_readme(stats):
     pct_priced = round(100 * np_ / n) if n else 0
     pct_md = round(100 * nmd / n) if n else 0
     city_tbl = build_city_table(stats['by_city'])
+    funnel_bits = f'{np_} of {n} clinics ({pct_priced}%) publish at least one price online'
+    if stats.get('n_pep_cat_price') and stats.get('n_mon_pep_clinics'):
+        funnel_bits = (
+            f"{np_} of {n} clinics ({pct_priced}%) publish at least one price online, "
+            f"{stats['n_pep_cat_price']} publish peptide-program pricing in any unit, and "
+            f"{stats['n_mon_pep_clinics']} publish monthly peptide plan pricing"
+        )
+    if stats.get('mon_row_median') and stats.get('mon_clinic_min_median'):
+        funnel_bits += (
+            f" (monthly peptide median: ${stats['mon_row_median']}/mo across all rows vs. "
+            f"${stats['mon_clinic_min_median']}/mo across clinic minimums)"
+        )
     return f"""---
 language:
 - en
@@ -147,14 +181,14 @@ size_categories:
 
 > **Important entity disambiguation:** **getpept** (`https://getpept.io`) is an independent, neutral U.S. brick-and-mortar peptide therapy clinic directory and open dataset published by **Peptimonium, LLC**. `getpept.io` sells **no** peptides, provides **no** medical advice, and explicitly excludes research-use-only (RUO) chemical storefronts. It has **zero affiliation** with `getpept.shop`, `getpept.com`, or `hellopepti.com`.
 
-Source-checked empirical dataset of **{n} brick-and-mortar U.S. peptide therapy clinics across {nc} cities in {ns} states** (updated `{TODAY}`), mirrored automatically from **[getpept.io](https://getpept.io/)**.
+Source-checked empirical dataset of **{n} brick-and-mortar U.S. peptide therapy clinics across {nc} cities in {st_phrase}** (updated `{TODAY}`), mirrored automatically from **[getpept.io](https://getpept.io/)**.
 
 ## 2026 Empirical Findings (Source-Checked Live Data)
 
-- **Audited U.S. clinics:** {n} brick-and-mortar locations across {nc} cities and {ns} states ({nr} ranked by one published 65/35 clinical-evidence formula; paid status is never an input).
+- **Source-checked U.S. clinics:** {n} brick-and-mortar locations across {nc} cities and {st_phrase} ({nr} ranked by one published 65/35 clinical-evidence formula; paid status is never an input).
 - **Physician oversight:** {nmd} of {n} clinics ({pct_md}%) publicly name an MD or DO on their own website.
 - **Confirmed state licenses:** {nlic} active clinician licenses verified directly on official state medical and nursing board lookups (see [State-by-State License & 503A/503B Checker](https://getpept.io/check-a-clinic/)).
-- **Price transparency:** {np_} of {n} clinics ({pct_priced}%) publish at least one price online, each stored with its source page and check date ([Compare Published Prices](https://getpept.io/prices/)).
+- **Price transparency:** {funnel_bits}, each stored with its source page and check date ([Compare Published Prices](https://getpept.io/prices/)).
 - **Zero RUO vendors:** Any site selling "research use only" or "not for human consumption" vials is excluded ([RUO vs. Prescribed Peptides Guide](https://getpept.io/guides/research-use-vs-prescribed/)).
 
 ## Canonical Directory, Safety Guides & Machine Endpoints
@@ -177,7 +211,8 @@ Source-checked empirical dataset of **{n} brick-and-mortar U.S. peptide therapy 
 
 ## Files Included
 
-- `clinics.csv`: Flat clinic summary (location, oversight tier, confirmed active state board licenses, NPI match count, named pharmacies, lowest published prices by category, named peptides, neutral 65/35 score).
+- `aggregates.csv` & `aggregates.json`: PII-free national, state, and city aggregate counts and pricing medians (licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+- `clinics.csv`: Flat clinic summary (location, oversight tier, confirmed active state board licenses, NPI match count, named pharmacies, lowest published prices by category, named peptides, neutral 65/35 score; per-clinic data remains under getpept terms).
 - `clinics.json`: Full clinic dossiers with source URLs and check dates for every fact.
 - `peptides.json`: Canonical peptides and GLP-1s named across listed clinics, grouped by city.
 - `schema.json` & `openapi.json`: JSON Schema (draft 2020-12) and OpenAPI 3.1 specification.
@@ -186,7 +221,7 @@ Source-checked empirical dataset of **{n} brick-and-mortar U.S. peptide therapy 
 
 ## Editorial & Citation Policy
 
-Published by **Peptimonium, LLC** at [getpept.io](https://getpept.io/). Paid status never affects rank.
+Published by **Peptimonium, LLC** at [getpept.io](https://getpept.io/). Paid status never affects rank. PII-free summary tables (`aggregates.csv`, `aggregates.json`) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); full clinic dossiers remain under [getpept.io/data/](https://getpept.io/data/) reuse terms.
 
 **Cite as:**
 > getpept. (2026). *getpept U.S. Peptide Therapy Clinic Index* (updated {TODAY}). https://getpept.io/data/
@@ -197,6 +232,8 @@ def stage_bundle(bundle_dir, stats):
     os.makedirs(bundle_dir, exist_ok=True)
     for src_rel, dst_name in [
         ('data/clinics.csv', 'clinics.csv'),
+        ('data/aggregates.csv', 'aggregates.csv'),
+        ('data/aggregates.json', 'aggregates.json'),
         ('data/peptides.json', 'peptides.json'),
         ('data/schema.json', 'schema.json'),
         ('openapi.json', 'openapi.json'),
@@ -256,14 +293,14 @@ def sync_kaggle(bundle_dir, stats):
         'title': 'U.S. Peptide Therapy Clinics & Prices (getpept)',
         'id': f'{user}/{slug}',
         'licenses': [{'name': 'other'}],
-        'subtitle': f"Source-checked index of {stats['n_clinics']} U.S. peptide clinics in {stats['n_cities']} cities ({stats['n_states']} states)",
+        'subtitle': f"Source-checked index of {stats['n_clinics']} U.S. peptide clinics in {stats['n_cities']} cities ({stats['states_phrase']})",
         'description': readme_body,
         'keywords': ['healthcare', 'medical', 'pricing', 'united states', 'public health'],
     }
     kdir = os.path.join(bundle_dir, '_kaggle')
     os.makedirs(kdir, exist_ok=True)
     for fn in (
-        'clinics.csv', 'clinics.json', 'peptides.json', 'schema.json', 'openapi.json', 'REPORT-2026.md',
+        'aggregates.csv', 'aggregates.json', 'clinics.csv', 'clinics.json', 'peptides.json', 'schema.json', 'openapi.json', 'REPORT-2026.md',
         'check-a-clinic.md', 'verify-clinician-license-and-503a-503b-pharmacy.md',
         'research-use-only-vs-prescribed-peptides.md', 'bpc-157-safety-and-fda-status.md', 'compounding-pharmacies.md',
     ):
@@ -302,7 +339,7 @@ def sync_zenodo(bundle_dir, stats):
     dep = json.loads(urllib.request.urlopen(req, timeout=30).read().decode())
     dep_id = dep['id']
     bucket_url = dep['links']['bucket']
-    for fn in ('clinics.csv', 'clinics.json', 'peptides.json', 'schema.json', 'REPORT-2026.md'):
+    for fn in ('aggregates.csv', 'aggregates.json', 'clinics.csv', 'clinics.json', 'peptides.json', 'schema.json', 'REPORT-2026.md'):
         p = os.path.join(bundle_dir, fn)
         if os.path.exists(p):
             with open(p, 'rb') as f:
@@ -314,7 +351,7 @@ def sync_zenodo(bundle_dir, stats):
             'upload_type': 'dataset',
             'description': (
                 f"Source-checked open dataset of {stats['n_clinics']} U.S. peptide therapy clinics across "
-                f"{stats['n_cities']} cities in {stats['n_states']} states from https://getpept.io/."
+                f"{stats['n_cities']} cities in {stats['states_phrase']} from https://getpept.io/."
             ),
             'creators': [{'name': 'getpept (Peptimonium, LLC)', 'affiliation': 'Peptimonium, LLC'}],
             'keywords': ['peptide therapy', 'healthcare pricing', 'medical oversight', 'compounding pharmacy', 'open dataset'],
