@@ -326,6 +326,20 @@
      ],
      "description": "The publishable parts of the deeper profile re-read at the source on checked_at: public-review themes (each a paraphrase with a support word and dated example links), review platforms other than Google, business facts from the clinic's own site or a government record, and named pharmacies. null when the clinic has nothing publishable."
     },
+    "business_category": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "enum": [
+      "Medical Clinic",
+      "Med Spa",
+      "Longevity / Functional Practice",
+      "Wellness / Fitness Hybrid",
+      null
+     ],
+     "description": "Practice category derived from website service disclosures and public metadata."
+    },
     "peptides_named": {
      "type": "array",
      "description": "Peptides and GLP-1 medications named on the clinic's own website (or a brand-wide statement on that site) as of checked_at, matched against the canonical list. Omitted when no name was confirmed on the clinic's own site. getpept lists what a clinic names; whether a treatment is right for a person is for a licensed clinician.",

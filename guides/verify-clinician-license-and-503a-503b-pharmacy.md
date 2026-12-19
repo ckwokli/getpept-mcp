@@ -4,7 +4,7 @@ Before booking at a peptide therapy clinic, verify two separate public records: 
 
 ## What public records show across U.S. peptide clinics
 
-Across 678 U.S. peptide clinics in 53 cities, getpept found 1345 named clinicians, confirmed 367 active licenses directly on state licensing boards (plus 734 single-match federal NPI records), and found 34 clinics that publicly name a compounding pharmacy. Many clinics still omit a clinician’s full name or pharmacy partner online, so asking directly and checking official registries yourself takes under five minutes. For direct official board links in all 24 covered states, open our [state-by-state clinic license & 503A/503B checker](https://getpept.io/check-a-clinic/) or browse [compounding pharmacies named by clinics](https://getpept.io/pharmacies/).
+Across 706 U.S. peptide clinics in 53 cities, getpept found 1401 named clinician entries, confirmed 376 active licenses directly on state licensing boards across 233 clinics (plus 759 single-match federal NPI records), and found 35 clinics that publicly name a compounding pharmacy. Many clinics still omit a clinician’s full name or pharmacy partner online, so asking directly and checking official registries yourself takes under five minutes. For direct official board links across 33 states and D.C., open our [state-by-state clinic license & 503A/503B checker](https://getpept.io/check-a-clinic/) or browse [compounding pharmacies named by clinics](https://getpept.io/pharmacies/).
 
 ## Step 1: Verify physicians (MD, DO)
 
@@ -40,6 +40,8 @@ For injectable or sterile compounded peptides, confirm that the dispensing pharm
 - A real clinic evaluation and written prescription, never direct-to-cart “research use only” vials.
 - For compounded injectables, documented sterile compounding compliance (USP <797> or 503B cGMP) and a matching lot number on any batch-specific third-party COA.
 
+Compare the clinician records at clinics listing [tesamorelin](https://getpept.io/peptides/tesamorelin/) or [TB-500](https://getpept.io/peptides/tb-500/). See [how to choose a clinic](https://getpept.io/guides/how-to-choose-a-peptide-clinic/) and [what to ask before booking](https://getpept.io/guides/questions-to-ask/).
+
 ## Common verification questions
 
 **How do I verify a peptide clinic doctor’s state license?**
@@ -56,13 +58,13 @@ No. The federal [NPPES NPI registry](https://npiregistry.cms.hhs.gov/) records a
 
 **How many clinician licenses has getpept confirmed?**
 
-Across 678 U.S. peptide clinics in 53 cities, getpept found 1345 named clinicians and confirmed 367 active licenses directly on state licensing boards (plus 734 single-match NPI identity records). 34 clinics publicly name at least one compounding pharmacy on their own websites.
+Across 706 U.S. peptide clinics in 53 cities, getpept found 1401 named clinician entries and confirmed 376 active licenses on state licensing boards across 233 clinics (plus 759 single-match NPI identity records). 35 clinics publicly name at least one compounding pharmacy on their own websites.
 
 **Not medical advice.** This guide explains how to check public licensing and pharmacy registries and makes no claims about any clinic or treatment. Talk to a licensed clinician about your own care.
 
 [Next: “Research use only” vs prescribed →](https://getpept.io/guides/research-use-vs-prescribed/) [See the rankings](https://getpept.io/rankings/)
 
-Updated December 10, 2026 · getpept editorial
+Updated December 18, 2026 · getpept editorial
 
 ---
 Source page: https://getpept.io/guides/check-a-clinician-license/
