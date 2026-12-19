@@ -1,7 +1,7 @@
 scope,code,label,state,clinic_count,tier_a_md_do,priced_any_count,monthly_peptide_clinics,monthly_peptide_clinic_min_median_usd,clinician_entries,confirmed_active_licenses,clinics_with_confirmed_license,clinics_naming_pharmacy
-national,US,33 states and D.C.,,706,347,495,89,200,1401,376,233,35
+national,US,33 states and D.C.,,706,347,495,89,200,1402,376,233,35
 state,FL,Florida,FL,93,50,64,12,250,160,104,61,7
-state,TX,Texas,TX,86,54,66,11,199,162,89,51,5
+state,TX,Texas,TX,86,54,66,11,199,163,89,51,5
 state,CA,California,CA,83,47,60,10,250,166,64,48,1
 state,AZ,Arizona,AZ,46,10,32,4,225,74,0,0,2
 state,IL,Illinois,IL,37,19,25,10,200,74,45,26,0
@@ -37,7 +37,7 @@ state,SC,South Carolina,SC,2,1,2,2,250,4,0,0,0
 city,chicago,"Chicago, IL",IL,37,19,25,10,200,74,45,26,0
 city,new-york,"New York, NY",NY,37,24,20,3,250,69,14,11,1
 city,phoenix,"Phoenix, AZ",AZ,33,7,21,0,,59,0,0,2
-city,dallas,"Dallas, TX",TX,27,21,20,4,155,55,28,18,0
+city,dallas,"Dallas, TX",TX,27,21,20,4,155,56,28,18,0
 city,tampa,"Tampa, FL",FL,27,14,18,5,200,49,32,20,3
 city,miami,"Miami, FL",FL,26,14,18,4,275,36,22,15,1
 city,atlanta,"Atlanta, GA",GA,24,16,16,3,199,52,0,0,1

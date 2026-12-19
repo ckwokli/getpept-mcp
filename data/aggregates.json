@@ -16,7 +16,7 @@
   "tier_b_np_pa_or_sup": 250,
   "tier_c_other_doc": 28,
   "tier_d_none_named": 81,
-  "clinician_entries": 1401,
+  "clinician_entries": 1402,
   "confirmed_active_licenses": 376,
   "clinics_with_confirmed_license": 233,
   "clinics_naming_pharmacy": 35,
@@ -53,7 +53,7 @@
    "monthly_peptide_min_usd": 49.0,
    "monthly_peptide_max_usd": 1200.0,
    "monthly_peptide_clinic_min_median_usd": 199,
-   "clinician_entries": 162,
+   "clinician_entries": 163,
    "confirmed_licenses": 89,
    "clinics_with_confirmed_license": 51,
    "named_pharmacy_clinics": 5
@@ -599,7 +599,7 @@
    "monthly_peptide_min_usd": 49.0,
    "monthly_peptide_max_usd": 335.0,
    "monthly_peptide_clinic_min_median_usd": 155,
-   "clinician_entries": 55,
+   "clinician_entries": 56,
    "confirmed_licenses": 28,
    "clinics_with_confirmed_license": 18,
    "named_pharmacy_clinics": 0

@@ -2,7 +2,7 @@
  "name": "getpept — Peptides named on U.S. clinic websites",
  "version": "2026.12.18",
  "generated_at": "2026-12-18T18:10:31-06:00",
- "checked_date": "2026-12-18",
+ "checked_date": "2026-12-19",
  "note": "getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See https://getpept.io/guides/research-use-vs-prescribed/.",
  "groups": {
   "peptide": "Peptides",
@@ -22,7 +22,7 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 413,
+   "clinic_count": 414,
    "city_count": 52,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
@@ -55,6 +55,7 @@
      "forever-glow-aesthetics-wellness-leander-tx"
     ],
     "baltimore": [
+     "chesapeake-express-iv-wellness-and-aesthetics-annapolis-md",
      "her-health-lab-westminster-md",
      "sandel-duggal-center-for-plastic-surgery-annapolis-md",
      "belcara-health-baltimore-md",
@@ -2317,7 +2318,7 @@
     "TB 500",
     "TB500"
    ],
-   "clinic_count": 248,
+   "clinic_count": 249,
    "city_count": 47,
    "page_url": "https://getpept.io/peptides/tb-500/",
    "clinics_by_city": {
@@ -2345,6 +2346,7 @@
      "forever-glow-aesthetics-wellness-leander-tx"
     ],
     "baltimore": [
+     "chesapeake-express-iv-wellness-and-aesthetics-annapolis-md",
      "sandel-duggal-center-for-plastic-surgery-annapolis-md",
      "meg-fox-aesthetics-annapolis-md",
      "maryland-wellness-aesthetics-crofton-md"
@@ -3643,7 +3645,7 @@
     "AOD 9604",
     "AOD9604"
    ],
-   "clinic_count": 133,
+   "clinic_count": 134,
    "city_count": 42,
    "page_url": "https://getpept.io/peptides/aod-9604/",
    "clinics_by_city": {
@@ -3775,6 +3777,7 @@
     ],
     "orlando": [
      "rejuvenate-wellness-center-orlando-fl",
+     "aspire-rejuvenation-orlando-fl",
      "maho-health-orlando-fl",
      "mg-medical-center-kissimmee-fl"
     ],
@@ -4530,7 +4533,7 @@
     "Thymosin β-4",
     "Thymosin β4"
    ],
-   "clinic_count": 118,
+   "clinic_count": 117,
    "city_count": 44,
    "page_url": "https://getpept.io/peptides/thymosin-beta-4/",
    "clinics_by_city": {
@@ -4558,7 +4561,6 @@
      "truvive-clinic-weight-loss-and-wellness-charlotte-nc"
     ],
     "chicago": [
-     "better-med-spa-wellness-chicago-il",
      "refine-by-tulsi-chicago-il",
      "pure-medical-spa-chicago-il",
      "transformrx-chicago-il",
@@ -7414,8 +7416,8 @@
    "slug": "retatrutide",
    "group": "other",
    "aliases": [],
-   "clinic_count": 12,
-   "city_count": 12,
+   "clinic_count": 13,
+   "city_count": 13,
    "page_url": null,
    "clinics_by_city": {
     "atlanta": [
@@ -7453,6 +7455,9 @@
     ],
     "tampa": [
      "haven-psychiatry-wellness-tierra-verde-fl"
+    ],
+    "washington": [
+     "dermestetics-vienna-va"
     ]
    }
   },

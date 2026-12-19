@@ -2,14 +2,14 @@
 
 > The neutral, source-checked guide to U.S. peptide clinics: 706 clinic locations in 53 U.S. cities; 625 are ranked by one published formula built from public reviews, named clinical oversight and transparency. Payment is never an input. getpept gives no medical advice, sells no peptides and does not endorse clinics.
 
-Every number and date below is computed from the published dataset (version 2026.12.18) when the site is built. The latest dated change was on December 18, 2026.
+Every number and date below is computed from the published dataset (version 2026.12.18) when the site is built. The latest dated change was on December 19, 2026.
 
 ## Key facts
 - Coverage: 706 clinic locations across 53 U.S. cities in 33 states and D.C. (Alabama, Arizona, California, Colorado, Connecticut, Delaware, District of Columbia, Florida, Georgia, Illinois, Indiana, Kansas, Kentucky, Maryland, Massachusetts, Michigan, Minnesota, Missouri, Nevada, New Jersey, New York, North Carolina, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, Tennessee, Texas, Utah, Virginia, Washington and Wisconsin). A curated starting set, not a census.
 - Listing check (November 7 to December 18, 2026): the official clinic website loaded, mentioned peptide-related services and showed a local physical address. The evidence URLs and the check date are stored for every listing. Aggregators, research-peptide vendors and nationwide telehealth-only brands are excluded.
 - Clinic dossiers (clinic sites read November 12 to December 18, 2026; compiled November 13 to December 18, 2026): prices as published, each with its source and date (495 of 706 clinics publish at least one price; 157 publish own-site peptide prices (any unit); 89 publish monthly peptide plans (277 line items, row-level median $299/month, clinic-minimum median $200/month); by clinic status: 353 publish full prices, 142 publish partial prices, 211 publish none); how medications are sourced (35 name a pharmacy); and 1090 claims each clinic makes about itself, quoted with a status (5 verified in a public record, 212 "physician named" because the clinic's pages name an MD or DO, 873 unverified, 0 contradicted).
-- Clinicians: 1401 named clinician entries across listed sites; 759 are shown with a single-match federal NPI Registry identity record (full name, state and credential class agree; an identity record, not a license confirmation). Oversight named on each site: 347 clinics name an MD or DO, 250 an NP or PA or state physician supervision, 28 only an ND, DC or OD, and 81 name no clinician or only a nurse or only clinicians outside these groups.
-- Licenses (state board lookups November 16 to December 19, 2026): getpept confirms 376 active state board licenses across 1401 named clinician entries at 233 clinics, each confirmed on the state board's own lookup and matched to the clinician by more than the name. Each is shown as "Active license confirmed" with the board, the license number, a link and the check date. For the other 1025 entries, no license is listed and the page links the state board's search instead; that is not a finding about them, and no other license finding is published.
+- Clinicians: 1402 named clinician entries across listed sites; 759 are shown with a single-match federal NPI Registry identity record (full name, state and credential class agree; an identity record, not a license confirmation). Oversight named on each site: 347 clinics name an MD or DO, 250 an NP or PA or state physician supervision, 28 only an ND, DC or OD, and 81 name no clinician or only a nurse or only clinicians outside these groups.
+- Licenses (state board lookups November 16 to December 19, 2026): getpept confirms 376 active state board licenses across 1402 named clinician entries at 233 clinics, each confirmed on the state board's own lookup and matched to the clinician by more than the name. Each is shown as "Active license confirmed" with the board, the license number, a link and the check date. For the other 1026 entries, no license is listed and the page links the state board's search instead; that is not a finding about them, and no other license finding is published.
 - Ratings (checked October 30 to December 18, 2026): public Google Maps listings matched by website and street address; 625 of 706 clinics are rated. Unmatched clinics show "not yet rated" and are not ranked yet: they have no score or rank anywhere and are listed after the ranked clinics in their city. Nothing is estimated, and review text is never copied.
 - Ranking: getpept score out of 100 = Bayesian-adjusted Google rating (20) + review sample reliability (10) + review recency (5) + medical oversight (35) + pharmacy & pricing disclosure (30) (the rating is adjusted for review count). When the age of a clinic's newest review can't be established, recency is not scored and the other 95 points are scaled to 100, capped at those points plus the average recency of the clinics whose newest review could be dated (4.72 of 5), so scaling never beats average recency (344 of 625 ranked clinics); nothing is estimated. Paid status is not an input. Ties go to the clinic with more reviews, then A–Z.
 - Not checked: clinical outcomes, safety or quality of care.
@@ -64,21 +64,21 @@ Every number and date below is computed from the published dataset (version 2026
 
 
 ## Which clinics name which peptide
-- [All peptides named on clinic websites](https://getpept.io/peptides/) (JSON: https://getpept.io/data/peptides.json): 634 of 706 clinics name at least one peptide or GLP-1 medication on their own sites (checked Dec 18, 2026). getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See ["Research use only" vs prescribed](https://getpept.io/guides/research-use-vs-prescribed/).
-- [Clinics that name BPC-157](https://getpept.io/peptides/bpc-157/): 413 clinics across 52 cities (Peptide).
+- [All peptides named on clinic websites](https://getpept.io/peptides/) (JSON: https://getpept.io/data/peptides.json): 634 of 706 clinics name at least one peptide or GLP-1 medication on their own sites (checked Dec 19, 2026). getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See ["Research use only" vs prescribed](https://getpept.io/guides/research-use-vs-prescribed/).
+- [Clinics that name BPC-157](https://getpept.io/peptides/bpc-157/): 414 clinics across 52 cities (Peptide).
 - [Clinics that name sermorelin](https://getpept.io/peptides/sermorelin/): 385 clinics across 52 cities (Peptide).
 - [Clinics that name ipamorelin](https://getpept.io/peptides/ipamorelin/): 334 clinics across 50 cities (Peptide).
 - [Clinics that name GHK-Cu](https://getpept.io/peptides/ghk-cu/): 301 clinics across 50 cities (Peptide).
 - [Clinics that name CJC-1295](https://getpept.io/peptides/cjc-1295/): 294 clinics across 47 cities (Peptide).
-- [Clinics that name TB-500](https://getpept.io/peptides/tb-500/): 248 clinics across 47 cities (Peptide).
+- [Clinics that name TB-500](https://getpept.io/peptides/tb-500/): 249 clinics across 47 cities (Peptide).
 - [Clinics that name PT-141](https://getpept.io/peptides/pt-141/): 241 clinics across 47 cities (Peptide).
 - [Clinics that name tesamorelin](https://getpept.io/peptides/tesamorelin/): 239 clinics across 50 cities (Peptide).
 - [Clinics that name MOTS-c](https://getpept.io/peptides/mots-c/): 174 clinics across 41 cities (Peptide).
-- [Clinics that name AOD-9604](https://getpept.io/peptides/aod-9604/): 133 clinics across 42 cities (Peptide).
+- [Clinics that name AOD-9604](https://getpept.io/peptides/aod-9604/): 134 clinics across 42 cities (Peptide).
 - [Clinics that name thymosin alpha-1](https://getpept.io/peptides/thymosin-alpha-1/): 126 clinics across 40 cities (Peptide).
 - [Clinics that name semax](https://getpept.io/peptides/semax/): 125 clinics across 39 cities (Peptide).
 - [Clinics that name selank](https://getpept.io/peptides/selank/): 121 clinics across 40 cities (Peptide).
-- [Clinics that name thymosin beta-4](https://getpept.io/peptides/thymosin-beta-4/): 118 clinics across 44 cities (Peptide).
+- [Clinics that name thymosin beta-4](https://getpept.io/peptides/thymosin-beta-4/): 117 clinics across 44 cities (Peptide).
 - [Clinics that name epitalon](https://getpept.io/peptides/epitalon/): 109 clinics across 35 cities (Peptide).
 - [Clinics that name KPV](https://getpept.io/peptides/kpv/): 99 clinics across 37 cities (Peptide).
 - [Clinics that name DSIP](https://getpept.io/peptides/dsip/): 60 clinics across 28 cities (Peptide).

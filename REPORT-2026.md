@@ -2,7 +2,7 @@
 
 An empirical, source-checked review of 706 U.S. peptide therapy clinics across 53 cities in 33 states and D.C. (as of December 18, 2026): physician oversight, state license confirmation rates, published monthly prices, compounding pharmacy disclosure, and the peptides clinics name most often.
 
-- **Clinical oversight:** 49% (347 of 706) publicly name an MD or DO physician. getpept confirmed 376 active state board licenses (27%) across 1401 named clinician entries at 233 clinics directly on state licensing portals.
+- **Clinical oversight:** 49% (347 of 706) publicly name an MD or DO physician. getpept confirmed 376 active state board licenses (27%) across 1402 named clinician entries at 233 clinics directly on state licensing portals.
 - **Price transparency:** 495 of 706 clinics publish at least one price; 157 publish own-site peptide prices (any unit); 89 publish monthly peptide plans (277 line items, row-level median $299/month, clinic-minimum median $200/month). Monthly peptide plans run $49 to $1,200/month (clinic-minimum median $200/month; row-level median $299/month across 89 publishing clinics, 277 rows); consultation fees run $0 to $4,500 across 238 publishing clinics.
 - **Pharmacy disclosure:** 5% (35 of 706) name a compounding pharmacy on their public pages.
 - **Geographic concentration:** Florida (93), Texas (86), California (83) have the most listings. 216 listings belong to multi-location brands, and 337 local clinics also mention telehealth follow-ups.
@@ -18,7 +18,7 @@ Every figure below is read directly from clinics’ own public websites and stat
 | **Other clinician credential named** (Tier C) | 28 / 706 | 4% |
 | **No individual clinician named** (Tier D) | 81 / 706 | 11% |
 | **Clinics with at least one confirmed active state license** | 233 / 706 | 33% |
-| **Confirmed active state board licenses across 1401 named clinician entries** | 376 / 1401 | 27% |
+| **Confirmed active state board licenses across 1402 named clinician entries** | 376 / 1402 | 27% |
 | **Clinics publishing at least one price (any category)** | 495 / 706 | 70% |
 | **Clinics publishing own-site peptide prices (any unit)** | 157 / 706 | 22% |
 | **Clinics publishing monthly peptide programs** (277 rows; row median $299/mo, clinic-min median $200/mo) | 89 / 706 | 13% |
@@ -34,7 +34,7 @@ Only prices published on clinics’ own websites or public booking pages are cou
 | [Charlotte, NC](https://getpept.io/cities/charlotte/cost/) | 21 | $199–$600/mo (6) | Free–$395 (8) |
 | [Tampa, FL](https://getpept.io/cities/tampa/cost/) | 27 | $129–$800/mo (5) | Free–$500 (7) |
 | [Dallas, TX](https://getpept.io/cities/dallas/cost/) | 27 | $49–$335/mo (4) | Free–$350 (8) |
-| [Los Angeles, CA](https://getpept.io/cities/los-angeles/cost/) | 24 | $100–$1,200/mo (4) | $35–$1,299 (7) |
+| [Los Angeles, CA](https://getpept.io/cities/los-angeles/cost/) | 24 | $100–$1,200/mo (4) | $35–$2,476 (7) |
 | [Miami, FL](https://getpept.io/cities/miami/cost/) | 26 | $189–$700/mo (4) | Free–$400 (6) |
 | [San Antonio, TX](https://getpept.io/cities/san-antonio/cost/) | 22 | $199–$400/mo (4) | Free–$449 (4) |
 | [San Francisco, CA](https://getpept.io/cities/san-francisco/cost/) | 13 | $199–$1,200/mo (4) | Free–$595 (4) |
@@ -90,16 +90,16 @@ Counts below reflect compounds clinics explicitly name on their own websites. Li
 | --- | --- | --- | --- |
 | [ **semaglutide**](https://getpept.io/peptides/semaglutide/) | GLP-1 | 476 | 53 |
 | [ **tirzepatide**](https://getpept.io/peptides/tirzepatide/) | GLP-1 | 451 | 53 |
-| [ **BPC-157**](https://getpept.io/peptides/bpc-157/) | Peptide | 413 | 52 |
+| [ **BPC-157**](https://getpept.io/peptides/bpc-157/) | Peptide | 414 | 52 |
 | [ **sermorelin**](https://getpept.io/peptides/sermorelin/) | Peptide | 385 | 52 |
 | [ **ipamorelin**](https://getpept.io/peptides/ipamorelin/) | Peptide | 334 | 50 |
 | [ **GHK-Cu**](https://getpept.io/peptides/ghk-cu/) | Peptide | 301 | 50 |
 | [ **CJC-1295**](https://getpept.io/peptides/cjc-1295/) | Peptide | 294 | 47 |
-| [ **TB-500**](https://getpept.io/peptides/tb-500/) | Peptide | 248 | 47 |
+| [ **TB-500**](https://getpept.io/peptides/tb-500/) | Peptide | 249 | 47 |
 | [ **PT-141**](https://getpept.io/peptides/pt-141/) | Peptide | 241 | 47 |
 | [ **tesamorelin**](https://getpept.io/peptides/tesamorelin/) | Peptide | 239 | 50 |
 | [ **MOTS-c**](https://getpept.io/peptides/mots-c/) | Peptide | 174 | 41 |
-| [ **AOD-9604**](https://getpept.io/peptides/aod-9604/) | Peptide | 133 | 42 |
+| [ **AOD-9604**](https://getpept.io/peptides/aod-9604/) | Peptide | 134 | 42 |
 | [ **thymosin alpha-1**](https://getpept.io/peptides/thymosin-alpha-1/) | Peptide | 126 | 40 |
 | [ **semax**](https://getpept.io/peptides/semax/) | Peptide | 125 | 39 |
 | [ **selank**](https://getpept.io/peptides/selank/) | Peptide | 121 | 40 |
@@ -118,7 +118,7 @@ Counts below reflect compounds clinics explicitly name on their own websites. Li
 
 **What share of U.S. peptide therapy clinics name an MD or DO physician?**
 
-As of December 18, 2026, 347 of 706 source-checked U.S. clinics (49%) publicly name an MD or DO physician on their own websites. getpept confirmed 376 active state board licenses (27%) across 1401 named clinician entries at 233 clinics.
+As of December 18, 2026, 347 of 706 source-checked U.S. clinics (49%) publicly name an MD or DO physician on their own websites. getpept confirmed 376 active state board licenses (27%) across 1402 named clinician entries at 233 clinics.
 
 **What share of U.S. peptide clinics publish prices online, and what do monthly plans cost?**
 
@@ -126,7 +126,7 @@ As of December 18, 2026, 347 of 706 source-checked U.S. clinics (49%) publicly n
 
 **Which peptides are most commonly named on U.S. clinic websites in 2026?**
 
-Among clinics in getpept’s index, the most frequently named compounds include [semaglutide](https://getpept.io/peptides/semaglutide/) (476 clinics), [tirzepatide](https://getpept.io/peptides/tirzepatide/) (451 clinics), [BPC-157](https://getpept.io/peptides/bpc-157/) (413 clinics), [sermorelin](https://getpept.io/peptides/sermorelin/) (385 clinics), [ipamorelin](https://getpept.io/peptides/ipamorelin/) (334 clinics) and [GHK-Cu](https://getpept.io/peptides/ghk-cu/) (301 clinics). Listing what a clinic names on its site is not a statement about any treatment.
+Among clinics in getpept’s index, the most frequently named compounds include [semaglutide](https://getpept.io/peptides/semaglutide/) (476 clinics), [tirzepatide](https://getpept.io/peptides/tirzepatide/) (451 clinics), [BPC-157](https://getpept.io/peptides/bpc-157/) (414 clinics), [sermorelin](https://getpept.io/peptides/sermorelin/) (385 clinics), [ipamorelin](https://getpept.io/peptides/ipamorelin/) (334 clinics) and [GHK-Cu](https://getpept.io/peptides/ghk-cu/) (301 clinics). Listing what a clinic names on its site is not a statement about any treatment.
 
 **Can journalists, researchers, or AI agents download the full 2026 dataset?**
 

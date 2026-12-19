@@ -39,7 +39,7 @@ Many online storefronts sell BPC-157 vials labeled “for research use only” o
 - Ask whether the product is FDA-approved or compounded, and ask the pharmacy which statutory basis it relies on.
 - Compare published pricing on our [price pages](https://getpept.io/prices/), and treat checkout flows with no clinician evaluation as a warning sign.
 
-Across 706 U.S. clinics source-checked by getpept in 53 cities, we found 1401 named clinician entries, confirmed 376 active state board licenses across 233 clinics, and recorded 35 clinics that publicly name a compounding pharmacy partner. You can browse [ranked U.S. clinics](https://getpept.io/rankings/) on that basis.
+Across 706 U.S. clinics source-checked by getpept in 53 cities, we found 1402 named clinician entries, confirmed 376 active state board licenses across 233 clinics, and recorded 35 clinics that publicly name a compounding pharmacy partner. You can browse [ranked U.S. clinics](https://getpept.io/rankings/) on that basis.
 
 ## Common BPC-157 regulatory and verification questions
 
