@@ -5,7 +5,7 @@
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "license_name": "CC BY 4.0",
  "license_scope": "PII-free aggregate statistics only (excludes per-clinic dossiers and clinician records)",
- "reuse_terms": "Reuse terms are being finalized. Until they are published at https://getpept.io/data/#reuse, email hello@getpept.io before reusing this data.",
+ "reuse_terms": "Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) with attribution to getpept (https://getpept.io/data/). Per-clinic dossiers and clinician records remain under separate terms at https://getpept.io/data/#reuse.",
  "source": "https://getpept.io/data/",
  "national": {
   "clinic_count": 706,
