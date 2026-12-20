@@ -246,7 +246,7 @@ Source-checked empirical dataset of **{n} brick-and-mortar U.S. peptide therapy 
 Published at [getpept.io](https://getpept.io/). Paid status never affects rank. PII-free summary tables (`aggregates.csv`, `aggregates.json`) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); full clinic dossiers remain under [getpept.io/data/](https://getpept.io/data/) reuse terms.
 
 **Cite as:**
-> getpept. (2026). *getpept U.S. Peptide Therapy Clinic Index* (updated {TODAY}). https://getpept.io/data/
+> getpept. (2026). *getpept U.S. Peptide Therapy Clinic Index* (updated {TODAY}). https://doi.org/10.5281/zenodo.25462866 (canonical live index: https://getpept.io/data/; all versions: https://doi.org/10.5281/zenodo.25462865)
 """
 
 
@@ -272,14 +272,22 @@ def stage_bundle(bundle_dir, stats):
         if os.path.exists(src):
             shutil.copy2(src, os.path.join(bundle_dir, dst_name))
 
-    for url, dst_name in [
-        ('https://getpept.io/data/clinics.json', 'clinics.json'),
-        ('https://getpept.io/landscape-2026.md', 'REPORT-2026.md'),
+    for url, dst_name, fallback_rel in [
+        ('https://getpept.io/data/clinics.json', 'clinics.json', None),
+        ('https://getpept.io/landscape-2026.md', 'REPORT-2026.md', 'REPORT-2026.md'),
     ]:
+        dst_path = os.path.join(bundle_dir, dst_name)
         try:
-            urllib.request.urlretrieve(url, os.path.join(bundle_dir, dst_name))
+            req = urllib.request.Request(url, headers={'User-Agent': 'getpept-open-data-sync/1.0'})
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                with open(dst_path, 'wb') as out:
+                    out.write(resp.read())
         except Exception as e:
             print(f"warning: could not fetch {url}: {e}")
+            if fallback_rel:
+                fb = os.path.join(ROOT, fallback_rel)
+                if os.path.exists(fb):
+                    shutil.copy2(fb, dst_path)
 
     with open(os.path.join(bundle_dir, 'README.md'), 'w', encoding='utf-8') as f:
         f.write(build_hf_readme(stats))

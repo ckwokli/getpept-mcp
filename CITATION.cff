@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use the getpept dataset or 2026 empirical landscape study, please cite it using these metadata."
 type: dataset
 title: "getpept U.S. Peptide Therapy Clinic Index (2026)"
+doi: "10.5281/zenodo.25462866"
 abstract: "Source-checked empirical dataset of brick-and-mortar U.S. peptide therapy clinics, physician oversight, verified state clinician licenses, named compounding pharmacies, and published pricing. PII-free aggregate summaries (aggregates.csv and aggregates.json) are licensed under CC BY 4.0; per-clinic records remain subject to https://getpept.io/data/#reuse."
 authors:
   - name: "getpept"
