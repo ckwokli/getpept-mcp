@@ -6,6 +6,7 @@ An empirical, source-checked review of 706 U.S. peptide therapy clinics across 5
 - **Price transparency:** 495 of 706 clinics publish at least one price; 157 publish own-site peptide prices (any unit); 89 publish monthly peptide plans (277 line items, row-level median $299/month, clinic-minimum median $200/month). Monthly peptide plans run $49 to $1,200/month (clinic-minimum median $200/month; row-level median $299/month across 89 publishing clinics, 277 rows); consultation fees run $0 to $1,950 across 235 publishing clinics.
 - **Pharmacy disclosure:** 5% (35 of 706) name a compounding pharmacy on their public pages.
 - **Geographic concentration:** Florida (93), Texas (86), California (83) have the most listings. 216 listings belong to multi-location brands, and 337 local clinics also mention telehealth follow-ups.
+- **Federal cross-checks & permanent citation:** 407 clinician entries match CMS PECOS Medicare enrollment records and 398 match CMS Open Payments general payment records (neither implies endorsement or impropriety); we also track 100 FDA-registered 503B outsourcing facilities and 343 FDA compounding, peptide, or GLP-1 warning letters (checked December 20, 2026). Permanent Zenodo aggregate archive: [doi.org/10.5281/zenodo.25462866](https://doi.org/10.5281/zenodo.25462866) (concept DOI `10.5281/zenodo.25462865`).
 
 ## 1. Clinical oversight, state licenses, and pharmacy transparency
 
