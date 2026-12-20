@@ -1,0 +1,5 @@
+Code, workflow files, and MCP configuration manifests in this repository are licensed under the MIT License.
+
+PII-free aggregate tables (data/aggregates.csv and data/aggregates.json) are licensed under CC BY 4.0 with attribution to getpept (https://getpept.io/data/). Full per-clinic dataset reuse terms (data/clinics.csv, data/peptides.json, data/schema.json, llms.txt) are published at https://getpept.io/data/#reuse; email hello@getpept.io before republishing per-clinic records in bulk.
+
+Copyright (c) 2026 getpept (https://getpept.io)

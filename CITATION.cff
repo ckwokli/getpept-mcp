@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use the getpept dataset or 2026 empirical landscape study, please cite it using these metadata."
+type: dataset
+title: "getpept U.S. Peptide Therapy Clinic Index (2026)"
+abstract: "Source-checked empirical dataset of brick-and-mortar U.S. peptide therapy clinics, physician oversight, verified state clinician licenses, named compounding pharmacies, and published pricing. PII-free aggregate summaries (aggregates.csv and aggregates.json) are licensed under CC BY 4.0; per-clinic records remain subject to https://getpept.io/data/#reuse."
+authors:
+  - name: "getpept"
+    email: "hello@getpept.io"
+    website: "https://getpept.io/"
+url: "https://getpept.io/landscape-2026/"
+repository-code: "https://github.com/ckwokli/getpept-mcp"
+license-url: "https://getpept.io/data/#reuse"
+keywords:
+  - peptide therapy
+  - clinic directory
+  - healthcare pricing
+  - medical oversight
+  - state medical boards
+  - compounding pharmacy
+  - open data
+references:
+  - type: report
+    title: "2026 U.S. Peptide Therapy Clinic Landscape Study"
+    authors:
+      - name: "getpept"
+    url: "https://getpept.io/landscape-2026/"
+  - type: dataset
+    title: "getpept Open Data Downloads"
+    authors:
+      - name: "getpept"
+    url: "https://getpept.io/data/"

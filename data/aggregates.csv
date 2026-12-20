@@ -1,0 +1,89 @@
+scope,code,label,state,clinic_count,tier_a_md_do,priced_any_count,monthly_peptide_clinics,monthly_peptide_clinic_min_median_usd,clinician_entries,confirmed_active_licenses,clinics_with_confirmed_license,clinics_naming_pharmacy
+national,US,33 states and D.C.,,706,347,495,89,200,1402,376,233,35
+state,FL,Florida,FL,93,50,64,12,250,160,104,61,7
+state,TX,Texas,TX,86,54,66,11,199,163,89,51,5
+state,CA,California,CA,83,47,60,10,250,166,64,48,1
+state,AZ,Arizona,AZ,46,10,32,4,225,74,0,0,2
+state,IL,Illinois,IL,37,19,25,10,200,74,45,26,0
+state,NY,New York,NY,31,21,18,3,250,63,14,11,1
+state,CO,Colorado,CO,26,12,21,5,174,57,27,15,2
+state,TN,Tennessee,TN,26,12,14,0,,54,0,0,0
+state,NC,North Carolina,NC,25,8,21,4,249,44,0,0,0
+state,GA,Georgia,GA,24,16,16,3,199,52,0,0,1
+state,PA,Pennsylvania,PA,21,13,15,2,187,32,0,0,1
+state,VA,Virginia,VA,21,8,15,5,249,41,0,0,3
+state,OH,Ohio,OH,20,16,14,3,350,47,0,0,4
+state,MD,Maryland,MD,19,6,15,3,100,51,12,7,3
+state,MI,Michigan,MI,19,10,12,2,154,35,15,10,0
+state,MO,Missouri,MO,18,8,14,2,200,50,0,0,0
+state,MN,Minnesota,MN,15,6,13,3,199,43,0,0,0
+state,WA,Washington,WA,12,1,7,0,,17,4,3,2
+state,MA,Massachusetts,MA,11,4,10,1,300,19,2,1,0
+state,NJ,New Jersey,NJ,9,4,2,0,,10,0,0,0
+state,IN,Indiana,IN,8,5,6,0,,21,0,0,0
+state,KS,Kansas,KS,7,2,3,0,,14,0,0,0
+state,OK,Oklahoma,OK,7,3,4,0,,16,0,0,0
+state,UT,Utah,UT,7,1,5,0,,9,0,0,2
+state,OR,Oregon,OR,6,0,4,1,90,12,0,0,1
+state,WI,Wisconsin,WI,5,4,4,1,299,11,0,0,0
+state,KY,Kentucky,KY,4,0,1,1,89,6,0,0,0
+state,NV,Nevada,NV,4,2,4,1,250,11,0,0,0
+state,CT,Connecticut,CT,3,0,2,0,,3,0,0,0
+state,DE,Delaware,DE,3,1,2,0,,5,0,0,0
+state,DC,District of Columbia,DC,3,0,2,0,,6,0,0,0
+state,RI,Rhode Island,RI,3,1,1,0,,5,0,0,0
+state,AL,Alabama,AL,2,2,1,0,,27,0,0,0
+state,SC,South Carolina,SC,2,1,2,2,250,4,0,0,0
+city,chicago,"Chicago, IL",IL,37,19,25,10,200,74,45,26,0
+city,new-york,"New York, NY",NY,37,24,20,3,250,69,14,11,1
+city,phoenix,"Phoenix, AZ",AZ,33,7,21,0,,59,0,0,2
+city,dallas,"Dallas, TX",TX,27,21,20,4,155,56,28,18,0
+city,tampa,"Tampa, FL",FL,27,14,18,5,200,49,32,20,3
+city,miami,"Miami, FL",FL,26,14,18,4,275,36,22,15,1
+city,atlanta,"Atlanta, GA",GA,24,16,16,3,199,52,0,0,1
+city,los-angeles,"Los Angeles, CA",CA,24,17,15,4,250,45,19,15,1
+city,orlando,"Orlando, FL",FL,22,11,15,2,207,39,27,15,2
+city,san-antonio,"San Antonio, TX",TX,22,10,17,4,260,28,18,10,2
+city,charlotte,"Charlotte, NC",NC,21,5,19,6,250,31,0,0,0
+city,denver,"Denver, CO",CO,21,10,16,3,174,50,26,14,1
+city,nashville,"Nashville, TN",TN,21,11,11,0,,48,0,0,0
+city,philadelphia,"Philadelphia, PA",PA,21,11,13,2,187,28,0,0,1
+city,washington,"Washington, DC",DC,20,8,16,3,249,43,2,2,3
+city,houston,"Houston, TX",TX,19,12,18,2,224,29,13,11,2
+city,austin,"Austin, TX",TX,18,11,11,1,199,50,30,12,1
+city,detroit,"Detroit, MI",MI,17,10,11,2,154,32,13,9,0
+city,riverside,"Riverside, CA",CA,17,7,12,1,199,24,12,9,0
+city,minneapolis,"Minneapolis, MN",MN,15,6,13,3,199,43,0,0,0
+city,st-louis,"St. Louis, MO",MO,14,6,11,2,200,34,0,0,0
+city,baltimore,"Baltimore, MD",MD,13,3,11,3,100,41,10,5,2
+city,san-francisco,"San Francisco, CA",CA,13,8,11,4,316,28,13,10,0
+city,scottsdale,"Scottsdale, AZ",AZ,13,3,11,4,225,15,0,0,0
+city,palm-beach,"Palm Beach, FL",FL,12,7,8,1,249,24,14,6,1
+city,boston,"Boston, MA",MA,11,4,10,1,300,19,2,1,0
+city,kansas-city,"Kansas City, MO",MO,11,4,6,0,,30,0,0,0
+city,seattle,"Seattle, WA",WA,10,1,6,0,,13,4,3,2
+city,columbus,"Columbus, OH",OH,9,8,6,1,200,25,0,0,1
+city,sacramento,"Sacramento, CA",CA,9,5,5,0,,19,3,3,0
+city,san-diego,"San Diego, CA",CA,9,4,9,0,,19,10,7,0
+city,cincinnati,"Cincinnati, OH",OH,8,5,6,3,350,20,0,0,1
+city,indianapolis,"Indianapolis, IN",IN,8,5,6,0,,21,0,0,0
+city,portland,"Portland, OR",OR,8,0,5,1,90,16,0,0,1
+city,oklahoma-city,"Oklahoma City, OK",OK,7,3,4,0,,16,0,0,0
+city,salt-lake-city,"Salt Lake City, UT",UT,7,1,5,0,,9,0,0,2
+city,san-jose,"San Jose, CA",CA,7,5,5,0,,25,5,3,0
+city,virginia-beach,"Virginia Beach, VA",VA,7,2,3,1,360,8,0,0,1
+city,jacksonville,"Jacksonville, FL",FL,6,4,5,0,,12,9,5,0
+city,pittsburgh,"Pittsburgh, PA",PA,6,4,4,0,,13,0,0,0
+city,raleigh,"Raleigh, NC",NC,6,4,4,0,,17,0,0,0
+city,boulder,"Boulder, CO",CO,5,2,5,2,270,7,1,1,1
+city,cleveland,"Cleveland, OH",OH,5,3,3,0,,7,0,0,2
+city,memphis,"Memphis, TN",TN,5,1,3,0,,6,0,0,0
+city,milwaukee,"Milwaukee, WI",WI,5,4,4,1,299,11,0,0,0
+city,fresno,"Fresno, CA",CA,4,1,3,1,250,6,2,1,0
+city,las-vegas,"Las Vegas, NV",NV,4,2,4,1,250,11,0,0,0
+city,hartford,"Hartford, CT",CT,3,0,2,0,,3,0,0,0
+city,providence,"Providence, RI",RI,3,1,1,0,,5,0,0,0
+city,richmond,"Richmond, VA",VA,3,1,2,1,149,6,0,0,0
+city,birmingham,"Birmingham, AL",AL,2,2,1,0,,27,0,0,0
+city,grand-rapids,"Grand Rapids, MI",MI,2,0,1,0,,3,2,1,0
+city,louisville,"Louisville, KY",KY,2,0,0,0,,1,0,0,0
