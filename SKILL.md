@@ -34,7 +34,7 @@ Everything is public and read-only: no key, no sign-in.
   website; whether a treatment is right for a person is for a licensed clinician
   (https://getpept.io/guides/research-use-vs-prescribed/).
 - Clinic claims are the clinic's words. Quote them as claims; do not restate them as fact.
-- Keep the check date with every fact.
+- Keep the check date with each item you cite.
 - A missing price is "not published". Where getpept has not confirmed a license, say "No license is listed here for this
   clinician", which is not a finding about that clinician. Never estimate either.
 - Do not repeat Google rating figures; link the clinic page, which shows them with their source.

@@ -6,7 +6,7 @@ An empirical, source-checked review of 721 U.S. peptide therapy clinics across 5
 - **Price transparency:** 505 of 721 clinics publish at least one price; 160 publish own-site peptide prices (any unit); 91 publish monthly peptide plans (279 line items, row-level median $299/month, clinic-minimum median $200/month). Monthly peptide plans run $49 to $1,200/month (clinic-minimum median $200/month; row-level median $299/month across 91 publishing clinics, 279 rows); consultation fees run $0 to $1,950 across 236 publishing clinics.
 - **Pharmacy disclosure:** 5% (36 of 721) name a compounding pharmacy on their public pages.
 - **Geographic concentration:** Florida (93), Texas (90), California (83) have the most listings. 220 listings belong to multi-location brands, and 340 local clinics also mention telehealth follow-ups.
-- **Federal cross-checks & permanent citation:** 455 clinician entries match CMS PECOS Medicare enrollment records and 411 match CMS Open Payments general payment records (neither implies endorsement or impropriety); we also track 100 FDA-registered 503B outsourcing facilities and 343 FDA compounding, peptide, or GLP-1 warning letters (checked December 20, 2026). Permanent Zenodo aggregate archive: [doi.org/10.5281/zenodo.25462866](https://doi.org/10.5281/zenodo.25462866) (concept DOI `10.5281/zenodo.25462865`).
+- **Federal cross-checks & permanent citation:** 447 clinician entries match CMS PECOS Medicare enrollment records and 404 match CMS Open Payments general payment records (neither implies endorsement or impropriety); we also track 100 FDA-registered 503B outsourcing facilities and 343 FDA compounding, peptide, or GLP-1 warning letters (checked December 20, 2026). Permanent Zenodo aggregate archive: [doi.org/10.5281/zenodo.25462865](https://doi.org/10.5281/zenodo.25462865) (concept DOI, which opens the latest archived version).
 
 ## 1. Clinical oversight, state licenses, and pharmacy transparency
 
@@ -41,7 +41,7 @@ Only prices published on clinics’ own websites or public booking pages are cou
 | [San Antonio, TX](https://getpept.io/cities/san-antonio/cost/) | 22 | $199–$400/mo (4) | Free–$449 (4) |
 | [San Francisco, CA](https://getpept.io/cities/san-francisco/cost/) | 13 | $199–$1,200/mo (4) | $99–$595 (3) |
 | [Scottsdale, AZ](https://getpept.io/cities/scottsdale/cost/) | 13 | $100–$700/mo (4) | $69–$250 (4) |
-| [Atlanta, GA](https://getpept.io/cities/atlanta/cost/) | 24 | $175–$600/mo (3) | $175–$495 (5) |
+| [Atlanta, GA](https://getpept.io/cities/atlanta/cost/) | 24 | $175–$600/mo (3) | Free–$495 (5) |
 | [Baltimore, MD](https://getpept.io/cities/baltimore/cost/) | 13 | $99–$200/mo (3) | $40–$500 (8) |
 | [Cincinnati, OH](https://getpept.io/cities/cincinnati/cost/) | 8 | $89–$500/mo (3) | Free–$350 (4) |
 | [Denver, CO](https://getpept.io/cities/denver/cost/) | 21 | $125–$350/mo (3) | Free–$350 (10) |
@@ -56,7 +56,7 @@ Only prices published on clinics’ own websites or public booking pages are cou
 | [Philadelphia, PA](https://getpept.io/cities/philadelphia/cost/) | 21 | $175–$600/mo (2) | $28–$795 (8) |
 | [St. Louis, MO](https://getpept.io/cities/st-louis/cost/) | 14 | $199–$400/mo (2) | $39–$150 (3) |
 | [Austin, TX](https://getpept.io/cities/austin/cost/) | 21 | $199/mo (1) | Free–$350 (7) |
-| [Columbus, OH](https://getpept.io/cities/columbus/cost/) | 9 | $200–$400/mo (1) | — |
+| [Columbus, OH](https://getpept.io/cities/columbus/cost/) | 9 | $200–$400/mo (1) | Not published |
 | [Fresno, CA](https://getpept.io/cities/fresno/cost/) | 4 | $250/mo (1) | $250 (1) |
 | [Las Vegas, NV](https://getpept.io/cities/las-vegas/cost/) | 4 | $250/mo (1) | $150–$600 (4) |
 | [Milwaukee, WI](https://getpept.io/cities/milwaukee/cost/) | 5 | $299/mo (1) | $49–$1,950 (4) |
@@ -66,23 +66,23 @@ Only prices published on clinics’ own websites or public booking pages are cou
 | [Richmond, VA](https://getpept.io/cities/richmond/cost/) | 4 | $149–$249/mo (1) | $90–$499 (2) |
 | [Riverside, CA](https://getpept.io/cities/riverside/cost/) | 17 | $199/mo (1) | Free–$550 (7) |
 | [Virginia Beach, VA](https://getpept.io/cities/virginia-beach/cost/) | 7 | $360–$450/mo (1) | $49–$225 (2) |
-| [Birmingham, AL](https://getpept.io/cities/birmingham/cost/) | 2 | — | $125–$365 (1) |
-| [Cleveland, OH](https://getpept.io/cities/cleveland/cost/) | 5 | — | $100–$599 (2) |
-| [Grand Rapids, MI](https://getpept.io/cities/grand-rapids/cost/) | 2 | — | $139 (1) |
-| [Hartford, CT](https://getpept.io/cities/hartford/cost/) | 3 | — | $350–$499 (2) |
-| [Indianapolis, IN](https://getpept.io/cities/indianapolis/cost/) | 8 | — | $70–$295 (4) |
-| [Jacksonville, FL](https://getpept.io/cities/jacksonville/cost/) | 6 | — | $59.99–$250 (2) |
-| [Kansas City, MO](https://getpept.io/cities/kansas-city/cost/) | 11 | — | $97–$1,250 (1) |
-| [Memphis, TN](https://getpept.io/cities/memphis/cost/) | 5 | — | $49–$59 (1) |
-| [Nashville, TN](https://getpept.io/cities/nashville/cost/) | 27 | — | Free–$900 (5) |
-| [Oklahoma City, OK](https://getpept.io/cities/oklahoma-city/cost/) | 7 | — | $100–$495 (1) |
-| [Phoenix, AZ](https://getpept.io/cities/phoenix/cost/) | 33 | — | $35–$700 (9) |
-| [Pittsburgh, PA](https://getpept.io/cities/pittsburgh/cost/) | 6 | — | $40–$365 (2) |
-| [Sacramento, CA](https://getpept.io/cities/sacramento/cost/) | 9 | — | $50–$150 (2) |
-| [Salt Lake City, UT](https://getpept.io/cities/salt-lake-city/cost/) | 7 | — | $75–$550 (3) |
-| [San Diego, CA](https://getpept.io/cities/san-diego/cost/) | 9 | — | Free–$600 (5) |
-| [San Jose, CA](https://getpept.io/cities/san-jose/cost/) | 7 | — | $150–$299 (2) |
-| [Seattle, WA](https://getpept.io/cities/seattle/cost/) | 10 | — | Free–$380 (3) |
+| [Birmingham, AL](https://getpept.io/cities/birmingham/cost/) | 2 | Not published | $125–$365 (1) |
+| [Cleveland, OH](https://getpept.io/cities/cleveland/cost/) | 5 | Not published | $100–$599 (2) |
+| [Grand Rapids, MI](https://getpept.io/cities/grand-rapids/cost/) | 2 | Not published | $139 (1) |
+| [Hartford, CT](https://getpept.io/cities/hartford/cost/) | 3 | Not published | $350–$499 (2) |
+| [Indianapolis, IN](https://getpept.io/cities/indianapolis/cost/) | 8 | Not published | $70–$295 (4) |
+| [Jacksonville, FL](https://getpept.io/cities/jacksonville/cost/) | 6 | Not published | $59.99–$250 (2) |
+| [Kansas City, MO](https://getpept.io/cities/kansas-city/cost/) | 11 | Not published | $97–$1,250 (1) |
+| [Memphis, TN](https://getpept.io/cities/memphis/cost/) | 5 | Not published | $49–$59 (1) |
+| [Nashville, TN](https://getpept.io/cities/nashville/cost/) | 27 | Not published | Free–$900 (5) |
+| [Oklahoma City, OK](https://getpept.io/cities/oklahoma-city/cost/) | 7 | Not published | $100–$495 (1) |
+| [Phoenix, AZ](https://getpept.io/cities/phoenix/cost/) | 33 | Not published | $35–$700 (9) |
+| [Pittsburgh, PA](https://getpept.io/cities/pittsburgh/cost/) | 6 | Not published | $40–$365 (2) |
+| [Sacramento, CA](https://getpept.io/cities/sacramento/cost/) | 9 | Not published | $50–$150 (2) |
+| [Salt Lake City, UT](https://getpept.io/cities/salt-lake-city/cost/) | 7 | Not published | $75–$550 (3) |
+| [San Diego, CA](https://getpept.io/cities/san-diego/cost/) | 9 | Not published | Free–$600 (5) |
+| [San Jose, CA](https://getpept.io/cities/san-jose/cost/) | 7 | Not published | $150–$299 (2) |
+| [Seattle, WA](https://getpept.io/cities/seattle/cost/) | 10 | Not published | Free–$380 (3) |
 
 ## 3. Most commonly named peptides and GLP-1s
 
@@ -141,6 +141,14 @@ Journalists, researchers, and AI assistants may cite this report and link direct
 **Citation:** `getpept. (2026). 2026 U.S. Peptide Therapy Clinic Pricing & Oversight Report: 721 source-checked locations across 53 U.S. cities (checked November 7 to December 20, 2026). https://getpept.io/landscape-2026/`
 
 **Markdown twin:** [`https://getpept.io/landscape-2026.md`](https://getpept.io/landscape-2026.md) · **Raw dataset:** [CSV and JSON](https://getpept.io/data/) · **MCP endpoint:** [`https://getpept.io/api/mcp/`](https://getpept.io/for-agents/)
+
+## For journalists
+
+- **Snapshot:** the figures on this page are from dataset version 2026.12.21, with listings checked November 7 to December 20, 2026. They change when the data does, so quote them with that date.
+- **Archive DOI:** [10.5281/zenodo.25462865](https://doi.org/10.5281/zenodo.25462865). The archived aggregate can be older than this page; check its version and date before quoting it.
+- **Limits:** a curated 53-city set, not a census. Facts come from public pages; prices are as published, not confirmed as charged. Nothing here measures outcomes, safety or quality of care.
+- **Funding:** No clinic has paid getpept anything: clinic revenue is $0 and there are 0 paid sponsors. getpept is published by Peptimonium, LLC. See [how we make money](https://getpept.io/how-we-make-money/).
+- **Corrections:** [hello@getpept.io](mailto:hello@getpept.io?subject=Press%20correction). Corrections are free and logged in the [changelog](https://getpept.io/changelog/).
 
 ## Caveats
 
