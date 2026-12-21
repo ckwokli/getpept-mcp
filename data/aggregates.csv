@@ -1,17 +1,17 @@
 scope,code,label,state,clinic_count,tier_a_md_do,priced_any_count,monthly_peptide_clinics,monthly_peptide_clinic_min_median_usd,clinician_entries,confirmed_active_licenses,clinics_with_confirmed_license,clinics_naming_pharmacy
-national,US,33 states and D.C.,,717,350,502,90,200,1437,381,237,36
+national,US,33 states and D.C.,,720,353,504,90,200,1441,382,238,36
 state,FL,Florida,FL,93,50,64,12,250,160,104,61,7
-state,TX,Texas,TX,89,54,68,11,199,165,90,52,6
+state,TX,Texas,TX,90,55,69,11,199,167,91,53,6
 state,CA,California,CA,83,47,60,10,250,166,64,48,1
 state,AZ,Arizona,AZ,46,10,32,4,225,74,0,0,2
 state,IL,Illinois,IL,38,19,26,10,200,77,47,27,0
+state,NY,New York,NY,32,22,18,3,250,64,14,11,1
 state,TN,Tennessee,TN,32,14,17,0,,78,0,0,0
-state,NY,New York,NY,31,21,18,3,250,63,14,11,1
 state,CO,Colorado,CO,26,12,21,5,174,57,27,15,2
 state,NC,North Carolina,NC,25,8,21,4,249,44,0,0,0
 state,GA,Georgia,GA,24,16,16,3,199,52,0,0,1
+state,VA,Virginia,VA,22,9,16,5,249,42,0,0,3
 state,PA,Pennsylvania,PA,21,13,15,2,187,32,0,0,1
-state,VA,Virginia,VA,21,8,15,5,249,41,0,0,3
 state,OH,Ohio,OH,20,16,14,3,350,47,0,0,4
 state,MD,Maryland,MD,19,6,15,3,100,51,12,7,3
 state,MI,Michigan,MI,19,10,12,2,154,35,15,10,0
@@ -35,7 +35,7 @@ state,RI,Rhode Island,RI,3,1,1,0,,5,0,0,0
 state,AL,Alabama,AL,2,2,1,0,,27,0,0,0
 state,SC,South Carolina,SC,2,1,2,2,250,4,0,0,0
 city,chicago,"Chicago, IL",IL,38,19,26,10,200,77,47,27,0
-city,new-york,"New York, NY",NY,37,24,20,3,250,69,14,11,1
+city,new-york,"New York, NY",NY,38,25,20,3,250,70,14,11,1
 city,phoenix,"Phoenix, AZ",AZ,33,7,21,0,,59,0,0,2
 city,dallas,"Dallas, TX",TX,27,21,20,4,155,56,28,18,0
 city,nashville,"Nashville, TN",TN,27,13,14,0,,72,0,0,0
@@ -49,8 +49,8 @@ city,austin,"Austin, TX",TX,21,11,13,1,199,52,31,13,2
 city,charlotte,"Charlotte, NC",NC,21,5,19,6,250,31,0,0,0
 city,denver,"Denver, CO",CO,21,10,16,3,174,50,26,14,1
 city,philadelphia,"Philadelphia, PA",PA,21,11,13,2,187,28,0,0,1
+city,houston,"Houston, TX",TX,20,13,19,2,224,31,14,12,2
 city,washington,"Washington, DC",DC,20,8,16,3,249,43,2,2,3
-city,houston,"Houston, TX",TX,19,12,18,2,224,29,13,11,2
 city,detroit,"Detroit, MI",MI,17,10,11,2,154,32,13,9,0
 city,riverside,"Riverside, CA",CA,17,7,12,1,199,24,12,9,0
 city,minneapolis,"Minneapolis, MN",MN,15,6,13,3,199,43,0,0,0
@@ -81,9 +81,9 @@ city,memphis,"Memphis, TN",TN,5,1,3,0,,6,0,0,0
 city,milwaukee,"Milwaukee, WI",WI,5,4,4,1,299,11,0,0,0
 city,fresno,"Fresno, CA",CA,4,1,3,1,250,6,2,1,0
 city,las-vegas,"Las Vegas, NV",NV,4,2,4,1,250,11,0,0,0
+city,richmond,"Richmond, VA",VA,4,2,3,1,149,7,0,0,0
 city,hartford,"Hartford, CT",CT,3,0,2,0,,3,2,2,0
 city,providence,"Providence, RI",RI,3,1,1,0,,5,0,0,0
-city,richmond,"Richmond, VA",VA,3,1,2,1,149,6,0,0,0
 city,birmingham,"Birmingham, AL",AL,2,2,1,0,,27,0,0,0
 city,grand-rapids,"Grand Rapids, MI",MI,2,0,1,0,,3,2,1,0
 city,louisville,"Louisville, KY",KY,2,0,0,0,,1,0,0,0

@@ -1,6 +1,6 @@
 # Compounding pharmacies named by U.S. peptide clinics
 
-As of December 20, 2026, 36 of 717 audited U.S. peptide clinics publicly name a compounding pharmacy on their own website (56 distinct pharmacy names recorded). Strict legal name + state/city cross-check against 100 official FDA Registered 503B Outsourcing Facilities (checked Dec 20, 2026) and 343 FDA compounding, peptide, or GLP-1 warning letters (1 historical match). Ranks follow getpept’s published formula (https://getpept.io/how-we-rank.md); payment plays no part. A rank is not medical advice or an endorsement. Google rating figures are shown on the linked pages with their source and are not repeated here.
+As of December 20, 2026, 36 of 720 audited U.S. peptide clinics publicly name a compounding pharmacy on their own website (56 distinct pharmacy names recorded). Strict legal name + state/city cross-check against 100 official FDA Registered 503B Outsourcing Facilities (checked Dec 20, 2026) and 343 FDA compounding, peptide, or GLP-1 warning letters (1 historical match). Ranks follow getpept’s published formula (https://getpept.io/how-we-rank.md); payment plays no part. A rank is not medical advice or an endorsement. Google rating figures are shown on the linked pages with their source and are not repeated here.
 
 Browse [clinics by state](https://getpept.io/states/) or [Los Angeles clinics](https://getpept.io/cities/los-angeles/).
 

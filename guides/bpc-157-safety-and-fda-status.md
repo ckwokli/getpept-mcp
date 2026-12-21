@@ -30,7 +30,7 @@ The World Anti-Doping Agency publishes a Prohibited List each year. Its S0 categ
 
 ## Research-use-only BPC-157 sold online
 
-Many online storefronts sell BPC-157 vials labeled “for research use only” or “not for human consumption.” These sellers operate without a prescriber or a licensed pharmacy, so no state pharmacy board or FDA dispensing oversight applies to the sale. getpept excludes them from its index of 717 U.S. clinics. Our guide to [research use only vs prescribed peptides](https://getpept.io/guides/research-use-vs-prescribed/) lists the warning signs.
+Many online storefronts sell BPC-157 vials labeled “for research use only” or “not for human consumption.” These sellers operate without a prescriber or a licensed pharmacy, so no state pharmacy board or FDA dispensing oversight applies to the sale. getpept excludes them from its index of 720 U.S. clinics. Our guide to [research use only vs prescribed peptides](https://getpept.io/guides/research-use-vs-prescribed/) lists the warning signs.
 
 ## Public oversight steps for verifying a clinic
 
@@ -39,7 +39,7 @@ Many online storefronts sell BPC-157 vials labeled “for research use only” o
 - Ask whether the product is FDA-approved or compounded, and ask the pharmacy which statutory basis it relies on.
 - Compare published pricing on our [price pages](https://getpept.io/prices/), and treat checkout flows with no clinician evaluation as a warning sign.
 
-Across 717 U.S. clinics source-checked by getpept in 53 cities, we found 1437 named clinician entries, confirmed 381 active state board licenses across 237 clinics, and recorded 36 clinics that publicly name a compounding pharmacy partner. You can browse [ranked U.S. clinics](https://getpept.io/rankings/) on that basis.
+Across 720 U.S. clinics source-checked by getpept in 53 cities, we found 1441 named clinician entries, confirmed 382 active state board licenses across 238 clinics, and recorded 36 clinics that publicly name a compounding pharmacy partner. You can browse [ranked U.S. clinics](https://getpept.io/rankings/) on that basis.
 
 ## Common BPC-157 regulatory and verification questions
 
