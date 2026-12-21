@@ -1,16 +1,16 @@
 {
  "name": "getpept — Peptides named on U.S. clinic websites",
- "version": "2026.12.20",
- "generated_at": "2026-12-20T21:52:21-06:00",
- "checked_date": "2026-12-20",
+ "version": "2026.12.21",
+ "generated_at": "2026-12-21T06:26:11-06:00",
+ "checked_date": "2026-12-21",
  "note": "getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See https://getpept.io/guides/research-use-vs-prescribed/.",
  "groups": {
   "peptide": "Peptides",
   "glp1": "GLP-1 medications",
   "other": "Other compounds clinics name"
  },
- "clinic_count_total": 720,
- "clinic_count_with_peptides": 643,
+ "clinic_count_total": 721,
+ "clinic_count_with_peptides": 644,
  "peptides": [
   {
    "name": "BPC-157",
@@ -22,7 +22,7 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 418,
+   "clinic_count": 419,
    "city_count": 52,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
@@ -425,7 +425,8 @@
     "raleigh": [
      "nuvera-aesthetics-and-wellness-raleigh-nc",
      "raleigh-well-raleigh-nc",
-     "transform-me-nc-fuquay-varina-nc"
+     "transform-me-nc-fuquay-varina-nc",
+     "regenesismd-raleigh-nc"
     ],
     "richmond": [
      "reclaim-u-midlothian-va",
@@ -557,7 +558,7 @@
    "aliases": [
     "Semorelin"
    ],
-   "clinic_count": 390,
+   "clinic_count": 391,
    "city_count": 52,
    "page_url": "https://getpept.io/peptides/sermorelin/",
    "clinics_by_city": {
@@ -923,7 +924,8 @@
      "d5-health-raleigh-nc",
      "staywell-health-raleigh-nc",
      "raleigh-well-raleigh-nc",
-     "transform-me-nc-fuquay-varina-nc"
+     "transform-me-nc-fuquay-varina-nc",
+     "regenesismd-raleigh-nc"
     ],
     "richmond": [
      "reclaim-u-midlothian-va",
@@ -1062,7 +1064,7 @@
    "slug": "ipamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 336,
+   "clinic_count": 337,
    "city_count": 50,
    "page_url": "https://getpept.io/peptides/ipamorelin/",
    "clinics_by_city": {
@@ -1396,7 +1398,8 @@
     ],
     "raleigh": [
      "nuvera-aesthetics-and-wellness-raleigh-nc",
-     "transform-me-nc-fuquay-varina-nc"
+     "transform-me-nc-fuquay-varina-nc",
+     "regenesismd-raleigh-nc"
     ],
     "richmond": [
      "rva-revive-glen-allen-va",
@@ -1512,7 +1515,7 @@
     "GHK Cu",
     "GHKCu"
    ],
-   "clinic_count": 305,
+   "clinic_count": 306,
    "city_count": 50,
    "page_url": "https://getpept.io/peptides/ghk-cu/",
    "clinics_by_city": {
@@ -1823,7 +1826,8 @@
     "raleigh": [
      "nuvera-aesthetics-and-wellness-raleigh-nc",
      "raleigh-well-raleigh-nc",
-     "transform-me-nc-fuquay-varina-nc"
+     "transform-me-nc-fuquay-varina-nc",
+     "regenesismd-raleigh-nc"
     ],
     "richmond": [
      "reclaim-u-midlothian-va",
@@ -1931,7 +1935,7 @@
     "CJC 1295",
     "CJC1295"
    ],
-   "clinic_count": 296,
+   "clinic_count": 297,
    "city_count": 47,
    "page_url": "https://getpept.io/peptides/cjc-1295/",
    "clinics_by_city": {
@@ -2229,7 +2233,8 @@
     "raleigh": [
      "nuvera-aesthetics-and-wellness-raleigh-nc",
      "raleigh-well-raleigh-nc",
-     "transform-me-nc-fuquay-varina-nc"
+     "transform-me-nc-fuquay-varina-nc",
+     "regenesismd-raleigh-nc"
     ],
     "richmond": [
      "rva-revive-glen-allen-va",
@@ -2335,7 +2340,7 @@
     "TB 500",
     "TB500"
    ],
-   "clinic_count": 252,
+   "clinic_count": 253,
    "city_count": 47,
    "page_url": "https://getpept.io/peptides/tb-500/",
    "clinics_by_city": {
@@ -2602,7 +2607,8 @@
      "nuvera-aesthetics-and-wellness-raleigh-nc",
      "d5-health-raleigh-nc",
      "raleigh-well-raleigh-nc",
-     "transform-me-nc-fuquay-varina-nc"
+     "transform-me-nc-fuquay-varina-nc",
+     "regenesismd-raleigh-nc"
     ],
     "richmond": [
      "reclaim-u-midlothian-va",
@@ -3044,7 +3050,7 @@
    "slug": "tesamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 241,
+   "clinic_count": 242,
    "city_count": 50,
    "page_url": "https://getpept.io/peptides/tesamorelin/",
    "clinics_by_city": {
@@ -3305,7 +3311,8 @@
      "nuvera-aesthetics-and-wellness-raleigh-nc",
      "d5-health-raleigh-nc",
      "raleigh-well-raleigh-nc",
-     "transform-me-nc-fuquay-varina-nc"
+     "transform-me-nc-fuquay-varina-nc",
+     "regenesismd-raleigh-nc"
     ],
     "richmond": [
      "reclaim-u-midlothian-va",
@@ -3399,7 +3406,7 @@
     "MOTS c",
     "MOTSc"
    ],
-   "clinic_count": 176,
+   "clinic_count": 177,
    "city_count": 41,
    "page_url": "https://getpept.io/peptides/mots-c/",
    "clinics_by_city": {
@@ -3599,7 +3606,8 @@
      "nuvera-aesthetics-and-wellness-raleigh-nc",
      "d5-health-raleigh-nc",
      "raleigh-well-raleigh-nc",
-     "transform-me-nc-fuquay-varina-nc"
+     "transform-me-nc-fuquay-varina-nc",
+     "regenesismd-raleigh-nc"
     ],
     "richmond": [
      "regenerate-richmond-richmond-va"
@@ -4563,7 +4571,7 @@
     "Thymosin β-4",
     "Thymosin β4"
    ],
-   "clinic_count": 117,
+   "clinic_count": 118,
    "city_count": 44,
    "page_url": "https://getpept.io/peptides/thymosin-beta-4/",
    "clinics_by_city": {
@@ -4706,7 +4714,8 @@
      "esvie-medical-spa-pittsburgh-pa"
     ],
     "raleigh": [
-     "d5-health-raleigh-nc"
+     "d5-health-raleigh-nc",
+     "regenesismd-raleigh-nc"
     ],
     "richmond": [
      "regenerate-richmond-richmond-va"
@@ -6233,7 +6242,7 @@
     "Wegovy",
     "Rybelsus"
    ],
-   "clinic_count": 483,
+   "clinic_count": 484,
    "city_count": 53,
    "page_url": "https://getpept.io/peptides/semaglutide/",
    "clinics_by_city": {
@@ -6677,7 +6686,8 @@
      "d5-health-raleigh-nc",
      "staywell-health-raleigh-nc",
      "raleigh-well-raleigh-nc",
-     "transform-me-nc-fuquay-varina-nc"
+     "transform-me-nc-fuquay-varina-nc",
+     "regenesismd-raleigh-nc"
     ],
     "richmond": [
      "rva-revive-glen-allen-va",
@@ -6836,7 +6846,7 @@
     "Mounjaro",
     "Zepbound"
    ],
-   "clinic_count": 457,
+   "clinic_count": 458,
    "city_count": 53,
    "page_url": "https://getpept.io/peptides/tirzepatide/",
    "clinics_by_city": {
@@ -7261,7 +7271,8 @@
      "d5-health-raleigh-nc",
      "staywell-health-raleigh-nc",
      "raleigh-well-raleigh-nc",
-     "transform-me-nc-fuquay-varina-nc"
+     "transform-me-nc-fuquay-varina-nc",
+     "regenesismd-raleigh-nc"
     ],
     "richmond": [
      "rva-revive-glen-allen-va",

@@ -13,7 +13,7 @@ A “research use only” (RUO) label means a vial is marketed strictly for labo
 
 ## What “research use only” (RUO) actually means
 
-RUO storefronts sell lyophilized vials online with fine-print disclaimers stating the contents are “for in-vitro research only” or “not for human consumption.” Because they bypass prescribers and licensed pharmacies, RUO products sit completely outside federal and state drug sterility, potency, and labeling oversight. getpept excludes research-use sellers from its index of 720 U.S. clinics, and getpept (getpept.io) is unrelated to retail sites such as getpept.shop or getpept.com.
+RUO storefronts sell lyophilized vials online with fine-print disclaimers stating the contents are “for in-vitro research only” or “not for human consumption.” Because they bypass prescribers and licensed pharmacies, RUO products sit completely outside federal and state drug sterility, potency, and labeling oversight. getpept excludes research-use sellers from its index of 721 U.S. clinics, and getpept (getpept.io) is unrelated to retail sites such as getpept.shop or getpept.com.
 
 ## Six warning signs of an RUO or unlicensed seller
 
@@ -23,6 +23,14 @@ RUO storefronts sell lyophilized vials online with fine-print disclaimers statin
 - No physical U.S. clinic address or verifiable state-licensed pharmacy name.
 - Payment restricted to cryptocurrency, Zelle, wire transfer, or peer-to-peer apps.
 - Unverifiable PDF “Certificates of Analysis” (COAs) with no chain of custody from a licensed U.S. pharmacy.
+
+## Five-step verification checklist before you pay
+
+- **Verify the named prescriber.** Look up the MD, DO, NP, or PA directly on your state licensing board and cross-check disciplinary history through [FSMB DocInfo](https://www.docinfo.org/), or start with getpept’s [state-by-state clinic checker](https://getpept.io/check-a-clinic/).
+- **Verify the dispensing pharmacy.** For a 503A compounding pharmacy, check your state board of pharmacy, [FDA BeSafeRx](https://www.fda.gov/drugs/besaferx-your-source-online-pharmacy-information/locate-state-licensed-online-pharmacy), or [NABP Safe.Pharmacy](https://safe.pharmacy/buy-safely/). For a 503B outsourcing facility, confirm its name on the [FDA registered 503B list](https://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities).
+- **Require a patient-specific evaluation and prescription.** Legitimate medical clinics complete a clinical intake and write a prescription before dispensing. Never buy injectable vials through a direct add-to-cart storefront.
+- **Confirm FDA status before starting.** Ask whether each medication is FDA-approved or compounded, and check FDA’s bulk drug substances page and [compounding inspections, recalls, and warning letters](https://www.fda.gov/drugs/human-drug-compounding/compounding-inspections-recalls-and-other-actions).
+- **Report unsafe sellers or side effects.** If a website markets vials for human use without a prescription or you experience an adverse reaction, report it to [FDA MedWatch](https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program) and your state board of pharmacy or medical board.
 
 ## Compounded peptides and the FDA’s bulk drug substances list
 
@@ -34,7 +42,9 @@ To help patients separate verifiable medical supply chains from gray-market stor
 
 ## How to choose a verifiable licensed medical clinic
 
-Across 720 U.S. clinics source-checked by getpept in 53 cities, we found 1441 named clinician entries, confirmed 382 active state board licenses across 238 clinics, and recorded 36 clinics that publicly name a compounding pharmacy partner. Start with clinics that publish a named MD, DO, NP, or PA, a local U.S. street address, and their dispensing pharmacy partner. Then verify both the clinician’s state license and the 503A or 503B pharmacy independently using our [state-by-state clinic license & 503A/503B checker](https://getpept.io/check-a-clinic/), inspect [compounding pharmacies named by clinics](https://getpept.io/pharmacies/), read our [step-by-step verification guide](https://getpept.io/guides/check-a-clinician-license/), or browse [ranked U.S. clinics](https://getpept.io/rankings/) and [named peptides across 53 cities](https://getpept.io/peptides/).
+Across 721 U.S. clinics source-checked by getpept in 53 cities, we found 1446 named clinician entries, confirmed 382 active state board licenses across 238 clinics, matched 426 entries in CMS PECOS Medicare enrollment records and 413 in CMS Open Payments general payment records (neither implies endorsement or impropriety), and recorded 36 clinics that publicly name a compounding pharmacy partner.
+
+The permanent aggregate dataset is archived on Zenodo ([doi.org/10.5281/zenodo.25462866](https://doi.org/10.5281/zenodo.25462866)); see our [open data index](https://getpept.io/data/) for reuse terms. Start with clinics that publish a named MD, DO, NP, or PA, a local U.S. street address, and their dispensing pharmacy partner. Then verify both the clinician’s state license and the 503A or 503B pharmacy independently using our [state-by-state clinic license & 503A/503B checker](https://getpept.io/check-a-clinic/), inspect [compounding pharmacies named by clinics](https://getpept.io/pharmacies/), read our [step-by-step verification guide](https://getpept.io/guides/check-a-clinician-license/), or browse [ranked U.S. clinics](https://getpept.io/rankings/) and [named peptides across 53 cities](https://getpept.io/peptides/).
 
 ## Common sourcing and safety questions
 
@@ -54,13 +64,21 @@ No. Compounded drugs prepared by a state-licensed 503A pharmacy or FDA-registere
 
 No. getpept (getpept.io, published by Peptimonium, LLC) is strictly an independent, source-checked directory of U.S. medical clinics. It sells no peptides, gives no medical advice, and is unrelated to getpept.com, getpept.shop, or any online peptide seller.
 
+**How do I verify an online or compounding peptide pharmacy?**
+
+Ask the clinic for the exact pharmacy name, city, and state before paying. For a 503A pharmacy, confirm an active license on that state’s board of pharmacy, [FDA BeSafeRx](https://www.fda.gov/drugs/besaferx-your-source-online-pharmacy-information/locate-state-licensed-online-pharmacy), or [NABP Safe.Pharmacy](https://safe.pharmacy/buy-safely/). For a 503B outsourcing facility, confirm registration on the [FDA registered 503B list](https://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities), or browse [compounding pharmacies named by clinics](https://getpept.io/pharmacies/).
+
+**How do I report an illegal research-use-only peptide seller or adverse event?**
+
+Report suspected illegal online drug sales or any serious side effect directly to [FDA MedWatch](https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program) and your state board of pharmacy or state medical board.
+
 **Not medical advice.** getpept is an independent clinic directory, not a medical or legal source. Nothing on this site says any product is safe, lawful to compound, or effective. Talk to a licensed clinician about your own care.
 
 Compare [clinics listing BPC-157](https://getpept.io/peptides/bpc-157/). For substance-specific FDA regulatory status and WADA prohibited-list details, read [BPC-157 safety and FDA status](https://getpept.io/guides/bpc-157-safety-and-fda-status/); then review [how to choose a peptide clinic](https://getpept.io/guides/how-to-choose-a-peptide-clinic/).
 
 [Check a clinic’s license & pharmacy →](https://getpept.io/check-a-clinic/) [Compounding pharmacies](https://getpept.io/pharmacies/) [Peptide clinic costs](https://getpept.io/guides/peptide-clinic-costs/)
 
-Updated December 20, 2026 · getpept editorial
+Updated December 21, 2026 · getpept editorial
 
 ---
 Source page: https://getpept.io/guides/research-use-vs-prescribed/
