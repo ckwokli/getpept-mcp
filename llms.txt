@@ -64,7 +64,7 @@ Every number and date below is computed from the published dataset (version 2026
 
 
 ## Which clinics name which peptide
-- [All peptides named on clinic websites](https://getpept.io/peptides/) (JSON: https://getpept.io/data/peptides.json): 644 of 721 clinics name at least one peptide or GLP-1 medication on their own sites (checked Dec 21, 2026). getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See ["Research use only" vs prescribed](https://getpept.io/guides/research-use-vs-prescribed/).
+- [All peptides named on clinic websites](https://getpept.io/peptides/) (JSON: https://getpept.io/data/peptides.json): 644 of 721 clinics name at least one peptide or GLP-1 medication on their own sites (checked Dec 22, 2026). getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See ["Research use only" vs prescribed](https://getpept.io/guides/research-use-vs-prescribed/).
 - [Clinics that name BPC-157](https://getpept.io/peptides/bpc-157/): 419 clinics across 52 cities (Peptide).
 - [Clinics that name sermorelin](https://getpept.io/peptides/sermorelin/): 391 clinics across 52 cities (Peptide).
 - [Clinics that name ipamorelin](https://getpept.io/peptides/ipamorelin/): 337 clinics across 50 cities (Peptide).
