@@ -1,0 +1,1661 @@
+{
+ "schema_version": "1.0.0",
+ "updated_at": "2026-12-22T22:45:00Z",
+ "checked_at": "2026-12-22",
+ "source": "https://getpept.io/data/telehealth.json",
+ "separate_from_brick_and_mortar": true,
+ "scope_note": "Separate national online telehealth index covering 25 clinician-prescribed U.S. telehealth platforms. Completely separate from getpept's 721 brick-and-mortar U.S. clinics: does not affect any clinic score, oversight tier, or city ranking. Zero affiliate links and zero research-use-only (RUO) sellers.",
+ "fda_glp1_position": {
+  "title": "FDA position on compounded GLP-1s and unapproved peptides",
+  "summary": "Compounded semaglutide, compounded tirzepatide, and compounded sermorelin are not FDA-approved drugs and do not undergo FDA pre-market review for safety, effectiveness, or manufacturing quality. FDA has issued safety warnings about dosing errors and unverified active ingredients in unapproved GLP-1 drugs and warns against marketing compounded drugs as generic equivalents. Separately, HHS FR Doc. 2026-26219 (filed Dec. 22, 2026) addresses 503A enforcement discretion for six specific peptides (BPC-157, TB-500, MOTS-c, Semax, Epitalon, and KPV); it is not FDA approval and does not cover GLP-1 drugs or sermorelin.",
+  "sources": [
+   {
+    "label": "FDA Concerns with Unapproved GLP-1 Drugs",
+    "url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
+   },
+   {
+    "label": "Federal Register FR Doc. 2026-26219",
+    "url": "https://www.federalregister.gov/d/2026-26219"
+   }
+  ]
+ },
+ "summary": {
+  "providers_total": 25,
+  "sermorelin_providers": 20,
+  "sermorelin_priced_monthly": 10,
+  "sermorelin_monthly_min_usd": 116.0,
+  "sermorelin_monthly_max_usd": 199.99,
+  "sermorelin_monthly_median_usd": 149.0,
+  "glp1_providers": 21,
+  "no_membership_fee_count": 17,
+  "pharmacy_named_count": 6,
+  "brand_only_glp1_count": 3,
+  "medical_leadership_named_count": 16,
+  "states_count_disclosed": 11
+ },
+ "providers": [
+  {
+   "slug": "agelessrx",
+   "name": "AgelessRx",
+   "official_website": "https://agelessrx.com/",
+   "category": "longevity_peptides",
+   "peptides_offered": [
+    "sermorelin",
+    "nad-plus",
+    "semaglutide",
+    "tirzepatide"
+   ],
+   "compounded_glp1_offered": true,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "sermorelin",
+     "label": "Compounded Sermorelin (ongoing 3-month plan rate)",
+     "amount_usd": 149,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Promo $99 first month advertised on multi-month commitment; standard rate ~$149/mo.",
+     "source_url": "https://agelessrx.com/sermorelin/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 0,
+   "consult_fee_usd": 0,
+   "labs_required": null,
+   "fee_notes": "No separate membership fee; online evaluation included in plan price.",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": false,
+    "note": "States prescriptions are filled by state-licensed 503A compounding pharmacies without naming one facility on the product overview.",
+    "source_url": "https://agelessrx.com/sermorelin/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": true,
+    "named_leaders": [
+     "Dr. Jenell Decker, MD (Medical Director)"
+    ],
+    "prescriber_model": "Licensed telehealth MD/DO/NP/PA review",
+    "source_url": "https://agelessrx.com/"
+   },
+   "states_served": {
+    "count": 50,
+    "note": "Ships across all 50 U.S. states (state-mandated video visits or cold-ship limits may apply).",
+    "source_url": "https://agelessrx.com/sermorelin/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": false,
+    "medical_leadership_named": true,
+    "states_served_disclosed": true,
+    "checks_met": 4
+   }
+  },
+  {
+   "slug": "maximus",
+   "name": "Maximus",
+   "official_website": "https://www.maximustribe.com/",
+   "category": "multi_therapy",
+   "peptides_offered": [
+    "sermorelin",
+    "tirzepatide",
+    "semaglutide"
+   ],
+   "compounded_glp1_offered": true,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "sermorelin",
+     "label": "Compounded Sermorelin injections",
+     "amount_usd": 199.99,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Daily at-home subcutaneous kit; no membership fee.",
+     "source_url": "https://www.maximustribe.com/growth-hormone-peptides/sermorelin-growth-hormone-therapy",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "tirzepatide",
+     "label": "Compounded Tirzepatide (12-month plan starting rate)",
+     "amount_usd": 149.99,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Flat rate across dose tiers on 12-month commitment.",
+     "source_url": "https://www.maximustribe.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 0,
+   "consult_fee_usd": 0,
+   "labs_required": null,
+   "fee_notes": "No separate membership fee; doctor messaging included.",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": false,
+    "note": "States U.S.-licensed, LegitScript-certified compounding pharmacies; specific pharmacy names not published on landing page.",
+    "source_url": "https://www.maximustribe.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": true,
+    "named_leaders": [
+     "Dr. Cameron Sepah (CEO)",
+     "Dr. Michael Koehler (Medical Advisor)"
+    ],
+    "prescriber_model": "Licensed board-certified physician review",
+    "source_url": "https://www.maximustribe.com/"
+   },
+   "states_served": {
+    "count": 49,
+    "note": "Sermorelin listed as available in 49 states (excludes Alabama); GLP-1 availability checked at intake.",
+    "source_url": "https://www.maximustribe.com/growth-hormone-peptides/sermorelin-growth-hormone-therapy"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": false,
+    "medical_leadership_named": true,
+    "states_served_disclosed": true,
+    "checks_met": 4
+   }
+  },
+  {
+   "slug": "strut-health",
+   "name": "Strut Health",
+   "official_website": "https://www.struthealth.com/",
+   "category": "multi_therapy",
+   "peptides_offered": [
+    "sermorelin",
+    "semaglutide",
+    "tirzepatide"
+   ],
+   "compounded_glp1_offered": true,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "sermorelin",
+     "label": "Compounded Sermorelin injectable",
+     "amount_usd": 119,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Subcutaneous vial (typically 5 days/week); sublingual lozenge option $99 per 42-day supply.",
+     "source_url": "https://www.struthealth.com/",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "tirzepatide",
+     "label": "Compounded Tirzepatide injectable (auto-refill)",
+     "amount_usd": 219,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Listed as flat-rate auto-refill price.",
+     "source_url": "https://www.struthealth.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 0,
+   "consult_fee_usd": 0,
+   "labs_required": false,
+   "fee_notes": "Online consultation, follow-ups, and shipping included in medication price.",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": false,
+    "note": "States licensed U.S. compounding pharmacies; individual facility names not shown on product summary.",
+    "source_url": "https://www.struthealth.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": true,
+    "named_leaders": [
+     "Simal Patel, MD (Founder & CEO)"
+    ],
+    "prescriber_model": "Licensed telehealth clinician review",
+    "source_url": "https://www.struthealth.com/"
+   },
+   "states_served": {
+    "count": null,
+    "note": "Available in most U.S. states; exact state eligibility checked at start of online visit.",
+    "source_url": "https://www.struthealth.com/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": false,
+    "medical_leadership_named": true,
+    "states_served_disclosed": false,
+    "checks_met": 3
+   }
+  },
+  {
+   "slug": "join-amble",
+   "name": "Amble",
+   "official_website": "https://joinamble.com/",
+   "category": "multi_therapy",
+   "peptides_offered": [
+    "sermorelin",
+    "semaglutide",
+    "tirzepatide",
+    "tesamorelin",
+    "nad-plus"
+   ],
+   "compounded_glp1_offered": true,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "sermorelin",
+     "label": "Compounded Sermorelin (1-month plan)",
+     "amount_usd": 159,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "$149/mo on 3-month ($447 upfront) or $135/mo on 6-month ($810 upfront) plans.",
+     "source_url": "https://joinamble.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 0,
+   "consult_fee_usd": 0,
+   "labs_required": false,
+   "fee_notes": "No membership fee; supplies, shipping, and check-ins included.",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": false,
+    "note": "States state-licensed 503A compounding pharmacies and FDA-registered 503B outsourcing facilities; specific names not listed on main pricing summary.",
+    "source_url": "https://joinamble.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": false,
+    "named_leaders": [],
+    "prescriber_model": "Async review (video/audio in NM, KS, WV, LA, MS)",
+    "source_url": "https://joinamble.com/"
+   },
+   "states_served": {
+    "count": 50,
+    "note": "All 50 U.S. states (video/audio visit required in NM, KS, WV, LA, and MS).",
+    "source_url": "https://joinamble.com/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": false,
+    "medical_leadership_named": false,
+    "states_served_disclosed": true,
+    "checks_met": 3
+   }
+  },
+  {
+   "slug": "join-fridays",
+   "name": "Fridays",
+   "official_website": "https://www.joinfridays.com/",
+   "category": "multi_therapy",
+   "peptides_offered": [
+    "sermorelin",
+    "semaglutide",
+    "tirzepatide",
+    "nad-plus"
+   ],
+   "compounded_glp1_offered": true,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "sermorelin",
+     "label": "Compounded Sermorelin injections (month-to-month)",
+     "amount_usd": 179,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Standard 1-month supply.",
+     "source_url": "https://www.joinfridays.com/",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "semaglutide",
+     "label": "Compounded Semaglutide (starting rate)",
+     "amount_usd": 150,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "No separate membership fee; annual/multi-month promos vary.",
+     "source_url": "https://www.joinfridays.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 0,
+   "consult_fee_usd": 0,
+   "labs_required": false,
+   "fee_notes": "No separate membership, sign-up, or lab fees on standard plans.",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": false,
+    "note": "States state-regulated U.S. compounding facilities; individual pharmacy names not posted publicly on homepage.",
+    "source_url": "https://www.joinfridays.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": true,
+    "named_leaders": [
+     "Dr. Weiss Surkhabi (Chief Medical Officer)"
+    ],
+    "prescriber_model": "Licensed clinicians via OpenLoop Health network",
+    "source_url": "https://www.joinfridays.com/"
+   },
+   "states_served": {
+    "count": null,
+    "note": "Broad U.S. coverage via OpenLoop Health; explicitly not available in all 50 states.",
+    "source_url": "https://www.joinfridays.com/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": false,
+    "medical_leadership_named": true,
+    "states_served_disclosed": false,
+    "checks_met": 3
+   }
+  },
+  {
+   "slug": "trt-nation",
+   "name": "TRT Nation",
+   "official_website": "https://trtnation.com/",
+   "category": "multi_therapy",
+   "peptides_offered": [
+    "sermorelin",
+    "semaglutide",
+    "tirzepatide"
+   ],
+   "compounded_glp1_offered": true,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "sermorelin",
+     "label": "Compounded Sermorelin",
+     "amount_usd": 199.99,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "No recurring membership fee.",
+     "source_url": "https://trtnation.com/",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "tirzepatide",
+     "label": "Compounded Tirzepatide (flat rate)",
+     "amount_usd": 219,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Listed flat rate across doses; optional blood work panel ~$129.",
+     "source_url": "https://trtnation.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 0,
+   "consult_fee_usd": 0,
+   "labs_required": null,
+   "fee_notes": "No monthly membership fee; optional lab panel listed around $129.",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": false,
+    "note": "States licensed U.S. compounding pharmacies without naming specific facilities on main catalog page.",
+    "source_url": "https://trtnation.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": false,
+    "named_leaders": [],
+    "prescriber_model": "Licensed U.S. telehealth providers",
+    "source_url": "https://trtnation.com/"
+   },
+   "states_served": {
+    "count": null,
+    "note": "Serves majority of U.S. states; state eligibility checked during signup.",
+    "source_url": "https://trtnation.com/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": false,
+    "medical_leadership_named": false,
+    "states_served_disclosed": false,
+    "checks_met": 2
+   }
+  },
+  {
+   "slug": "brello-health",
+   "name": "Brello Health",
+   "official_website": "https://www.brellohealth.com/",
+   "category": "multi_therapy",
+   "peptides_offered": [
+    "sermorelin",
+    "semaglutide",
+    "tirzepatide",
+    "nad-plus"
+   ],
+   "compounded_glp1_offered": true,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "sermorelin",
+     "label": "Compounded Sermorelin (3-month plan, ~$116/mo)",
+     "amount_usd": 116,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Billed $349 per 3-month plan (renews every 11 weeks).",
+     "source_url": "https://www.brellohealth.com/",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "semaglutide",
+     "label": "Compounded Semaglutide (3-month plan, ~$133/mo)",
+     "amount_usd": 133,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Billed $399 per 3-month plan (renews every 11 weeks).",
+     "source_url": "https://www.brellohealth.com/",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "tirzepatide",
+     "label": "Compounded Tirzepatide (3-month plan, ~$166/mo)",
+     "amount_usd": 166,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Billed $499 per 3-month plan (renews every 11 weeks).",
+     "source_url": "https://www.brellohealth.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 0,
+   "consult_fee_usd": 0,
+   "labs_required": false,
+   "fee_notes": "Provider review, medication, and supplies included in 3-month subscription price.",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": false,
+    "note": "States U.S.-based 503A compounding pharmacies; specific facility names vary by state.",
+    "source_url": "https://www.brellohealth.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": true,
+    "named_leaders": [
+     "Dr. Stephanie Chan, PharmD, FDN-P (Director of Education)"
+    ],
+    "prescriber_model": "Licensed telehealth medical provider review",
+    "source_url": "https://www.brellohealth.com/"
+   },
+   "states_served": {
+    "count": null,
+    "note": "State-by-state availability published on site and checked during intake.",
+    "source_url": "https://www.brellohealth.com/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": false,
+    "medical_leadership_named": true,
+    "states_served_disclosed": false,
+    "checks_met": 3
+   }
+  },
+  {
+   "slug": "hone-health",
+   "name": "Hone Health",
+   "official_website": "https://honehealth.com/",
+   "category": "longevity_peptides",
+   "peptides_offered": [
+    "sermorelin"
+   ],
+   "compounded_glp1_offered": false,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "sermorelin",
+     "label": "Compounded Sermorelin (medication only, plus membership)",
+     "amount_usd": 130,
+     "amount_max_usd": 175,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Separate Basic ($25/mo), Plus ($135/mo), or Premium ($155/mo) membership required.",
+     "source_url": "https://honehealth.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 25,
+   "consult_fee_usd": null,
+   "labs_required": true,
+   "fee_notes": "Membership tiers: Basic $25/mo (labs every 6 mo), Plus ~$135/mo, Premium $155/mo (video MD consults + labs).",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": false,
+    "note": "States licensed partner compounding pharmacies; specific pharmacy names not listed on main pricing FAQ.",
+    "source_url": "https://honehealth.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": true,
+    "named_leaders": [
+     "Dr. James Staheli, DO (Medical Director, Broad Health)",
+     "Dr. Steven D. Wise, MD"
+    ],
+    "prescriber_model": "Licensed physician telehealth consultations",
+    "source_url": "https://honehealth.com/"
+   },
+   "states_served": {
+    "count": null,
+    "note": "Available across most U.S. states; verified dynamically at intake.",
+    "source_url": "https://honehealth.com/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": false,
+    "medical_leadership_named": true,
+    "states_served_disclosed": false,
+    "checks_met": 3
+   }
+  },
+  {
+   "slug": "found",
+   "name": "Found",
+   "official_website": "https://joinfound.com/",
+   "category": "multi_therapy",
+   "peptides_offered": [
+    "sermorelin",
+    "semaglutide",
+    "tirzepatide"
+   ],
+   "compounded_glp1_offered": true,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "sermorelin",
+     "label": "Compounded Sermorelin (member add-on range)",
+     "amount_usd": 139,
+     "amount_max_usd": 179,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Member pricing; separate weight-care membership starts at $49 to $79/mo.",
+     "source_url": "https://joinfound.com/",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "semaglutide",
+     "label": "Compounded Semaglutide (cash-pay bundled range)",
+     "amount_usd": 99,
+     "amount_max_usd": 269,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Depends on 1, 3, 6, or 12-month prepaid term.",
+     "source_url": "https://joinfound.com/",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "tirzepatide",
+     "label": "Compounded Tirzepatide (cash-pay bundled range)",
+     "amount_usd": 169,
+     "amount_max_usd": 339,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Depends on 1, 3, 6, or 12-month prepaid term.",
+     "source_url": "https://joinfound.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 49,
+   "consult_fee_usd": 0,
+   "labs_required": null,
+   "fee_notes": "Insurance-assisted membership starts $49 to $79/mo; cash-pay compounded plans bundle care on 28-day cycles.",
+   "pharmacy_disclosure": {
+    "named": true,
+    "pharmacies": [
+     "NovoCare Pharmacy (brand)",
+     "LillyDirect Pharmacy Solutions (brand)"
+    ],
+    "brand_only_glp1": false,
+    "note": "Names brand-name fulfillment partners (NovoCare, LillyDirect); compounded pharmacy names not listed on main pricing page.",
+    "source_url": "https://joinfound.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": true,
+    "named_leaders": [
+     "Dr. Rekha Kumar, MD, MS (Senior Medical Advisor)",
+     "Dr. Julie Doyle, MD, MSCP (Medical Director)"
+    ],
+    "prescriber_model": "Board-certified MD/DO and NP telehealth care team",
+    "source_url": "https://joinfound.com/"
+   },
+   "states_served": {
+    "count": null,
+    "note": "Broad U.S. coverage; compounded options not available in all states.",
+    "source_url": "https://joinfound.com/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": true,
+    "medical_leadership_named": true,
+    "states_served_disclosed": false,
+    "checks_met": 4
+   }
+  },
+  {
+   "slug": "hims",
+   "name": "Hims",
+   "official_website": "https://www.hims.com/",
+   "category": "multi_therapy",
+   "peptides_offered": [
+    "sermorelin",
+    "semaglutide",
+    "tirzepatide",
+    "nad-plus"
+   ],
+   "compounded_glp1_offered": false,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "sermorelin",
+     "label": "Sermorelin (medication plus $49/mo Care+ membership)",
+     "amount_usd": 149,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "$149/mo medication + $49/mo Care+ peptide membership (~$198/mo total).",
+     "source_url": "https://www.hims.com/",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "semaglutide",
+     "label": "Wegovy brand-name pill (plus Care+ Weight Loss)",
+     "amount_usd": 149,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Wegovy pen starts ~$199/mo; Care+ Weight Loss is $39 first month, then $149/mo.",
+     "source_url": "https://www.hims.com/weight-loss",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 49,
+   "consult_fee_usd": 0,
+   "labs_required": null,
+   "fee_notes": "Care+ membership billed separately ($49/mo peptides; $39 first mo then $149/mo Care+ Weight Loss).",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": true,
+    "note": "Primary GLP-1 track emphasizes FDA-approved brand-name Wegovy and Zepbound; sermorelin compounded by affiliated/partner pharmacies.",
+    "source_url": "https://www.hims.com/weight-loss"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": true,
+    "named_leaders": [
+     "Dr. Patrick Carroll, MD (Chief Medical Officer)"
+    ],
+    "prescriber_model": "Licensed telehealth provider network",
+    "source_url": "https://www.hims.com/"
+   },
+   "states_served": {
+    "count": null,
+    "note": "Not available in all 50 states; eligibility checked at intake.",
+    "source_url": "https://www.hims.com/weight-loss"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": true,
+    "medical_leadership_named": true,
+    "states_served_disclosed": false,
+    "checks_met": 4
+   }
+  },
+  {
+   "slug": "ro",
+   "name": "Ro",
+   "official_website": "https://ro.co/",
+   "category": "glp1_metabolic",
+   "peptides_offered": [
+    "semaglutide",
+    "tirzepatide"
+   ],
+   "compounded_glp1_offered": false,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "tirzepatide",
+     "label": "Zepbound KwikPen cash-pay (plus Ro Body membership)",
+     "amount_usd": 299,
+     "amount_max_usd": 499,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "$299/mo at 2.5 mg scaling to $399 to $499/mo at higher doses; membership $39 first mo, then $149/mo monthly ($74 to $99/mo prepaid).",
+     "source_url": "https://ro.co/weight-loss/",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "semaglutide",
+     "label": "Wegovy pill cash-pay (starting dose, plus membership)",
+     "amount_usd": 149,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Higher doses cost more; Ro Body membership billed separately.",
+     "source_url": "https://ro.co/weight-loss/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 149,
+   "consult_fee_usd": 0,
+   "labs_required": null,
+   "fee_notes": "Ro Body membership: $39 first mo, then $149/mo ($99/mo 3-mo, $89/mo 6-mo, $74/mo 12-mo prepaid). Medication separate.",
+   "pharmacy_disclosure": {
+    "named": true,
+    "pharmacies": [
+     "LillyDirect"
+    ],
+    "brand_only_glp1": true,
+    "note": "FDA-approved brand-name GLP-1s only; integrated directly with Eli Lilly LillyDirect self-pay pharmacy channel.",
+    "source_url": "https://ro.co/weight-loss/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": true,
+    "named_leaders": [
+     "Dr. Melynda Barnes, MD (Chief Medical Officer)"
+    ],
+    "prescriber_model": "Licensed telehealth physicians and coaching team",
+    "source_url": "https://ro.co/"
+   },
+   "states_served": {
+    "count": null,
+    "note": "National U.S. telehealth coverage; state eligibility checked dynamically during intake.",
+    "source_url": "https://ro.co/weight-loss/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": true,
+    "medical_leadership_named": true,
+    "states_served_disclosed": false,
+    "checks_met": 4
+   }
+  },
+  {
+   "slug": "noom-med",
+   "name": "Noom Med",
+   "official_website": "https://www.noom.com/weight-loss-medication/",
+   "category": "glp1_metabolic",
+   "peptides_offered": [
+    "semaglutide",
+    "tirzepatide"
+   ],
+   "compounded_glp1_offered": true,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "semaglutide",
+     "label": "Wegovy pill cash-pay (starting dose, plus membership)",
+     "amount_usd": 149,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Wegovy pen ~$199/mo; behavioral/clinical subscription $29 first mo then ~$39/mo.",
+     "source_url": "https://www.noom.com/weight-loss-medication/",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "tirzepatide",
+     "label": "Zepbound KwikPen cash-pay (starting dose, plus membership)",
+     "amount_usd": 299,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Higher doses vary; optional compounded tracks also offered in select states.",
+     "source_url": "https://www.noom.com/weight-loss-medication/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 39,
+   "consult_fee_usd": 0,
+   "labs_required": null,
+   "fee_notes": "Behavioral/telehealth subscription starts $29 first mo then ~$39/mo (commitment terms vary).",
+   "pharmacy_disclosure": {
+    "named": true,
+    "pharmacies": [
+     "Tailor Made Compounding (affiliated 503A)",
+     "LillyDirect (brand)",
+     "NovoCare / CenterWell (brand)"
+    ],
+    "brand_only_glp1": false,
+    "note": "Discloses acquisition of Tailor Made Compounding plus brand-name fulfillment partners.",
+    "source_url": "https://www.noom.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": true,
+    "named_leaders": [
+     "Dr. Jeffrey Egler, MD (Chief Medical Officer)"
+    ],
+    "prescriber_model": "Licensed clinicians paired with coaching curriculum",
+    "source_url": "https://www.noom.com/"
+   },
+   "states_served": {
+    "count": null,
+    "note": "National U.S. service; certain compounded tracks restricted by state.",
+    "source_url": "https://www.noom.com/weight-loss-medication/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": true,
+    "medical_leadership_named": true,
+    "states_served_disclosed": false,
+    "checks_met": 4
+   }
+  },
+  {
+   "slug": "lifemd",
+   "name": "LifeMD",
+   "official_website": "https://lifemd.com/weight-management/",
+   "category": "glp1_metabolic",
+   "peptides_offered": [
+    "semaglutide",
+    "tirzepatide"
+   ],
+   "compounded_glp1_offered": false,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "semaglutide",
+     "label": "Wegovy cash-pay (starting dose, plus program fee)",
+     "amount_usd": 199,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Program fee $39 to $75 first month, then ~$149/mo.",
+     "source_url": "https://lifemd.com/weight-management/",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "tirzepatide",
+     "label": "Zepbound vials cash-pay (starting dose, plus program fee)",
+     "amount_usd": 299,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Program fee billed separately; NY/NJ/RI labs billed directly to patient or insurance.",
+     "source_url": "https://lifemd.com/weight-management/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 149,
+   "consult_fee_usd": 0,
+   "labs_required": null,
+   "fee_notes": "Weight Management program fee ~$149/mo ongoing ($39 to $75 intro); LifeMD Plus general care ~$19/mo.",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": true,
+    "note": "Focuses on FDA-approved brand-name GLP-1 medications (Wegovy, Zepbound, Ozempic, Mounjaro) via affiliated/retail pharmacies.",
+    "source_url": "https://lifemd.com/weight-management/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": true,
+    "named_leaders": [
+     "Dr. Anthony Puopolo, MD (Chief Medical Officer)"
+    ],
+    "prescriber_model": "Board-certified MD/DO and NP team licensed in 50 states",
+    "source_url": "https://lifemd.com/"
+   },
+   "states_served": {
+    "count": 50,
+    "note": "Medical team licensed across all 50 states (NY, NJ, RI labs billed directly due to state law).",
+    "source_url": "https://lifemd.com/weight-management/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": true,
+    "medical_leadership_named": true,
+    "states_served_disclosed": true,
+    "checks_met": 5
+   }
+  },
+  {
+   "slug": "orderlymeds",
+   "name": "OrderlyMeds",
+   "official_website": "https://orderlymeds.com/",
+   "category": "multi_therapy",
+   "peptides_offered": [
+    "semaglutide",
+    "tirzepatide",
+    "sermorelin",
+    "nad-plus"
+   ],
+   "compounded_glp1_offered": true,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "semaglutide",
+     "label": "Compounded Semaglutide (standard flat rate)",
+     "amount_usd": 149,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "2-month starter billed $149 total (~$74/mo); flat rate does not rise with dose.",
+     "source_url": "https://orderlymeds.com/",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "tirzepatide",
+     "label": "Compounded Tirzepatide (standard flat rate)",
+     "amount_usd": 299,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "2-month starter billed $299 total (~$149/mo); flat rate does not rise with dose.",
+     "source_url": "https://orderlymeds.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 0,
+   "consult_fee_usd": 0,
+   "labs_required": false,
+   "fee_notes": "No membership fee; pay per order/refill after check-in; not auto-renewing.",
+   "pharmacy_disclosure": {
+    "named": true,
+    "pharmacies": [
+     "SmartPharmaRx",
+     "PerfectRx"
+    ],
+    "brand_only_glp1": false,
+    "note": "Publicly names SmartPharmaRx and PerfectRx as state-licensed 503A partner pharmacies.",
+    "source_url": "https://orderlymeds.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": false,
+    "named_leaders": [],
+    "prescriber_model": "Licensed telehealth clinician check-ins",
+    "source_url": "https://orderlymeds.com/"
+   },
+   "states_served": {
+    "count": 50,
+    "note": "Ships across all 50 U.S. states via partner pharmacy network.",
+    "source_url": "https://orderlymeds.com/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": true,
+    "medical_leadership_named": false,
+    "states_served_disclosed": true,
+    "checks_met": 4
+   }
+  },
+  {
+   "slug": "mochi-health",
+   "name": "Mochi Health",
+   "official_website": "https://joinmochi.com/",
+   "category": "glp1_metabolic",
+   "peptides_offered": [
+    "semaglutide",
+    "tirzepatide"
+   ],
+   "compounded_glp1_offered": true,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "semaglutide",
+     "label": "Compounded Semaglutide (starting dose, plus membership)",
+     "amount_usd": 60,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Dose-based pricing scales up; Health membership $79/mo ($49/mo annual) separate.",
+     "source_url": "https://joinmochi.com/",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "tirzepatide",
+     "label": "Compounded Tirzepatide (starting dose, plus membership)",
+     "amount_usd": 90,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Dose-based pricing scales up; Health membership $79/mo ($49/mo annual) separate.",
+     "source_url": "https://joinmochi.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 79,
+   "consult_fee_usd": 0,
+   "labs_required": null,
+   "fee_notes": "Cash-pay Health membership $79/mo ($49/mo annual); Covered track $199/yr with insurance visits.",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": false,
+    "note": "States licensed U.S. compounding and retail pharmacies without listing active pharmacy names on main pricing summary.",
+    "source_url": "https://joinmochi.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": true,
+    "named_leaders": [
+     "Dr. Myra Ahmad, MD (Founder & CEO)"
+    ],
+    "prescriber_model": "Licensed physicians plus registered dietitians",
+    "source_url": "https://joinmochi.com/"
+   },
+   "states_served": {
+    "count": 50,
+    "note": "Available in all 50 U.S. states.",
+    "source_url": "https://joinmochi.com/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": false,
+    "medical_leadership_named": true,
+    "states_served_disclosed": true,
+    "checks_met": 4
+   }
+  },
+  {
+   "slug": "lavender-sky-health",
+   "name": "Lavender Sky Health",
+   "official_website": "https://www.lavenderskyhealth.com/",
+   "category": "multi_therapy",
+   "peptides_offered": [
+    "sermorelin",
+    "semaglutide",
+    "tirzepatide"
+   ],
+   "compounded_glp1_offered": true,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "semaglutide",
+     "label": "Compounded Semaglutide Tier 1 (8 to 10 week supply, monthly equiv.)",
+     "amount_usd": 78,
+     "amount_max_usd": 137,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "$195 to $275 prepaid per 8 to 10 week supply depending on pharmacy; $65 new patient consult.",
+     "source_url": "https://www.lavenderskyhealth.com/",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "tirzepatide",
+     "label": "Compounded Tirzepatide Tier 1 (starting plan)",
+     "amount_usd": 199,
+     "unit": "plan",
+     "includes_medication": true,
+     "dose_escalation_note": "Scales by pharmacy and dose tier; $65 new patient consult, $35 annual follow-up.",
+     "source_url": "https://www.lavenderskyhealth.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 0,
+   "consult_fee_usd": 65,
+   "labs_required": false,
+   "fee_notes": "No monthly membership fee for compounded plans; $65 new patient consult, $35 annual follow-up. Brand plans carry $25/mo fee.",
+   "pharmacy_disclosure": {
+    "named": true,
+    "pharmacies": [
+     "Alchemist Pharmacy",
+     "Empower Pharmacy",
+     "Hallandale Pharmacy",
+     "Red Rock Pharmacy",
+     "Southend Pharmacy",
+     "Strive Pharmacy"
+    ],
+    "brand_only_glp1": false,
+    "note": "Publishes pharmacy-by-pharmacy catalog and state coverage matrix across named 503A partners.",
+    "source_url": "https://www.lavenderskyhealth.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": false,
+    "named_leaders": [],
+    "prescriber_model": "Licensed telehealth provider consults",
+    "source_url": "https://www.lavenderskyhealth.com/"
+   },
+   "states_served": {
+    "count": 50,
+    "note": "All 50 states and D.C.; individual partner pharmacies vary by state.",
+    "source_url": "https://www.lavenderskyhealth.com/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": true,
+    "medical_leadership_named": false,
+    "states_served_disclosed": true,
+    "checks_met": 4
+   }
+  },
+  {
+   "slug": "henry-meds",
+   "name": "Henry Meds",
+   "official_website": "https://henrymeds.com/",
+   "category": "multi_therapy",
+   "peptides_offered": [
+    "semaglutide",
+    "tirzepatide",
+    "sermorelin"
+   ],
+   "compounded_glp1_offered": true,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "semaglutide",
+     "label": "Compounded Semaglutide injectable (month-to-month)",
+     "amount_usd": 297,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Includes provider consult, supplies, and shipping; multi-month prepay lowers effective rate.",
+     "source_url": "https://henrymeds.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 0,
+   "consult_fee_usd": 0,
+   "labs_required": false,
+   "fee_notes": "No separate membership fee; initial evaluation free unless prescribed.",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": false,
+    "note": "States state-regulated 503A/503B compounding pharmacies without naming one facility on main pricing card.",
+    "source_url": "https://henrymeds.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": true,
+    "named_leaders": [
+     "Dr. Steven Peacock, DO (Chief Medical Officer)"
+    ],
+    "prescriber_model": "Licensed telehealth clinicians",
+    "source_url": "https://henrymeds.com/"
+   },
+   "states_served": {
+    "count": null,
+    "note": "Broad U.S. coverage; zip code verified during online intake.",
+    "source_url": "https://henrymeds.com/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": false,
+    "medical_leadership_named": true,
+    "states_served_disclosed": false,
+    "checks_met": 3
+   }
+  },
+  {
+   "slug": "good-life-meds",
+   "name": "Good Life Meds",
+   "official_website": "https://www.goodlifemeds.com/",
+   "category": "multi_therapy",
+   "peptides_offered": [
+    "sermorelin",
+    "semaglutide",
+    "tirzepatide"
+   ],
+   "compounded_glp1_offered": true,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "semaglutide",
+     "label": "Compounded Semaglutide (regular monthly rate)",
+     "amount_usd": 199,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "First-month promo varies; covers visit, supplies, and expedited shipping.",
+     "source_url": "https://www.goodlifemeds.com/",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "tirzepatide",
+     "label": "Compounded Tirzepatide (standard monthly rate)",
+     "amount_usd": 297,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Quarterly bundles and promos vary; sermorelin quoted after intake.",
+     "source_url": "https://www.goodlifemeds.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 0,
+   "consult_fee_usd": 0,
+   "labs_required": false,
+   "fee_notes": "No added membership fee; doctor visit, medication, and shipping included.",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": false,
+    "note": "States U.S. state-licensed compounding pharmacies; exact fulfilling pharmacy depends on state and medication.",
+    "source_url": "https://www.goodlifemeds.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": false,
+    "named_leaders": [],
+    "prescriber_model": "Licensed telehealth medical providers",
+    "source_url": "https://www.goodlifemeds.com/"
+   },
+   "states_served": {
+    "count": 50,
+    "note": "Available across all 50 U.S. states.",
+    "source_url": "https://www.goodlifemeds.com/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": false,
+    "medical_leadership_named": false,
+    "states_served_disclosed": true,
+    "checks_met": 3
+   }
+  },
+  {
+   "slug": "shed",
+   "name": "Shed (ShedRx)",
+   "official_website": "https://www.tryshed.com/",
+   "category": "multi_therapy",
+   "peptides_offered": [
+    "sermorelin",
+    "semaglutide",
+    "tirzepatide"
+   ],
+   "compounded_glp1_offered": true,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "semaglutide",
+     "label": "Compounded Semaglutide (month-to-month)",
+     "amount_usd": 199,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "6-month ~$179/mo, 12-month ~$159/mo; flat rate across doses.",
+     "source_url": "https://www.tryshed.com/",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "tirzepatide",
+     "label": "Compounded Tirzepatide (month-to-month)",
+     "amount_usd": 299,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "6-month ~$269/mo, 12-month ~$239/mo; flat rate across doses.",
+     "source_url": "https://www.tryshed.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 0,
+   "consult_fee_usd": 0,
+   "labs_required": false,
+   "fee_notes": "No separate membership fee on compounded plans; brand-name GLP-1 plans carry $99/mo membership.",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": false,
+    "note": "States U.S.-licensed compounding pharmacies without naming specific facilities on main pricing summary.",
+    "source_url": "https://www.tryshed.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": false,
+    "named_leaders": [],
+    "prescriber_model": "Virtual telehealth clinician consultations",
+    "source_url": "https://www.tryshed.com/"
+   },
+   "states_served": {
+    "count": null,
+    "note": "Available across most U.S. states; verified at intake.",
+    "source_url": "https://www.tryshed.com/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": false,
+    "medical_leadership_named": false,
+    "states_served_disclosed": false,
+    "checks_met": 2
+   }
+  },
+  {
+   "slug": "eden",
+   "name": "Eden",
+   "official_website": "https://www.tryeden.com/",
+   "category": "multi_therapy",
+   "peptides_offered": [
+    "sermorelin",
+    "semaglutide",
+    "tirzepatide"
+   ],
+   "compounded_glp1_offered": true,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "semaglutide",
+     "label": "Compounded Semaglutide (starting rate)",
+     "amount_usd": 99,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Same price at every dose policy stated on structured plans; sermorelin quoted after intake.",
+     "source_url": "https://www.tryeden.com/",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "tirzepatide",
+     "label": "Compounded Tirzepatide (starting rate)",
+     "amount_usd": 129,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Promo/plan term conditions vary; brand-name Zepbound/Mounjaro paths also offered.",
+     "source_url": "https://www.tryeden.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 0,
+   "consult_fee_usd": 0,
+   "labs_required": null,
+   "fee_notes": "No hidden upfront membership fee on standard compounded tracks.",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": false,
+    "note": "States accredited state-licensed U.S. pharmacies; individual partner pharmacy names not shown on homepage.",
+    "source_url": "https://www.tryeden.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": true,
+    "named_leaders": [
+     "Dr. Halland Chen, MD (Chief Medical Innovation Officer)",
+     "Dr. Rebecca Emch (VP Pharmacy Operations)"
+    ],
+    "prescriber_model": "Licensed U.S. telehealth providers",
+    "source_url": "https://www.tryeden.com/"
+   },
+   "states_served": {
+    "count": null,
+    "note": "Broad U.S. availability; verified dynamically during online intake.",
+    "source_url": "https://www.tryeden.com/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": false,
+    "medical_leadership_named": true,
+    "states_served_disclosed": false,
+    "checks_met": 3
+   }
+  },
+  {
+   "slug": "remedy-meds",
+   "name": "Remedy Meds",
+   "official_website": "https://www.remedymeds.com/",
+   "category": "glp1_metabolic",
+   "peptides_offered": [
+    "semaglutide",
+    "tirzepatide"
+   ],
+   "compounded_glp1_offered": true,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "tirzepatide",
+     "label": "Compounded Tirzepatide (all-inclusive monthly)",
+     "amount_usd": 399,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Includes unlimited clinician access, care team messaging, and medication supply.",
+     "source_url": "https://www.remedymeds.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 0,
+   "consult_fee_usd": 0,
+   "labs_required": null,
+   "fee_notes": "All-inclusive flat monthly fee; cash-pay only (HSA/FSA accepted).",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": false,
+    "note": "States licensed and inspected U.S. compounding pharmacies without naming individual facilities on landing page.",
+    "source_url": "https://www.remedymeds.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": false,
+    "named_leaders": [],
+    "prescriber_model": "Licensed telehealth clinician network",
+    "source_url": "https://www.remedymeds.com/"
+   },
+   "states_served": {
+    "count": 49,
+    "note": "Available in 49 U.S. states (excludes Louisiana).",
+    "source_url": "https://www.remedymeds.com/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": false,
+    "medical_leadership_named": false,
+    "states_served_disclosed": true,
+    "checks_met": 3
+   }
+  },
+  {
+   "slug": "ivim-health",
+   "name": "Ivím Health",
+   "official_website": "https://www.ivimhealth.com/",
+   "category": "multi_therapy",
+   "peptides_offered": [
+    "sermorelin",
+    "semaglutide",
+    "tirzepatide"
+   ],
+   "compounded_glp1_offered": true,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "semaglutide",
+     "label": "Compounded Semaglutide (promo jumpstart range)",
+     "amount_usd": 50,
+     "amount_max_usd": 125,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Promotional 3-month bundle pricing; separate membership fees may apply depending on tier.",
+     "source_url": "https://www.ivimhealth.com/",
+     "checked_at": "2026-12-22"
+    },
+    {
+     "peptide": "tirzepatide",
+     "label": "Compounded Tirzepatide (promo jumpstart range)",
+     "amount_usd": 70,
+     "amount_max_usd": 199,
+     "unit": "month",
+     "includes_medication": true,
+     "dose_escalation_note": "Promotional bundle pricing; sermorelin troches and injections priced separately.",
+     "source_url": "https://www.ivimhealth.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": null,
+   "consult_fee_usd": 0,
+   "labs_required": null,
+   "fee_notes": "Membership-based model; fee may be bundled or separate depending on selected tier.",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": false,
+    "note": "States independent state-licensed compounding pharmacies; names not listed on main overview.",
+    "source_url": "https://www.ivimhealth.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": false,
+    "named_leaders": [],
+    "prescriber_model": "Virtual provider consultations and clinical support app",
+    "source_url": "https://www.ivimhealth.com/"
+   },
+   "states_served": {
+    "count": null,
+    "note": "Available in many U.S. states; explicitly not all 50 states.",
+    "source_url": "https://www.ivimhealth.com/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": false,
+    "pharmacy_or_brand_disclosed": false,
+    "medical_leadership_named": false,
+    "states_served_disclosed": false,
+    "checks_met": 1
+   }
+  },
+  {
+   "slug": "marek-health",
+   "name": "Marek Health",
+   "official_website": "https://marekhealth.com/",
+   "category": "longevity_peptides",
+   "peptides_offered": [
+    "sermorelin"
+   ],
+   "compounded_glp1_offered": false,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "intake",
+     "label": "Guided Optimization intake assessment (one-time)",
+     "amount_usd": 299,
+     "unit": "consult",
+     "includes_medication": false,
+     "dose_escalation_note": "Foundational labs start ~$450; ongoing medication protocols typically ~$80 to $200/mo.",
+     "source_url": "https://marekhealth.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 0,
+   "consult_fee_usd": 299,
+   "labs_required": true,
+   "fee_notes": "No mandatory subscription; $299 intake + ~$450+ foundational blood panel + individual medication costs.",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": false,
+    "note": "States licensed compounding pharmacies; specific facility names provided during protocol design.",
+    "source_url": "https://marekhealth.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": false,
+    "named_leaders": [],
+    "prescriber_model": "Health coach intake + licensed medical provider telehealth visit",
+    "source_url": "https://marekhealth.com/"
+   },
+   "states_served": {
+    "count": 50,
+    "note": "All 50 states (diagnostic lab restrictions apply in NY, NJ, RI, HI).",
+    "source_url": "https://marekhealth.com/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": false,
+    "medical_leadership_named": false,
+    "states_served_disclosed": true,
+    "checks_met": 3
+   }
+  },
+  {
+   "slug": "defy-medical",
+   "name": "Defy Medical",
+   "official_website": "https://www.defymedical.com/",
+   "category": "longevity_peptides",
+   "peptides_offered": [
+    "sermorelin",
+    "tesamorelin",
+    "cjc-1295",
+    "ipamorelin",
+    "bpc-157"
+   ],
+   "compounded_glp1_offered": false,
+   "pricing_status": "not_published",
+   "pricing_note": "Individual peptide vial prices are not listed publicly without patient account/consultation; initial and follow-up consultations billed a-la-carte.",
+   "prices": [],
+   "membership_fee_usd": 0,
+   "consult_fee_usd": null,
+   "labs_required": true,
+   "fee_notes": "A-la-carte telehealth consultations and labs; no health insurance accepted (CMS-1500 available).",
+   "pharmacy_disclosure": {
+    "named": true,
+    "pharmacies": [
+     "Empower Pharmacy",
+     "Hallandale Pharmacy",
+     "APS Pharmacy"
+    ],
+    "brand_only_glp1": false,
+    "note": "Publicly names Empower Pharmacy, Hallandale Pharmacy, and APS Pharmacy as partner compounding pharmacies.",
+    "source_url": "https://www.defymedical.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": true,
+    "named_leaders": [
+     "Dr. Justin Saya, MD (Medical Director)"
+    ],
+    "prescriber_model": "Licensed MD/NP/PA telemedicine clinic",
+    "source_url": "https://www.defymedical.com/"
+   },
+   "states_served": {
+    "count": null,
+    "note": "Serves majority of U.S. states; peptide eligibility varies by state compounding rules.",
+    "source_url": "https://www.defymedical.com/"
+   },
+   "disclosure_checks": {
+    "price_published": false,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": true,
+    "medical_leadership_named": true,
+    "states_served_disclosed": false,
+    "checks_met": 3
+   }
+  },
+  {
+   "slug": "ways2well",
+   "name": "Ways2Well",
+   "official_website": "https://ways2well.com/",
+   "category": "longevity_peptides",
+   "peptides_offered": [
+    "sermorelin",
+    "nad-plus",
+    "bpc-157"
+   ],
+   "compounded_glp1_offered": false,
+   "pricing_status": "published",
+   "prices": [
+    {
+     "peptide": "consult",
+     "label": "Dedicated Peptide Consultation (medication separate)",
+     "amount_usd": 99,
+     "unit": "consult",
+     "includes_medication": false,
+     "dose_escalation_note": "Core care plan is $125/mo ($1,499/yr); Clarity bloodwork plan $499 one-time. Per-vial peptide prices not publicly posted.",
+     "source_url": "https://ways2well.com/",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "membership_fee_usd": 0,
+   "consult_fee_usd": 99,
+   "labs_required": null,
+   "fee_notes": "$99 peptide consultation (meds separate); optional Core plan $125/mo or Clarity $499 one-time.",
+   "pharmacy_disclosure": {
+    "named": false,
+    "pharmacies": [],
+    "brand_only_glp1": false,
+    "note": "States independent licensed 503A/503B compounding pharmacies without naming individual facilities on public peptide overview.",
+    "source_url": "https://ways2well.com/"
+   },
+   "clinical_oversight": {
+    "medical_leadership_named": true,
+    "named_leaders": [
+     "Danese Rexroad, MSN, APRN, FNP-C (Chief Clinical Officer)",
+     "Dr. Ian White, PhD (Chief Scientific Officer)"
+    ],
+    "prescriber_model": "Licensed NP/PA/MD clinician-guided telehealth",
+    "source_url": "https://ways2well.com/"
+   },
+   "states_served": {
+    "count": 37,
+    "note": "Lists 36 states plus D.C. on peptide consultation eligibility notice (verify exact state during booking).",
+    "source_url": "https://ways2well.com/"
+   },
+   "disclosure_checks": {
+    "price_published": true,
+    "fee_structure_clear": true,
+    "pharmacy_or_brand_disclosed": false,
+    "medical_leadership_named": true,
+    "states_served_disclosed": true,
+    "checks_met": 4
+   }
+  }
+ ]
+}

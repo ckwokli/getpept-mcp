@@ -93,6 +93,24 @@
     "description": "Structured feed of federal regulatory notices matching tracked peptides, 503A/503B compounding, or named pharmacies, cross-joined against the live clinic index."
    }
   },
+  "/data/telehealth.json": {
+   "get": {
+    "operationId": "listTelehealthPrograms",
+    "summary": "Separate 25-provider National Telehealth Index",
+    "responses": {
+     "200": {
+      "description": "Online telehealth pricing, membership fees, pharmacy disclosures, states served, and FDA GLP-1 position (separate from brick-and-mortar clinics)",
+      "content": {
+       "application/json": {}
+      }
+     }
+    },
+    "tags": [
+     "data"
+    ],
+    "description": "Separate index of 25 clinician-prescribed national U.S. telehealth programs with zero affiliate links and zero RUO sellers."
+   }
+  },
   "/clinics/{id}.json": {
    "get": {
     "operationId": "getClinic",

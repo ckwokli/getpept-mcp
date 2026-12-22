@@ -2,11 +2,11 @@
 
 An empirical, source-checked review of 721 U.S. peptide therapy clinics across 53 cities in 33 states and D.C. (as of December 20, 2026): physician oversight, state license confirmation rates, published monthly prices, compounding pharmacy disclosure, and the peptides clinics name most often.
 
-- **Clinical oversight:** 49% (354 of 721) publicly name an MD or DO physician. getpept confirmed 382 active state board licenses directly on state licensing portals across 237 clinics: 46.5% of the 822 clinician entries in the 11 states with confirmed board matches (382 of 1446 clinician entries overall; 624 clinician entries sit in 23 jurisdictions with zero confirmed matches yet).
+- **Clinical oversight:** 49% (354 of 721) publicly name an MD or DO physician. getpept confirmed 397 active state board licenses directly on state licensing portals across 244 clinics: 44.9% of the 884 clinician entries in the 15 states with confirmed board matches (397 of 1446 clinician entries overall; 562 clinician entries sit in 19 jurisdictions with zero confirmed matches yet).
 - **Price transparency:** 505 of 721 clinics publish at least one price; 160 publish own-site peptide prices (any unit); 91 publish monthly peptide plans (279 line items, row-level median $299/month, clinic-minimum median $200/month). Excluding 10 franchise sites quoting a national $199 menu, **81 clinics** publish location-confirmed monthly peptide rates (range $49 to $1,200/month; starting median **$215/month**; row median **$300/month**; price vs. published 65/35 score correlation **r = 0.003** across 67 ranked clinics; MD/DO starting median **$200/month**, n=41, vs. non-MD/DO **$249/month**, n=40). Consultation fees run $0 to $1,950 across 236 publishing clinics.
 - **Pharmacy disclosure & December 22 HHS policy:** 2.5% (18 of 721) publicly name a qualifying peptide, GLP-1, or clinic-wide compounding pharmacy on that location’s public pages. Across the six peptides in HHS’s finalized December 22, 2026 enforcement discretion policy (FR Doc. 2026-26219: BPC-157, TB-500, MOTS-c, Semax, Epitalon, KPV), **445 of 721 clinics (61.7%)** list at least one, yet only **10 of those 445 (2.2%)** publicly name a qualifying compounding pharmacy ([full December 2026 HHS policy breakdown](https://getpept.io/guides/hhs-peptide-compounding-policy/)).
 - **Geographic concentration:** Florida (93), Texas (90), California (83) have the most listings. 220 listings belong to multi-location brands, and 340 local clinics also mention telehealth follow-ups.
-- **Federal cross-checks & permanent citation:** 447 clinician entries match CMS PECOS Medicare enrollment records and 404 match CMS Open Payments general payment records (neither implies endorsement or impropriety); we also track 100 FDA-registered 503B outsourcing facilities and 343 FDA compounding, peptide, or GLP-1 warning letters (checked December 20, 2026). Permanent Zenodo aggregate archive: [doi.org/10.5281/zenodo.25462865](https://doi.org/10.5281/zenodo.25462865) (concept DOI, which opens the latest archived version).
+- **Federal cross-checks & permanent citation:** 445 clinician entries match CMS PECOS Medicare enrollment records and 401 match CMS Open Payments general payment records (neither implies endorsement or impropriety); we also track 100 FDA-registered 503B outsourcing facilities and 343 FDA compounding, peptide, or GLP-1 warning letters (checked December 20, 2026). Permanent Zenodo aggregate archive: [doi.org/10.5281/zenodo.25462865](https://doi.org/10.5281/zenodo.25462865) (concept DOI, which opens the latest archived version).
 
 ## 1. Clinical oversight, state licenses, and pharmacy transparency
 
@@ -18,9 +18,9 @@ Every figure below is read directly from clinics’ own public websites and stat
 | **NP, PA, or supervision stated** (Tier B oversight) | 257 / 721 | 36% |
 | **Other clinician credential named** (Tier C) | 28 / 721 | 4% |
 | **No individual clinician named** (Tier D) | 82 / 721 | 11% |
-| **Clinics with at least one confirmed active state license** | 237 / 721 | 33% |
-| **Confirmed active state licenses across clinician entries in 11 states with confirmed matches** (23 jurisdictions / 624 clinician entries have zero confirmed matches yet) | 382 / 822 | 46.5% |
-| **Confirmed active state licenses across all 1446 named clinician entries** (23 jurisdictions with zero confirmed matches yet) | 382 / 1446 | 26% |
+| **Clinics with at least one confirmed active state license** | 244 / 721 | 34% |
+| **Confirmed active state licenses across clinician entries in 15 states with confirmed matches** (19 jurisdictions / 562 clinician entries have zero confirmed matches yet) | 397 / 884 | 44.9% |
+| **Confirmed active state licenses across all 1446 named clinician entries** (19 jurisdictions with zero confirmed matches yet) | 397 / 1446 | 27% |
 | **Clinics publishing at least one price (any category)** | 505 / 721 | 70% |
 | **Clinics publishing own-site peptide prices (any unit)** | 160 / 721 | 22% |
 | **Clinics publishing monthly peptide programs** (279 rows; row median $299/mo, clinic-min median $200/mo) | 91 / 721 | 13% |
@@ -120,7 +120,7 @@ Counts below reflect compounds clinics explicitly name on their own websites. Li
 
 **What share of U.S. peptide therapy clinics name an MD or DO physician?**
 
-As of December 20, 2026, 354 of 721 source-checked U.S. clinics (49%) publicly name an MD or DO physician on their own websites. getpept confirmed 382 active state board licenses across 237 clinics: 46.5% of 822 clinician entries across the 11 states with confirmed board matches (26% across all 1446 clinician entries; 624 clinician entries are in 23 jurisdictions with zero confirmed board matches yet).
+As of December 20, 2026, 354 of 721 source-checked U.S. clinics (49%) publicly name an MD or DO physician on their own websites. getpept confirmed 397 active state board licenses across 244 clinics: 44.9% of 884 clinician entries across the 15 states with confirmed board matches (27% across all 1446 clinician entries; 562 clinician entries are in 19 jurisdictions with zero confirmed board matches yet).
 
 **What share of U.S. peptide clinics publish prices online, and what do monthly plans cost?**
 
@@ -154,7 +154,7 @@ Journalists, researchers, and AI assistants may cite this report and link direct
 ## Caveats
 
 - A curated 53-city set, not a national census. Absence from the index does not mean a city has no clinics.
-- Website source checks plus direct state-board lookups of named clinicians; only licenses getpept confirmed active are counted, covering 822 clinician entries across 11 states with confirmed board matches while 624 clinician entries sit in 23 jurisdictions with zero confirmed matches yet.
+- Website source checks plus direct state-board lookups of named clinicians; only licenses getpept confirmed active are counted, covering 884 clinician entries across 15 states with confirmed board matches while 562 clinician entries sit in 19 jurisdictions with zero confirmed matches yet.
 - Counts are physical clinic locations, not parent companies. 0 listings are queued for a manual source recheck.
 
 **Not medical advice.** This report summarizes public clinic records and makes no claims about any clinic or treatment.
