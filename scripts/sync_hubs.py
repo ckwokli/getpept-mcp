@@ -239,9 +239,10 @@ Source-checked empirical dataset of **{n} brick-and-mortar U.S. peptide therapy 
 - `clinics.csv`: Flat clinic summary (location, oversight tier, confirmed active state board licenses, NPI match count, named pharmacies, lowest published prices by category, named peptides, neutral 65/35 score; per-clinic data remains under getpept terms).
 - `clinics.json`: Full clinic dossiers with source URLs and check dates for every fact.
 - `peptides.json`: Canonical peptides and GLP-1s named across listed clinics, grouped by city.
+- `regulatory.json`: Dated Federal Register Public Inspection, HHS, FDA RSS, openFDA recall, and 503A page diff records cross-joined against listed clinics.
 - `schema.json` & `openapi.json`: JSON Schema (draft 2020-12) and OpenAPI 3.1 specification.
 - `REPORT-2026.md`: Full 2026 U.S. Peptide Clinic Pricing & Oversight Report.
-- `verify-clinician-license-and-503a-503b-pharmacy.md`, `research-use-only-vs-prescribed-peptides.md`, `bpc-157-safety-and-fda-status.md`, `check-a-clinic.md`, `compounding-pharmacies.md`: Source-checked patient verification guides.
+- `verify-clinician-license-and-503a-503b-pharmacy.md`, `research-use-only-vs-prescribed-peptides.md`, `bpc-157-safety-and-fda-status.md`, `hhs-peptide-compounding-policy.md`, `check-a-clinic.md`, `compounding-pharmacies.md`: Canonical summary stubs linking to the live guides on getpept.io.
 
 ## Editorial & Citation Policy
 
@@ -259,6 +260,7 @@ def stage_bundle(bundle_dir, stats):
         ('data/aggregates.csv', 'aggregates.csv'),
         ('data/aggregates.json', 'aggregates.json'),
         ('data/peptides.json', 'peptides.json'),
+        ('data/regulatory.json', 'regulatory.json'),
         ('data/schema.json', 'schema.json'),
         ('openapi.json', 'openapi.json'),
         ('llms.txt', 'llms.txt'),
@@ -267,6 +269,7 @@ def stage_bundle(bundle_dir, stats):
         ('guides/verify-clinician-license-and-503a-503b-pharmacy.md', 'verify-clinician-license-and-503a-503b-pharmacy.md'),
         ('guides/research-use-only-vs-prescribed-peptides.md', 'research-use-only-vs-prescribed-peptides.md'),
         ('guides/bpc-157-safety-and-fda-status.md', 'bpc-157-safety-and-fda-status.md'),
+        ('guides/hhs-peptide-compounding-policy.md', 'hhs-peptide-compounding-policy.md'),
         ('CITATION.cff', 'CITATION.cff'),
         ('guides/compounding-pharmacies.md', 'compounding-pharmacies.md'),
     ]:
@@ -504,7 +507,7 @@ def sync_zenodo(bundle_dir, stats):
         )
         dep_id = dep['id']
         bucket_url = dep['links']['bucket']
-    for fn in ('aggregates.csv', 'aggregates.json', 'schema.json', 'REPORT-2026.md', 'CITATION.cff', 'README.md'):
+    for fn in ('aggregates.csv', 'aggregates.json', 'regulatory.json', 'schema.json', 'REPORT-2026.md', 'CITATION.cff', 'README.md'):
         p = os.path.join(bundle_dir, fn)
         if os.path.exists(p):
             with open(p, 'rb') as f:
