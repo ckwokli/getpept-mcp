@@ -4,7 +4,7 @@ An empirical, source-checked review of 721 U.S. peptide therapy clinics across 5
 
 - **Clinical oversight:** 49% (354 of 721) publicly name an MD or DO physician. getpept confirmed 382 active state board licenses directly on state licensing portals across 237 clinics: 46.5% of the 822 clinician entries in the 11 states with confirmed board matches (382 of 1446 clinician entries overall; 624 clinician entries sit in 23 jurisdictions with zero confirmed matches yet).
 - **Price transparency:** 505 of 721 clinics publish at least one price; 160 publish own-site peptide prices (any unit); 91 publish monthly peptide plans (279 line items, row-level median $299/month, clinic-minimum median $200/month). Monthly peptide plans run $49 to $1,200/month (clinic-minimum median $200/month; row-level median $299/month across 91 publishing clinics, 279 rows); consultation fees run $0 to $1,950 across 236 publishing clinics.
-- **Pharmacy disclosure:** 1.8% (13 of 721) name a compounding pharmacy for peptides or GLP-1s on that location’s public pages.
+- **Pharmacy disclosure:** 2.5% (18 of 721) publicly name a qualifying peptide, GLP-1, or clinic-wide compounding pharmacy on that location’s public pages.
 - **Geographic concentration:** Florida (93), Texas (90), California (83) have the most listings. 220 listings belong to multi-location brands, and 340 local clinics also mention telehealth follow-ups.
 - **Federal cross-checks & permanent citation:** 447 clinician entries match CMS PECOS Medicare enrollment records and 404 match CMS Open Payments general payment records (neither implies endorsement or impropriety); we also track 100 FDA-registered 503B outsourcing facilities and 343 FDA compounding, peptide, or GLP-1 warning letters (checked December 20, 2026). Permanent Zenodo aggregate archive: [doi.org/10.5281/zenodo.25462865](https://doi.org/10.5281/zenodo.25462865) (concept DOI, which opens the latest archived version).
 
@@ -24,7 +24,7 @@ Every figure below is read directly from clinics’ own public websites and stat
 | **Clinics publishing at least one price (any category)** | 505 / 721 | 70% |
 | **Clinics publishing own-site peptide prices (any unit)** | 160 / 721 | 22% |
 | **Clinics publishing monthly peptide programs** (279 rows; row median $299/mo, clinic-min median $200/mo) | 91 / 721 | 13% |
-| **Clinics naming a compounding pharmacy** | 13 / 721 | 1.8% |
+| **Clinics naming a compounding pharmacy** | 18 / 721 | 2.5% |
 
 ## 2. Published monthly peptide prices & consult fees by city
 

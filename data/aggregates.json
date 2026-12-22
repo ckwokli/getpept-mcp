@@ -55,7 +55,7 @@
   "clinician_entries_in_checked_states": 822,
   "clinician_entries_in_unchecked_states": 624,
   "confirmed_license_rate_checked_states_pct": 46.5,
-  "clinics_naming_pharmacy": 13,
+  "clinics_naming_pharmacy": 18,
   "clinics_any_price": 505,
   "clinics_peptide_price_any_unit": 160,
   "clinics_monthly_peptide_price": 91,
@@ -190,7 +190,7 @@
    "clinician_entries": 160,
    "confirmed_licenses": 104,
    "clinics_with_confirmed_license": 61,
-   "named_pharmacy_clinics": 2
+   "named_pharmacy_clinics": 3
   },
   {
    "state": "TX",
@@ -220,7 +220,7 @@
    "clinician_entries": 166,
    "confirmed_licenses": 62,
    "clinics_with_confirmed_license": 46,
-   "named_pharmacy_clinics": 0
+   "named_pharmacy_clinics": 1
   },
   {
    "state": "AZ",
@@ -235,7 +235,7 @@
    "clinician_entries": 74,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 0
+   "named_pharmacy_clinics": 1
   },
   {
    "state": "IL",
@@ -325,7 +325,7 @@
    "clinician_entries": 52,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 0
+   "named_pharmacy_clinics": 1
   },
   {
    "state": "VA",
@@ -355,7 +355,7 @@
    "clinician_entries": 32,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 0
+   "named_pharmacy_clinics": 1
   },
   {
    "state": "OH",
@@ -735,7 +735,7 @@
    "clinician_entries": 59,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 0
+   "named_pharmacy_clinics": 1
   },
   {
    "city_slug": "dallas",
@@ -783,7 +783,7 @@
    "clinician_entries": 49,
    "confirmed_licenses": 32,
    "clinics_with_confirmed_license": 20,
-   "named_pharmacy_clinics": 1
+   "named_pharmacy_clinics": 2
   },
   {
    "city_slug": "miami",
@@ -815,7 +815,7 @@
    "clinician_entries": 52,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 0
+   "named_pharmacy_clinics": 1
   },
   {
    "city_slug": "los-angeles",
@@ -831,7 +831,7 @@
    "clinician_entries": 45,
    "confirmed_licenses": 18,
    "clinics_with_confirmed_license": 14,
-   "named_pharmacy_clinics": 0
+   "named_pharmacy_clinics": 1
   },
   {
    "city_slug": "orlando",
@@ -927,7 +927,7 @@
    "clinician_entries": 28,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 0
+   "named_pharmacy_clinics": 1
   },
   {
    "city_slug": "houston",

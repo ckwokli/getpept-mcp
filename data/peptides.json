@@ -375,9 +375,9 @@
      "meeting-point-health-philadelphia-pa",
      "dr-charlie-seltzer-lifestyle-medicine-philadelphia-pa",
      "young-medical-spa-lansdale-pa",
+     "optibalance-clinic-yardley-pa",
      "renew-integrative-health-newark-de",
      "philly-anti-aging-philadelphia-pa",
-     "optibalance-clinic-yardley-pa",
      "philadelphia-medical-group-philadelphia-pa",
      "renew-vitality-philadelphia-philadelphia-pa",
      "care-center-of-south-jersey-cherry-hill-nj",
@@ -514,10 +514,10 @@
      "viking-alternative-medicine-chesterfield-mo"
     ],
     "tampa": [
+     "thrivewell-tampa-fl",
      "new-tampa-wellness-clinic-wesley-chapel-fl",
      "roots-longevity-aesthetics-tampa-fl",
      "coco-med-spa-st-petersburg-fl",
-     "thrivewell-tampa-fl",
      "haven-psychiatry-wellness-tierra-verde-fl",
      "castellano-cosmetic-surgery-center-tampa-fl",
      "water-s-edge-medical-clinic-st-petersburg-fl",
@@ -760,8 +760,8 @@
     ],
     "los-angeles": [
      "everwell-md-newport-beach-ca",
-     "radiant-sun-medical-irvine-ca",
      "naya-wellness-chatsworth-ca",
+     "radiant-sun-medical-irvine-ca",
      "beauty-body-by-flora-woodland-hills-ca",
      "novus-center-studio-city-ca"
     ],
@@ -875,11 +875,11 @@
      "towsen-clinic-west-chester-pa",
      "meeting-point-health-philadelphia-pa",
      "young-medical-spa-lansdale-pa",
+     "optibalance-clinic-yardley-pa",
      "next-level-health-voorhees-township-nj",
      "renew-integrative-health-newark-de",
      "vitality-rejuvenation-cherry-hill-nj",
      "philly-anti-aging-philadelphia-pa",
-     "optibalance-clinic-yardley-pa",
      "philadelphia-medical-group-philadelphia-pa",
      "gameday-men-s-health-king-of-prussia-king-of-prussia-pa",
      "renew-vitality-philadelphia-philadelphia-pa",
@@ -1014,10 +1014,10 @@
      "viking-alternative-medicine-chesterfield-mo"
     ],
     "tampa": [
+     "thrivewell-tampa-fl",
      "new-tampa-wellness-clinic-wesley-chapel-fl",
      "roots-longevity-aesthetics-tampa-fl",
      "coco-med-spa-st-petersburg-fl",
-     "thrivewell-tampa-fl",
      "haven-psychiatry-wellness-tierra-verde-fl",
      "florida-aesthetics-wellness-brandon-fl",
      "florida-regenerative-medicine-tampa-fl",
@@ -1360,9 +1360,9 @@
      "youngermemd-conshohocken-pa",
      "towsen-clinic-west-chester-pa",
      "meeting-point-health-philadelphia-pa",
+     "optibalance-clinic-yardley-pa",
      "philly-iv-lounge-philadelphia-pa",
      "philly-anti-aging-philadelphia-pa",
-     "optibalance-clinic-yardley-pa",
      "philadelphia-medical-group-philadelphia-pa",
      "renew-vitality-philadelphia-philadelphia-pa",
      "healthgains-philadelphia-pa"
@@ -2919,10 +2919,10 @@
     "philadelphia": [
      "youngermemd-conshohocken-pa",
      "meeting-point-health-philadelphia-pa",
+     "optibalance-clinic-yardley-pa",
      "next-level-health-voorhees-township-nj",
      "philly-iv-lounge-philadelphia-pa",
      "philly-anti-aging-philadelphia-pa",
-     "optibalance-clinic-yardley-pa",
      "philadelphia-medical-group-philadelphia-pa",
      "gameday-men-s-health-king-of-prussia-king-of-prussia-pa",
      "renew-vitality-philadelphia-philadelphia-pa",
@@ -3373,10 +3373,10 @@
      "concierge-wellness-center-o-fallon-mo"
     ],
     "tampa": [
+     "thrivewell-tampa-fl",
      "new-tampa-wellness-clinic-wesley-chapel-fl",
      "roots-longevity-aesthetics-tampa-fl",
      "coco-med-spa-st-petersburg-fl",
-     "thrivewell-tampa-fl",
      "haven-psychiatry-wellness-tierra-verde-fl",
      "castellano-cosmetic-surgery-center-tampa-fl",
      "florida-regenerative-medicine-tampa-fl",
@@ -3654,8 +3654,8 @@
      "kare-chiropractic-st-peters-mo"
     ],
     "tampa": [
-     "roots-longevity-aesthetics-tampa-fl",
      "thrivewell-tampa-fl",
+     "roots-longevity-aesthetics-tampa-fl",
      "haven-psychiatry-wellness-tierra-verde-fl",
      "florida-regenerative-medicine-tampa-fl",
      "eternal-beauty-lifestyle-clearwater-fl",
@@ -6482,10 +6482,10 @@
      "juvemd-las-vegas-nv"
     ],
     "los-angeles": [
+     "naya-wellness-chatsworth-ca",
      "dr-shadi-concierge-medspa-anaheim-ca",
      "rejuvalife-vitality-institute-los-angeles-ca",
      "radiant-sun-medical-irvine-ca",
-     "naya-wellness-chatsworth-ca",
      "michael-r-schwartz-md-westlake-village-ca",
      "beauty-body-by-flora-woodland-hills-ca",
      "evolve-longevity-center-irvine-ca",
@@ -6624,11 +6624,11 @@
      "fishtown-medicine-philadelphia-pa",
      "novique-medical-aesthetics-doylestown-pa",
      "young-medical-spa-lansdale-pa",
+     "optibalance-clinic-yardley-pa",
      "kennedy-health-center-wilmington-de",
      "renew-integrative-health-newark-de",
      "vitality-rejuvenation-cherry-hill-nj",
      "philly-anti-aging-philadelphia-pa",
-     "optibalance-clinic-yardley-pa",
      "philadelphia-medical-group-philadelphia-pa",
      "gameday-men-s-health-king-of-prussia-king-of-prussia-pa",
      "optimal-weight-loss-wilmington-de",
@@ -6794,10 +6794,10 @@
      "viking-alternative-medicine-chesterfield-mo"
     ],
     "tampa": [
+     "thrivewell-tampa-fl",
      "evo-medical-spa-tampa-fl",
      "new-tampa-wellness-clinic-wesley-chapel-fl",
      "roots-longevity-aesthetics-tampa-fl",
-     "thrivewell-tampa-fl",
      "haven-psychiatry-wellness-tierra-verde-fl",
      "florida-aesthetics-wellness-brandon-fl",
      "ovi-wellness-st-petersburg-fl",
@@ -7074,10 +7074,10 @@
      "juvemd-las-vegas-nv"
     ],
     "los-angeles": [
+     "naya-wellness-chatsworth-ca",
      "dr-shadi-concierge-medspa-anaheim-ca",
      "rejuvalife-vitality-institute-los-angeles-ca",
      "modmd-wellness-medspa-los-angeles-ca",
-     "naya-wellness-chatsworth-ca",
      "michael-r-schwartz-md-westlake-village-ca",
      "beauty-body-by-flora-woodland-hills-ca",
      "evolve-longevity-center-irvine-ca",
@@ -7211,12 +7211,12 @@
      "meeting-point-health-philadelphia-pa",
      "fishtown-medicine-philadelphia-pa",
      "young-medical-spa-lansdale-pa",
+     "optibalance-clinic-yardley-pa",
      "kennedy-health-center-wilmington-de",
      "next-level-health-voorhees-township-nj",
      "renew-integrative-health-newark-de",
      "vitality-rejuvenation-cherry-hill-nj",
      "philly-anti-aging-philadelphia-pa",
-     "optibalance-clinic-yardley-pa",
      "philadelphia-medical-group-philadelphia-pa",
      "gameday-men-s-health-king-of-prussia-king-of-prussia-pa"
     ],
@@ -7372,10 +7372,10 @@
      "viking-alternative-medicine-chesterfield-mo"
     ],
     "tampa": [
+     "thrivewell-tampa-fl",
      "evo-medical-spa-tampa-fl",
      "new-tampa-wellness-clinic-wesley-chapel-fl",
      "roots-longevity-aesthetics-tampa-fl",
-     "thrivewell-tampa-fl",
      "haven-psychiatry-wellness-tierra-verde-fl",
      "florida-aesthetics-wellness-brandon-fl",
      "ovi-wellness-st-petersburg-fl",

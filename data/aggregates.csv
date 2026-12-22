@@ -1,17 +1,17 @@
 scope,code,label,state,clinic_count,tier_a_md_do,priced_any_count,monthly_peptide_clinics,monthly_peptide_clinic_min_median_usd,clinician_entries,confirmed_active_licenses,clinics_with_confirmed_license,clinics_naming_pharmacy
-national,US,33 states and D.C.,,721,354,505,91,200,1446,382,237,13
-state,FL,Florida,FL,93,50,64,12,250,160,104,61,2
+national,US,33 states and D.C.,,721,354,505,91,200,1446,382,237,18
+state,FL,Florida,FL,93,50,64,12,250,160,104,61,3
 state,TX,Texas,TX,90,55,69,11,199,167,91,53,4
-state,CA,California,CA,83,47,60,10,250,166,62,46,0
-state,AZ,Arizona,AZ,46,10,32,4,225,74,0,0,0
+state,CA,California,CA,83,47,60,10,250,166,62,46,1
+state,AZ,Arizona,AZ,46,10,32,4,225,74,0,0,1
 state,IL,Illinois,IL,38,19,26,10,200,77,46,27,0
 state,NY,New York,NY,32,22,18,3,250,64,17,13,0
 state,TN,Tennessee,TN,32,14,17,0,,78,0,0,0
 state,CO,Colorado,CO,26,12,21,5,174,57,27,14,0
 state,NC,North Carolina,NC,26,9,22,5,250,49,0,0,0
-state,GA,Georgia,GA,24,16,16,3,199,52,0,0,0
+state,GA,Georgia,GA,24,16,16,3,199,52,0,0,1
 state,VA,Virginia,VA,22,9,16,5,249,42,0,0,0
-state,PA,Pennsylvania,PA,21,13,15,2,187,32,0,0,0
+state,PA,Pennsylvania,PA,21,13,15,2,187,32,0,0,1
 state,OH,Ohio,OH,20,16,14,3,350,47,0,0,3
 state,MD,Maryland,MD,19,6,15,3,100,51,12,7,3
 state,MI,Michigan,MI,19,10,12,2,154,35,15,10,0
@@ -36,19 +36,19 @@ state,AL,Alabama,AL,2,2,1,0,,27,0,0,0
 state,SC,South Carolina,SC,2,1,2,2,250,4,0,0,0
 city,chicago,"Chicago, IL",IL,38,19,26,10,200,77,46,27,0
 city,new-york,"New York, NY",NY,38,25,20,3,250,70,17,13,0
-city,phoenix,"Phoenix, AZ",AZ,33,7,21,0,,59,0,0,0
+city,phoenix,"Phoenix, AZ",AZ,33,7,21,0,,59,0,0,1
 city,dallas,"Dallas, TX",TX,27,21,20,4,155,56,28,18,0
 city,nashville,"Nashville, TN",TN,27,13,14,0,,72,0,0,0
-city,tampa,"Tampa, FL",FL,27,14,18,5,200,49,32,20,1
+city,tampa,"Tampa, FL",FL,27,14,18,5,200,49,32,20,2
 city,miami,"Miami, FL",FL,26,14,18,4,275,36,22,15,0
-city,atlanta,"Atlanta, GA",GA,24,16,16,3,199,52,0,0,0
-city,los-angeles,"Los Angeles, CA",CA,24,17,15,4,250,45,18,14,0
+city,atlanta,"Atlanta, GA",GA,24,16,16,3,199,52,0,0,1
+city,los-angeles,"Los Angeles, CA",CA,24,17,15,4,250,45,18,14,1
 city,orlando,"Orlando, FL",FL,22,11,15,2,207,39,27,15,1
 city,san-antonio,"San Antonio, TX",TX,22,10,17,4,260,28,18,10,1
 city,austin,"Austin, TX",TX,21,11,13,1,199,52,31,13,1
 city,charlotte,"Charlotte, NC",NC,21,5,19,6,250,31,0,0,0
 city,denver,"Denver, CO",CO,21,10,16,3,174,50,27,14,0
-city,philadelphia,"Philadelphia, PA",PA,21,11,13,2,187,28,0,0,0
+city,philadelphia,"Philadelphia, PA",PA,21,11,13,2,187,28,0,0,1
 city,houston,"Houston, TX",TX,20,13,19,2,224,31,14,12,2
 city,washington,"Washington, DC",DC,20,8,16,3,249,43,2,2,1
 city,detroit,"Detroit, MI",MI,17,10,11,2,154,32,13,9,0
