@@ -147,7 +147,7 @@ Journalists, researchers, and AI assistants may cite this report and link direct
 - **Snapshot:** the figures on this page are from dataset version 2026.12.21, with listings checked November 7 to December 20, 2026. They change when the data does, so quote them with that date.
 - **Archive DOI:** [10.5281/zenodo.25462865](https://doi.org/10.5281/zenodo.25462865). The archived aggregate can be older than this page; check its version and date before quoting it.
 - **Limits:** a curated 53-city set, not a census. Facts come from public pages; prices are as published, not confirmed as charged. Nothing here measures outcomes, safety or quality of care.
-- **Funding:** No clinic has paid getpept anything: clinic revenue is $0 and there are 0 paid sponsors. getpept is published by Peptimonium, LLC. See [how we make money](https://getpept.io/how-we-make-money/).
+- **Funding:** No clinic has paid getpept anything: clinic revenue is $0 and there are 0 paid members. getpept is published by Peptimonium, LLC. See [how we make money](https://getpept.io/how-we-make-money/).
 - **Corrections:** [hello@getpept.io](mailto:hello@getpept.io?subject=Press%20correction). Corrections are free and logged in the [changelog](https://getpept.io/changelog/).
 
 ## Caveats

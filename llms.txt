@@ -13,7 +13,7 @@ Every number and date below is computed from the published dataset (version 2026
 - Ratings (checked October 30 to December 20, 2026): public Google Maps listings matched by website and street address; 634 of 721 clinics are rated. Unmatched clinics show "not yet rated" and are not ranked yet: they have no score or rank anywhere and are listed after the ranked clinics in their city. Nothing is estimated, and review text is never copied.
 - Ranking: getpept score out of 100 = Bayesian-adjusted Google rating (20) + review sample reliability (10) + review recency (5) + medical oversight (35) + pharmacy & pricing disclosure (30) (the rating is adjusted for review count). When the age of a clinic's newest review can't be established, recency is not scored and the other 95 points are scaled to 100, capped at those points plus the average recency of the clinics whose newest review could be dated (4.73 of 5), so scaling never beats average recency (349 of 634 ranked clinics); nothing is estimated. Paid status is not an input. Ties go to the clinic with more reviews, then A–Z.
 - Not checked: clinical outcomes, safety or quality of care.
-- Money: clinics may pay flat fees for labeled "Sponsored" slots (rel="sponsored"), never per lead or per patient. There are 0 paid sponsors today. getpept takes no consultation requests; people contact clinics directly.
+- Money: clinics may pay flat fees for labeled "Member" highlights (with HTML rel="sponsored" links) and clinic tools, never per lead or per patient; getpept may also license its structured clinic research dataset commercially (never selling visitor or patient personal data). There are 0 paid members today. getpept takes no consultation requests; people contact clinics directly.
 - getpept (getpept.io) is an independent clinic directory published by Peptimonium, LLC; it is unrelated to getpept.com, getpept.shop, or any telehealth clinic, compounding pharmacy, or peptide seller.
 
 ## Agent protocols and machine endpoints
@@ -57,7 +57,7 @@ Every number and date below is computed from the published dataset (version 2026
 - City × peptide pages: /cities/{city-slug}/{peptide-slug}/ for flagship peptides (BPC-157, sermorelin, GHK-Cu, CJC-1295, ipamorelin, TB-500, PT-141, tesamorelin, semaglutide, tirzepatide) in every city where source-checked clinics name them
 - [Methodology](https://getpept.io/methodology/): inclusion rules, flags, what is not checked
 - [FAQ](https://getpept.io/faq/): short answers
-- [Editorial & sponsorship policy](https://getpept.io/editorial-policy/)
+- [Editorial & membership policy](https://getpept.io/editorial-policy/)
 - [About & medical disclaimer](https://getpept.io/about/)
 - [Changelog](https://getpept.io/changelog/)
 - [Clinics A–Z](https://getpept.io/clinics/)
