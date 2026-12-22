@@ -19,6 +19,7 @@ from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
+DEFAULT_ZENODO_CONCEPT_ID = '25462865'
 
 
 def _city_slug(name):
@@ -246,7 +247,7 @@ Source-checked empirical dataset of **{n} brick-and-mortar U.S. peptide therapy 
 Published at [getpept.io](https://getpept.io/). Paid status never affects rank. PII-free summary tables (`aggregates.csv`, `aggregates.json`) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); full clinic dossiers remain under [getpept.io/data/](https://getpept.io/data/) reuse terms.
 
 **Cite as:**
-> getpept. (2026). *getpept U.S. Peptide Therapy Clinic Index* (updated {TODAY}). https://doi.org/10.5281/zenodo.25462866 (canonical live index: https://getpept.io/data/; all versions: https://doi.org/10.5281/zenodo.25462865)
+> getpept. (2026). *getpept U.S. Peptide Therapy Clinic Index* (updated {TODAY}). https://doi.org/10.5281/zenodo.25462865 (all-versions Zenodo archive; canonical live index: https://getpept.io/data/)
 """
 
 
@@ -359,8 +360,10 @@ def sync_kaggle(bundle_dir, stats):
     print(f'kaggle: OK -> https://www.kaggle.com/datasets/{user}/{slug}')
 
 
-def _zenodo_request(url, token, method='GET', data=None, content_type=None):
-    headers = {'Authorization': f'Bearer {token}'}
+def _zenodo_request(url, token=None, method='GET', data=None, content_type=None):
+    headers = {'User-Agent': 'getpept-open-data-sync/1.0 (+https://getpept.io/)'}
+    if token:
+        headers['Authorization'] = f'Bearer {token}'
     if content_type:
         headers['Content-Type'] = content_type
     req = urllib.request.Request(url, data=data, headers=headers, method=method)
@@ -381,15 +384,65 @@ def sync_zenodo(bundle_dir, stats):
     if os.environ.get('FORCE_ZENODO') != '1':
         print('zenodo: SKIP (set FORCE_ZENODO=1 explicitly to mint a Zenodo deposit)')
         return None
-    _, dep = _zenodo_request(
-        'https://zenodo.org/api/deposit/depositions',
-        token,
-        method='POST',
-        data=b'{}',
-        content_type='application/json',
-    )
-    dep_id = dep['id']
-    bucket_url = dep['links']['bucket']
+    raw_concept = (os.environ.get('ZENODO_CONCEPT_ID') or DEFAULT_ZENODO_CONCEPT_ID).strip()
+    concept_id = None
+    if raw_concept.lower() not in ('new', 'none'):
+        match = re.search(r'(\d+)$', raw_concept)
+        if not match:
+            raise RuntimeError(f'Invalid ZENODO_CONCEPT_ID: {raw_concept!r}')
+        concept_id = match.group(1)
+
+    if concept_id:
+        _, pub_rec = _zenodo_request(f'https://zenodo.org/api/records/{concept_id}', token=None)
+        if str(pub_rec.get('conceptrecid')) != concept_id:
+            raise RuntimeError(
+                f"Zenodo record {concept_id} has conceptrecid={pub_rec.get('conceptrecid')!r}, expected {concept_id!r}"
+            )
+        latest_id = str(pub_rec['id'])
+        _, latest_dep = _zenodo_request(
+            f'https://zenodo.org/api/deposit/depositions/{latest_id}',
+            token,
+        )
+        draft_url = (latest_dep.get('links') or {}).get('latest_draft')
+        if not draft_url:
+            _, nv = _zenodo_request(
+                f'https://zenodo.org/api/deposit/depositions/{latest_id}/actions/newversion',
+                token,
+                method='POST',
+                data=b'',
+            )
+            draft_url = (nv.get('links') or {}).get('latest_draft')
+            if not draft_url and str(nv.get('id')) != latest_id and not nv.get('submitted'):
+                draft_url = f"https://zenodo.org/api/deposit/depositions/{nv['id']}"
+        if not draft_url:
+            raise RuntimeError(f'Zenodo did not return latest_draft URL for previous version {latest_id}')
+        _, dep = _zenodo_request(draft_url, token)
+        if str(dep['id']) == latest_id or dep.get('submitted'):
+            raise RuntimeError(
+                f"Refusing to mutate non-draft Zenodo deposition {dep.get('id')} (prev={latest_id}, submitted={dep.get('submitted')})"
+            )
+        dep_id = dep['id']
+        bucket_url = dep['links']['bucket']
+        print(f'zenodo: opened new-version draft {dep_id} for concept {concept_id} (prev={latest_id})')
+        _, existing_files = _zenodo_request(
+            f'https://zenodo.org/api/deposit/depositions/{dep_id}/files',
+            token,
+        )
+        for ef in existing_files or []:
+            del_url = (ef.get('links') or {}).get('self') or (
+                f"https://zenodo.org/api/deposit/depositions/{dep_id}/files/{ef['id']}"
+            )
+            _zenodo_request(del_url, token, method='DELETE')
+    else:
+        _, dep = _zenodo_request(
+            'https://zenodo.org/api/deposit/depositions',
+            token,
+            method='POST',
+            data=b'{}',
+            content_type='application/json',
+        )
+        dep_id = dep['id']
+        bucket_url = dep['links']['bucket']
     for fn in ('aggregates.csv', 'aggregates.json', 'schema.json', 'REPORT-2026.md', 'CITATION.cff', 'README.md'):
         p = os.path.join(bundle_dir, fn)
         if os.path.exists(p):
@@ -424,6 +477,7 @@ def sync_zenodo(bundle_dir, stats):
                 {'identifier': 'https://github.com/ckwokli/getpept-mcp', 'relation': 'isDerivedFrom', 'scheme': 'url'},
             ],
             'access_right': 'open',
+            'publication_date': TODAY,
             'version': TODAY,
         }
     }
@@ -443,6 +497,10 @@ def sync_zenodo(bundle_dir, stats):
     doi = published.get('doi')
     conceptdoi = published.get('conceptdoi')
     rec_url = published.get('links', {}).get('record_html')
+    if concept_id and conceptdoi != f'10.5281/zenodo.{concept_id}':
+        raise RuntimeError(
+            f'Zenodo published unexpected conceptdoi={conceptdoi!r} (expected 10.5281/zenodo.{concept_id}, doi={doi!r})'
+        )
     print(f"zenodo: OK -> DOI {doi} (conceptdoi={conceptdoi}, url={rec_url})")
     return {'id': dep_id, 'doi': doi, 'conceptdoi': conceptdoi, 'url': rec_url}
 
