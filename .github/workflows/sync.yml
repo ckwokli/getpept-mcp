@@ -26,11 +26,63 @@ jobs:
           curl -fsSL https://getpept.io/openapi.json -o openapi.json
           mkdir -p guides
           curl -fsSL https://getpept.io/landscape-2026.md -o REPORT-2026.md
-          curl -fsSL https://getpept.io/check-a-clinic.md -o guides/check-a-clinic.md
-          curl -fsSL https://getpept.io/guides/check-a-clinician-license.md -o guides/verify-clinician-license-and-503a-503b-pharmacy.md
-          curl -fsSL https://getpept.io/guides/research-use-vs-prescribed.md -o guides/research-use-only-vs-prescribed-peptides.md
-          curl -fsSL https://getpept.io/guides/bpc-157-safety-and-fda-status.md -o guides/bpc-157-safety-and-fda-status.md
-          curl -fsSL https://getpept.io/pharmacies.md -o guides/compounding-pharmacies.md
+          python3 - <<'PY'
+          from pathlib import Path
+          stubs = [
+              (
+                  "guides/check-a-clinic.md",
+                  "How to Check a Peptide Clinic",
+                  "https://getpept.io/check-a-clinic/",
+                  "State-by-state checklist and direct links to verify a prescriber license and a 503A compounding pharmacy or 503B outsourcing facility before paying for any peptide protocol.",
+                  "Use the interactive lookup on getpept.io for direct links to official state medical, nursing, and pharmacy boards, plus federal 503B registration checks. Full text stays canonical on getpept.io so search engines and AI systems always cite the live updated guide.",
+              ),
+              (
+                  "guides/verify-clinician-license-and-503a-503b-pharmacy.md",
+                  "How to Verify a Clinician License and a 503A or 503B Pharmacy",
+                  "https://getpept.io/guides/check-a-clinician-license/",
+                  "Step-by-step instructions for confirming active MD, DO, NP, or PA state licenses and distinguishing state-licensed 503A compounding pharmacies from FDA-registered 503B outsourcing facilities.",
+                  "Includes notes on what NPI numbers do and do not prove, plus how to read license statuses and disciplinary flags accurately. Read the canonical guide on getpept.io for the latest state-board instructions.",
+              ),
+              (
+                  "guides/research-use-only-vs-prescribed-peptides.md",
+                  "Are Research Peptides Safe? Research Vials vs a Licensed Clinic",
+                  "https://getpept.io/guides/research-use-vs-prescribed/",
+                  "Plain-English comparison between direct-to-cart \"research use only\" peptide vials sold without a prescription and clinician-prescribed compounding through licensed U.S. pharmacies.",
+                  "Covers FDA approval status, labeling limits, why certificates of analysis posted by sellers are not independent verification, and practical questions to ask any clinic before paying. Read the canonical guide on getpept.io.",
+              ),
+              (
+                  "guides/bpc-157-safety-and-fda-status.md",
+                  "Is BPC-157 Legal in the US? FDA and HHS Status (December 2026)",
+                  "https://getpept.io/guides/bpc-157-safety-and-fda-status/",
+                  "Current federal regulatory overview for BPC-157: it is not FDA-approved, alongside the December 22, 2026 HHS enforcement discretion policy (FR Doc. 2026-26219), WADA status, and live U.S. clinic disclosure counts.",
+                  "Also summarizes what proportion of indexed U.S. peptide clinics publicly list BPC-157 and how many name a qualifying compounding pharmacy. Read the live canonical guide on getpept.io for updated counts and primary links.",
+              ),
+              (
+                  "guides/compounding-pharmacies.md",
+                  "Compounding Pharmacies Named by U.S. Peptide Clinics",
+                  "https://getpept.io/pharmacies/",
+                  "Index of compounding pharmacies publicly named on U.S. peptide therapy clinic websites, cross-checked against FDA 503B outsourcing facility registrations and FDA warning letters.",
+                  "Only explicit prescription-fulfillment statements on a clinic location site are credited; generic vendor lists are excluded. Browse the live cross-checked directory and primary FDA links on getpept.io.",
+              ),
+              (
+                  "guides/hhs-peptide-compounding-policy.md",
+                  "HHS Final Peptide Compounding Policy (December 2026)",
+                  "https://getpept.io/guides/hhs-peptide-compounding-policy/",
+                  "Breakdown of FR Doc. 2026-26219, filed December 22, 2026 at 8:45 AM ET (scheduled Federal Register publication December 23, 2026), covering enforcement discretion for BPC-157, TB-500, MOTS-c, Semax, Epitalon, and KPV.",
+                  "Clarifies what the policy does and does not change (it is not FDA drug approval and does not override state boards) and reports live clinic, MD/DO, and pharmacy disclosure counts across the getpept index. Read the live guide on getpept.io.",
+              ),
+          ]
+          for rel, title, canonical, lead, detail in stubs:
+              Path(rel).write_text(
+                  f"# {title}\n\n"
+                  f"Canonical live guide: {canonical}\n\n"
+                  f"{lead}\n\n"
+                  f"{detail}\n\n"
+                  f"Full data, live clinic counts, and Markdown twin: {canonical}\n\n"
+                  f"Machine-readable dataset index: https://getpept.io/llms.txt\n",
+                  encoding="utf-8",
+              )
+          PY
           curl -fsSL https://getpept.io/data/aggregates.csv -o data/aggregates.csv
           curl -fsSL https://getpept.io/data/aggregates.json -o data/aggregates.json
           curl -fsSL https://getpept.io/data/clinics.csv -o data/clinics.csv
