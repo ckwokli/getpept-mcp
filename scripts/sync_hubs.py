@@ -404,18 +404,29 @@ def sync_zenodo(bundle_dir, stats):
             token,
         )
         draft_url = (latest_dep.get('links') or {}).get('latest_draft')
-        if not draft_url:
+        draft_match = re.search(r'/depositions/(\d+)(?:/|$)', draft_url or '')
+        if not draft_url or (draft_match and draft_match.group(1) == latest_id):
+            print(
+                f'zenodo: calling actions/newversion on {latest_id} '
+                f'(prev latest_draft={draft_url!r}, state={latest_dep.get("state")!r}, submitted={latest_dep.get("submitted")!r})'
+            )
             _, nv = _zenodo_request(
                 f'https://zenodo.org/api/deposit/depositions/{latest_id}/actions/newversion',
                 token,
                 method='POST',
                 data=b'',
             )
-            draft_url = (nv.get('links') or {}).get('latest_draft')
+            nv_links = nv.get('links') or {}
+            draft_url = nv_links.get('latest_draft')
             if not draft_url and str(nv.get('id')) != latest_id and not nv.get('submitted'):
                 draft_url = f"https://zenodo.org/api/deposit/depositions/{nv['id']}"
-        if not draft_url:
-            raise RuntimeError(f'Zenodo did not return latest_draft URL for previous version {latest_id}')
+            nv_match = re.search(r'/depositions/(\d+)(?:/|$)', draft_url or '')
+            if not draft_url or (nv_match and nv_match.group(1) == latest_id):
+                raise RuntimeError(
+                    f'Zenodo actions/newversion on {latest_id} did not return a distinct draft URL '
+                    f'(id={nv.get("id")!r}, submitted={nv.get("submitted")!r}, '
+                    f'latest_draft={nv_links.get("latest_draft")!r}, links={sorted(nv_links.keys())})'
+                )
         _, dep = _zenodo_request(draft_url, token)
         if str(dep['id']) == latest_id or dep.get('submitted'):
             raise RuntimeError(
