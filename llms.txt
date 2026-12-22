@@ -2,7 +2,7 @@
 
 > The neutral, source-checked guide to U.S. peptide clinics: 721 clinic locations in 53 U.S. cities; 634 are ranked by one published formula built from public reviews, named clinical oversight and transparency. Payment is never an input. getpept gives no medical advice, sells no peptides and does not endorse clinics.
 
-Every number and date below is computed from the published dataset (version 2026.12.21) when the site is built. The latest dated change was on December 21, 2026.
+Every number and date below is computed from the published dataset (version 2026.12.21) when the site is built. The latest dated change was on December 22, 2026.
 
 ## Key facts
 - Coverage: 721 clinic locations across 53 U.S. cities in 33 states and D.C. (Alabama, Arizona, California, Colorado, Connecticut, Delaware, District of Columbia, Florida, Georgia, Illinois, Indiana, Kansas, Kentucky, Maryland, Massachusetts, Michigan, Minnesota, Missouri, Nevada, New Jersey, New York, North Carolina, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, Tennessee, Texas, Utah, Virginia, Washington and Wisconsin). A curated starting set, not a census.
