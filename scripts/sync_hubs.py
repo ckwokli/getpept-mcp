@@ -13,6 +13,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
 import urllib.error
 import urllib.request
 from collections import defaultdict
@@ -360,29 +361,47 @@ def sync_kaggle(bundle_dir, stats):
     print(f'kaggle: OK -> https://www.kaggle.com/datasets/{user}/{slug}')
 
 
-def _zenodo_request(url, token=None, method='GET', data=None, content_type=None):
+def _zenodo_request(url, token=None, method='GET', data=None, content_type=None, timeout=180, retries=3):
     headers = {'User-Agent': 'getpept-open-data-sync/1.0 (+https://getpept.io/)'}
     if token:
         headers['Authorization'] = f'Bearer {token}'
     if content_type:
         headers['Content-Type'] = content_type
-    req = urllib.request.Request(url, data=data, headers=headers, method=method)
-    try:
-        with urllib.request.urlopen(req, timeout=60) as resp:
-            raw = resp.read().decode('utf-8')
-            return resp.status, (json.loads(raw) if raw else {})
-    except urllib.error.HTTPError as exc:
-        body = exc.read().decode('utf-8', errors='replace')
-        raise RuntimeError(f'Zenodo {method} {url} failed with HTTP {exc.code}: {body}') from exc
+    transient_codes = {429, 500, 502, 503, 504}
+    last_exc = None
+    for attempt in range(1, max(1, retries) + 1):
+        req = urllib.request.Request(url, data=data, headers=headers, method=method)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                raw = resp.read().decode('utf-8')
+                return resp.status, (json.loads(raw) if raw else {})
+        except urllib.error.HTTPError as exc:
+            body = exc.read().decode('utf-8', errors='replace')
+            last_exc = RuntimeError(f'Zenodo {method} {url} failed with HTTP {exc.code}: {body}')
+            if exc.code in transient_codes and attempt < retries:
+                wait_s = 5 * attempt
+                print(f'zenodo: transient HTTP {exc.code} on {method} {url} (attempt {attempt}/{retries}); retrying in {wait_s}s', flush=True)
+                time.sleep(wait_s)
+                continue
+            raise last_exc from exc
+        except (TimeoutError, urllib.error.URLError) as exc:
+            last_exc = exc
+            if attempt < retries:
+                wait_s = 5 * attempt
+                print(f'zenodo: transient error {exc!r} on {method} {url} (attempt {attempt}/{retries}); retrying in {wait_s}s', flush=True)
+                time.sleep(wait_s)
+                continue
+            raise
+    raise last_exc
 
 
 def sync_zenodo(bundle_dir, stats):
     token = (os.environ.get('ZENODO_TOKEN') or '').strip()
     if not token:
-        print('zenodo: SKIP (ZENODO_TOKEN not set)')
+        print('zenodo: SKIP (ZENODO_TOKEN not set)', flush=True)
         return None
     if os.environ.get('FORCE_ZENODO') != '1':
-        print('zenodo: SKIP (set FORCE_ZENODO=1 explicitly to mint a Zenodo deposit)')
+        print('zenodo: SKIP (set FORCE_ZENODO=1 explicitly to mint a Zenodo deposit)', flush=True)
         return None
     raw_concept = (os.environ.get('ZENODO_CONCEPT_ID') or DEFAULT_ZENODO_CONCEPT_ID).strip()
     concept_id = None
@@ -393,12 +412,14 @@ def sync_zenodo(bundle_dir, stats):
         concept_id = match.group(1)
 
     if concept_id:
+        print(f'zenodo: resolving concept {concept_id}', flush=True)
         _, pub_rec = _zenodo_request(f'https://zenodo.org/api/records/{concept_id}', token=None)
         if str(pub_rec.get('conceptrecid')) != concept_id:
             raise RuntimeError(
                 f"Zenodo record {concept_id} has conceptrecid={pub_rec.get('conceptrecid')!r}, expected {concept_id!r}"
             )
         latest_id = str(pub_rec['id'])
+        print(f'zenodo: latest published version for concept {concept_id} is {latest_id}', flush=True)
         _, latest_dep = _zenodo_request(
             f'https://zenodo.org/api/deposit/depositions/{latest_id}',
             token,
@@ -408,25 +429,44 @@ def sync_zenodo(bundle_dir, stats):
         if not draft_url or (draft_match and draft_match.group(1) == latest_id):
             print(
                 f'zenodo: calling actions/newversion on {latest_id} '
-                f'(prev latest_draft={draft_url!r}, state={latest_dep.get("state")!r}, submitted={latest_dep.get("submitted")!r})'
+                f'(prev latest_draft={draft_url!r}, state={latest_dep.get("state")!r}, submitted={latest_dep.get("submitted")!r})',
+                flush=True,
             )
-            _, nv = _zenodo_request(
-                f'https://zenodo.org/api/deposit/depositions/{latest_id}/actions/newversion',
-                token,
-                method='POST',
-                data=b'',
-            )
-            nv_links = nv.get('links') or {}
-            draft_url = nv_links.get('latest_draft')
-            if not draft_url and str(nv.get('id')) != latest_id and not nv.get('submitted'):
-                draft_url = f"https://zenodo.org/api/deposit/depositions/{nv['id']}"
-            nv_match = re.search(r'/depositions/(\d+)(?:/|$)', draft_url or '')
-            if not draft_url or (nv_match and nv_match.group(1) == latest_id):
-                raise RuntimeError(
-                    f'Zenodo actions/newversion on {latest_id} did not return a distinct draft URL '
-                    f'(id={nv.get("id")!r}, submitted={nv.get("submitted")!r}, '
-                    f'latest_draft={nv_links.get("latest_draft")!r}, links={sorted(nv_links.keys())})'
+            try:
+                _, nv = _zenodo_request(
+                    f'https://zenodo.org/api/deposit/depositions/{latest_id}/actions/newversion',
+                    token,
+                    method='POST',
+                    data=b'',
+                    retries=1,
                 )
+                nv_links = nv.get('links') or {}
+                draft_url = nv_links.get('latest_draft')
+                if not draft_url and str(nv.get('id')) != latest_id and not nv.get('submitted'):
+                    draft_url = f"https://zenodo.org/api/deposit/depositions/{nv['id']}"
+                nv_match = re.search(r'/depositions/(\d+)(?:/|$)', draft_url or '')
+                if not draft_url or (nv_match and nv_match.group(1) == latest_id):
+                    raise RuntimeError(
+                        f'Zenodo actions/newversion on {latest_id} did not return a distinct draft URL '
+                        f'(id={nv.get("id")!r}, submitted={nv.get("submitted")!r}, '
+                        f'latest_draft={nv_links.get("latest_draft")!r}, links={sorted(nv_links.keys())})'
+                    )
+            except RuntimeError as exc:
+                if 'HTTP 400' not in str(exc):
+                    raise
+                print(f'zenodo: actions/newversion returned 400; searching existing drafts for concept {concept_id}', flush=True)
+                _, drafts = _zenodo_request(
+                    'https://zenodo.org/api/deposit/depositions?status=draft',
+                    token,
+                )
+                matches = [
+                    d for d in (drafts or [])
+                    if str(d.get('conceptrecid')) == concept_id and not d.get('submitted') and str(d.get('id')) != latest_id
+                ]
+                if not matches:
+                    raise
+                draft_url = f"https://zenodo.org/api/deposit/depositions/{matches[0]['id']}"
+        print(f'zenodo: fetching draft {draft_url}', flush=True)
         _, dep = _zenodo_request(draft_url, token)
         if str(dep['id']) == latest_id or dep.get('submitted'):
             raise RuntimeError(
@@ -434,7 +474,8 @@ def sync_zenodo(bundle_dir, stats):
             )
         dep_id = dep['id']
         bucket_url = dep['links']['bucket']
-        print(f'zenodo: opened new-version draft {dep_id} for concept {concept_id} (prev={latest_id})')
+        print(f'zenodo: opened new-version draft {dep_id} for concept {concept_id} (prev={latest_id})', flush=True)
+        print(f'zenodo: listing existing files on draft {dep_id}', flush=True)
         _, existing_files = _zenodo_request(
             f'https://zenodo.org/api/deposit/depositions/{dep_id}/files',
             token,
@@ -443,7 +484,15 @@ def sync_zenodo(bundle_dir, stats):
             del_url = (ef.get('links') or {}).get('self') or (
                 f"https://zenodo.org/api/deposit/depositions/{dep_id}/files/{ef['id']}"
             )
-            _zenodo_request(del_url, token, method='DELETE')
+            ef_name = ef.get('filename') or ef.get('key') or ef.get('id')
+            print(f"zenodo: delete {ef_name} ({ef.get('id')})", flush=True)
+            try:
+                _zenodo_request(del_url, token, method='DELETE')
+            except RuntimeError as exc:
+                if 'HTTP 404' in str(exc):
+                    print(f"zenodo: delete {ef_name} returned 404 (already removed), continuing", flush=True)
+                else:
+                    raise
     else:
         _, dep = _zenodo_request(
             'https://zenodo.org/api/deposit/depositions',
@@ -451,6 +500,7 @@ def sync_zenodo(bundle_dir, stats):
             method='POST',
             data=b'{}',
             content_type='application/json',
+            retries=1,
         )
         dep_id = dep['id']
         bucket_url = dep['links']['bucket']
@@ -458,13 +508,15 @@ def sync_zenodo(bundle_dir, stats):
         p = os.path.join(bundle_dir, fn)
         if os.path.exists(p):
             with open(p, 'rb') as f:
-                _zenodo_request(
-                    f'{bucket_url}/{fn}',
-                    token,
-                    method='PUT',
-                    data=f.read(),
-                    content_type='application/octet-stream',
-                )
+                payload = f.read()
+            print(f'zenodo: upload {fn} ({len(payload)} bytes)', flush=True)
+            _zenodo_request(
+                f'{bucket_url}/{fn}',
+                token,
+                method='PUT',
+                data=payload,
+                content_type='application/octet-stream',
+            )
     meta = {
         'metadata': {
             'title': f"getpept U.S. Peptide Therapy Clinic Index ({TODAY})",
@@ -492,6 +544,7 @@ def sync_zenodo(bundle_dir, stats):
             'version': TODAY,
         }
     }
+    print(f'zenodo: put metadata on draft {dep_id}', flush=True)
     _zenodo_request(
         f'https://zenodo.org/api/deposit/depositions/{dep_id}',
         token,
@@ -499,12 +552,26 @@ def sync_zenodo(bundle_dir, stats):
         data=json.dumps(meta).encode('utf-8'),
         content_type='application/json',
     )
-    _, published = _zenodo_request(
-        f'https://zenodo.org/api/deposit/depositions/{dep_id}/actions/publish',
-        token,
-        method='POST',
-        data=b'',
-    )
+    print(f'zenodo: publish draft {dep_id}', flush=True)
+    try:
+        _, published = _zenodo_request(
+            f'https://zenodo.org/api/deposit/depositions/{dep_id}/actions/publish',
+            token,
+            method='POST',
+            data=b'',
+            timeout=180,
+            retries=1,
+        )
+    except (TimeoutError, urllib.error.URLError) as exc:
+        print(f'zenodo: publish timed out ({exc!r}); checking whether record {dep_id} published server-side', flush=True)
+        time.sleep(5)
+        try:
+            _, published = _zenodo_request(f'https://zenodo.org/api/records/{dep_id}', token=None, timeout=60, retries=2)
+        except Exception:
+            raise exc
+        if not published.get('doi'):
+            raise exc
+        print(f'zenodo: confirmed record {dep_id} published server-side after timeout', flush=True)
     doi = published.get('doi')
     conceptdoi = published.get('conceptdoi')
     rec_url = published.get('links', {}).get('record_html')
@@ -512,7 +579,7 @@ def sync_zenodo(bundle_dir, stats):
         raise RuntimeError(
             f'Zenodo published unexpected conceptdoi={conceptdoi!r} (expected 10.5281/zenodo.{concept_id}, doi={doi!r})'
         )
-    print(f"zenodo: OK -> DOI {doi} (conceptdoi={conceptdoi}, url={rec_url})")
+    print(f"zenodo: OK -> DOI {doi} (conceptdoi={conceptdoi}, url={rec_url})", flush=True)
     return {'id': dep_id, 'doi': doi, 'conceptdoi': conceptdoi, 'url': rec_url}
 
 
