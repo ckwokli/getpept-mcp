@@ -55,7 +55,7 @@
   "clinician_entries_in_checked_states": 822,
   "clinician_entries_in_unchecked_states": 624,
   "confirmed_license_rate_checked_states_pct": 46.5,
-  "clinics_naming_pharmacy": 36,
+  "clinics_naming_pharmacy": 13,
   "clinics_any_price": 505,
   "clinics_peptide_price_any_unit": 160,
   "clinics_monthly_peptide_price": 91,
@@ -190,7 +190,7 @@
    "clinician_entries": 160,
    "confirmed_licenses": 104,
    "clinics_with_confirmed_license": 61,
-   "named_pharmacy_clinics": 7
+   "named_pharmacy_clinics": 2
   },
   {
    "state": "TX",
@@ -205,7 +205,7 @@
    "clinician_entries": 167,
    "confirmed_licenses": 91,
    "clinics_with_confirmed_license": 53,
-   "named_pharmacy_clinics": 6
+   "named_pharmacy_clinics": 4
   },
   {
    "state": "CA",
@@ -220,7 +220,7 @@
    "clinician_entries": 166,
    "confirmed_licenses": 62,
    "clinics_with_confirmed_license": 46,
-   "named_pharmacy_clinics": 1
+   "named_pharmacy_clinics": 0
   },
   {
    "state": "AZ",
@@ -235,7 +235,7 @@
    "clinician_entries": 74,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 2
+   "named_pharmacy_clinics": 0
   },
   {
    "state": "IL",
@@ -265,7 +265,7 @@
    "clinician_entries": 64,
    "confirmed_licenses": 17,
    "clinics_with_confirmed_license": 13,
-   "named_pharmacy_clinics": 1
+   "named_pharmacy_clinics": 0
   },
   {
    "state": "TN",
@@ -295,7 +295,7 @@
    "clinician_entries": 57,
    "confirmed_licenses": 27,
    "clinics_with_confirmed_license": 14,
-   "named_pharmacy_clinics": 2
+   "named_pharmacy_clinics": 0
   },
   {
    "state": "NC",
@@ -325,7 +325,7 @@
    "clinician_entries": 52,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 1
+   "named_pharmacy_clinics": 0
   },
   {
    "state": "VA",
@@ -340,7 +340,7 @@
    "clinician_entries": 42,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 3
+   "named_pharmacy_clinics": 0
   },
   {
    "state": "PA",
@@ -355,7 +355,7 @@
    "clinician_entries": 32,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 1
+   "named_pharmacy_clinics": 0
   },
   {
    "state": "OH",
@@ -370,7 +370,7 @@
    "clinician_entries": 47,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 4
+   "named_pharmacy_clinics": 3
   },
   {
    "state": "MD",
@@ -460,7 +460,7 @@
    "clinician_entries": 17,
    "confirmed_licenses": 4,
    "clinics_with_confirmed_license": 3,
-   "named_pharmacy_clinics": 2
+   "named_pharmacy_clinics": 1
   },
   {
    "state": "NJ",
@@ -535,7 +535,7 @@
    "clinician_entries": 9,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 2
+   "named_pharmacy_clinics": 0
   },
   {
    "state": "OR",
@@ -550,7 +550,7 @@
    "clinician_entries": 12,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 1
+   "named_pharmacy_clinics": 0
   },
   {
    "state": "WI",
@@ -719,7 +719,7 @@
    "clinician_entries": 70,
    "confirmed_licenses": 17,
    "clinics_with_confirmed_license": 13,
-   "named_pharmacy_clinics": 1
+   "named_pharmacy_clinics": 0
   },
   {
    "city_slug": "phoenix",
@@ -735,7 +735,7 @@
    "clinician_entries": 59,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 2
+   "named_pharmacy_clinics": 0
   },
   {
    "city_slug": "dallas",
@@ -783,7 +783,7 @@
    "clinician_entries": 49,
    "confirmed_licenses": 32,
    "clinics_with_confirmed_license": 20,
-   "named_pharmacy_clinics": 3
+   "named_pharmacy_clinics": 1
   },
   {
    "city_slug": "miami",
@@ -799,7 +799,7 @@
    "clinician_entries": 36,
    "confirmed_licenses": 22,
    "clinics_with_confirmed_license": 15,
-   "named_pharmacy_clinics": 1
+   "named_pharmacy_clinics": 0
   },
   {
    "city_slug": "atlanta",
@@ -815,7 +815,7 @@
    "clinician_entries": 52,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 1
+   "named_pharmacy_clinics": 0
   },
   {
    "city_slug": "los-angeles",
@@ -831,7 +831,7 @@
    "clinician_entries": 45,
    "confirmed_licenses": 18,
    "clinics_with_confirmed_license": 14,
-   "named_pharmacy_clinics": 1
+   "named_pharmacy_clinics": 0
   },
   {
    "city_slug": "orlando",
@@ -847,7 +847,7 @@
    "clinician_entries": 39,
    "confirmed_licenses": 27,
    "clinics_with_confirmed_license": 15,
-   "named_pharmacy_clinics": 2
+   "named_pharmacy_clinics": 1
   },
   {
    "city_slug": "san-antonio",
@@ -863,7 +863,7 @@
    "clinician_entries": 28,
    "confirmed_licenses": 18,
    "clinics_with_confirmed_license": 10,
-   "named_pharmacy_clinics": 2
+   "named_pharmacy_clinics": 1
   },
   {
    "city_slug": "austin",
@@ -879,7 +879,7 @@
    "clinician_entries": 52,
    "confirmed_licenses": 31,
    "clinics_with_confirmed_license": 13,
-   "named_pharmacy_clinics": 2
+   "named_pharmacy_clinics": 1
   },
   {
    "city_slug": "charlotte",
@@ -911,7 +911,7 @@
    "clinician_entries": 50,
    "confirmed_licenses": 27,
    "clinics_with_confirmed_license": 14,
-   "named_pharmacy_clinics": 1
+   "named_pharmacy_clinics": 0
   },
   {
    "city_slug": "philadelphia",
@@ -927,7 +927,7 @@
    "clinician_entries": 28,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 1
+   "named_pharmacy_clinics": 0
   },
   {
    "city_slug": "houston",
@@ -959,7 +959,7 @@
    "clinician_entries": 43,
    "confirmed_licenses": 2,
    "clinics_with_confirmed_license": 2,
-   "named_pharmacy_clinics": 3
+   "named_pharmacy_clinics": 1
   },
   {
    "city_slug": "detroit",
@@ -1103,7 +1103,7 @@
    "clinician_entries": 24,
    "confirmed_licenses": 14,
    "clinics_with_confirmed_license": 6,
-   "named_pharmacy_clinics": 1
+   "named_pharmacy_clinics": 0
   },
   {
    "city_slug": "kansas-city",
@@ -1135,7 +1135,7 @@
    "clinician_entries": 13,
    "confirmed_licenses": 4,
    "clinics_with_confirmed_license": 3,
-   "named_pharmacy_clinics": 2
+   "named_pharmacy_clinics": 1
   },
   {
    "city_slug": "columbus",
@@ -1231,7 +1231,7 @@
    "clinician_entries": 16,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 1
+   "named_pharmacy_clinics": 0
   },
   {
    "city_slug": "oklahoma-city",
@@ -1279,7 +1279,7 @@
    "clinician_entries": 9,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 2
+   "named_pharmacy_clinics": 0
   },
   {
    "city_slug": "san-jose",
@@ -1311,7 +1311,7 @@
    "clinician_entries": 8,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 1
+   "named_pharmacy_clinics": 0
   },
   {
    "city_slug": "jacksonville",
@@ -1359,7 +1359,7 @@
    "clinician_entries": 7,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 1
+   "named_pharmacy_clinics": 0
   },
   {
    "city_slug": "cleveland",
@@ -1375,7 +1375,7 @@
    "clinician_entries": 7,
    "confirmed_licenses": 0,
    "clinics_with_confirmed_license": 0,
-   "named_pharmacy_clinics": 2
+   "named_pharmacy_clinics": 1
   },
   {
    "city_slug": "memphis",

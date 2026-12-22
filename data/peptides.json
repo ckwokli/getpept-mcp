@@ -256,9 +256,9 @@
      "wellness-one-memphis-pc-memphis-tn"
     ],
     "miami": [
-     "florida-men-s-health-center-fort-lauderdale-fl",
      "bodywelle-miami-beach-fl",
      "south-florida-face-and-body-miami-beach-fl",
+     "florida-men-s-health-center-fort-lauderdale-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "amma-aesthetics-miami-fl",
      "ageless-perfection-medical-care-aesthetics-miami-fl",
@@ -306,10 +306,10 @@
     ],
     "new-york": [
      "goalbmi-wellness-brooklyn-ny",
-     "pearlman-aesthetic-surgery-new-york-ny",
      "still-well-med-spa-staten-island-ny",
      "jennifer-levine-md-new-york-ny",
      "extension-health-new-york-ny",
+     "pearlman-aesthetic-surgery-new-york-ny",
      "dr-alexander-golberg-md-do-functional-aesthetic-medicine-new-york-ny",
      "yth-wellness-montclair-nj",
      "seebeyond-medicine-scarsdale-ny",
@@ -361,11 +361,11 @@
     "palm-beach": [
      "revitaliv-jupiter-fl",
      "stay-young-health-plus-wellness-institute-palm-beach-fl",
-     "manhattan-integrative-medicine-of-south-florida-boca-raton-fl",
      "jupiter-infusion-jupiter-fl",
      "cobblestone-spine-joint-institute-royal-palm-beach-fl",
      "bella-medspa-wellness-clinique-royal-palm-beach-fl",
      "ampup-wellness-delray-beach-fl",
+     "manhattan-integrative-medicine-of-south-florida-boca-raton-fl",
      "regenortho-palm-beach-fl",
      "nirvana-hydration-and-wellness-palm-beach-gardens-fl"
     ],
@@ -374,10 +374,10 @@
      "towsen-clinic-west-chester-pa",
      "meeting-point-health-philadelphia-pa",
      "dr-charlie-seltzer-lifestyle-medicine-philadelphia-pa",
-     "optibalance-clinic-yardley-pa",
      "young-medical-spa-lansdale-pa",
      "renew-integrative-health-newark-de",
      "philly-anti-aging-philadelphia-pa",
+     "optibalance-clinic-yardley-pa",
      "philadelphia-medical-group-philadelphia-pa",
      "renew-vitality-philadelphia-philadelphia-pa",
      "care-center-of-south-jersey-cherry-hill-nj",
@@ -448,17 +448,17 @@
      "jb-medical-clinic-folsom-llc-folsom-ca"
     ],
     "salt-lake-city": [
-     "novu-wellness-and-aesthetics-draper-ut",
      "the-re-clinic-sandy-ut",
      "altitude-med-spa-salt-lake-city-ut",
+     "novu-wellness-and-aesthetics-draper-ut",
      "optimal-performance-clinic-draper-ut",
      "stephanie-king-fnp-dc-salt-lake-city-ut"
     ],
     "san-antonio": [
      "prime-vitality-care-san-antonio-tx",
-     "synergenx-health-new-braunfels-new-braunfels-tx",
      "gruene-house-med-spa-new-braunfels-tx",
      "advanced-aesthetics-lopez-plastic-surgery-boerne-tx",
+     "synergenx-health-new-braunfels-new-braunfels-tx",
      "icryo-helotes-san-antonio-tx",
      "sweat-equity-san-antonio-tx",
      "infinity-epigenetics-san-antonio-tx",
@@ -514,15 +514,15 @@
      "viking-alternative-medicine-chesterfield-mo"
     ],
     "tampa": [
-     "thrivewell-tampa-fl",
-     "eternal-beauty-lifestyle-clearwater-fl",
      "new-tampa-wellness-clinic-wesley-chapel-fl",
      "roots-longevity-aesthetics-tampa-fl",
      "coco-med-spa-st-petersburg-fl",
+     "thrivewell-tampa-fl",
      "haven-psychiatry-wellness-tierra-verde-fl",
      "castellano-cosmetic-surgery-center-tampa-fl",
      "water-s-edge-medical-clinic-st-petersburg-fl",
      "florida-regenerative-medicine-tampa-fl",
+     "eternal-beauty-lifestyle-clearwater-fl",
      "priority-you-md-clearwater-fl",
      "adare-longevity-aesthetics-tampa-fl",
      "pure-health-hormone-center-tampa-fl",
@@ -538,11 +538,11 @@
      "sunshine-health-dpc-virginia-beach-va"
     ],
     "washington": [
-     "the-gajer-practice-vienna-va",
      "dermestetics-vienna-va",
      "alternative-wellness-clinic-sterling-va",
      "osteopathic-center-for-healing-rockville-md",
      "tavicare-functional-medicine-clinic-chevy-chase-md",
+     "the-gajer-practice-vienna-va",
      "eunoia-holistic-reston-va",
      "thrive-medical-spa-haymarket-va",
      "renew-vitality-washington-washington-dc",
@@ -759,9 +759,9 @@
      "vital-infusions-and-performance-las-vegas-nv"
     ],
     "los-angeles": [
-     "naya-wellness-chatsworth-ca",
      "everwell-md-newport-beach-ca",
      "radiant-sun-medical-irvine-ca",
+     "naya-wellness-chatsworth-ca",
      "beauty-body-by-flora-woodland-hills-ca",
      "novus-center-studio-city-ca"
     ],
@@ -775,11 +775,11 @@
      "wellness-one-memphis-pc-memphis-tn"
     ],
     "miami": [
-     "florida-men-s-health-center-fort-lauderdale-fl",
      "bodywelle-miami-beach-fl",
      "genesis-health-institute-fort-lauderdale-fl",
      "south-florida-face-and-body-miami-beach-fl",
      "nexsis-biohealth-miami-fl",
+     "florida-men-s-health-center-fort-lauderdale-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "amma-aesthetics-miami-fl",
      "apollo-wellness-coral-gables-fl",
@@ -874,12 +874,12 @@
      "youngermemd-conshohocken-pa",
      "towsen-clinic-west-chester-pa",
      "meeting-point-health-philadelphia-pa",
-     "optibalance-clinic-yardley-pa",
      "young-medical-spa-lansdale-pa",
      "next-level-health-voorhees-township-nj",
      "renew-integrative-health-newark-de",
      "vitality-rejuvenation-cherry-hill-nj",
      "philly-anti-aging-philadelphia-pa",
+     "optibalance-clinic-yardley-pa",
      "philadelphia-medical-group-philadelphia-pa",
      "gameday-men-s-health-king-of-prussia-king-of-prussia-pa",
      "renew-vitality-philadelphia-philadelphia-pa",
@@ -948,8 +948,8 @@
      "jb-medical-clinic-folsom-llc-folsom-ca"
     ],
     "salt-lake-city": [
-     "novu-wellness-and-aesthetics-draper-ut",
      "the-re-clinic-sandy-ut",
+     "novu-wellness-and-aesthetics-draper-ut",
      "imago-medical-spa-salt-lake-city-ut",
      "optimal-performance-clinic-draper-ut",
      "stephanie-king-fnp-dc-salt-lake-city-ut"
@@ -958,10 +958,10 @@
      "prime-vitality-care-san-antonio-tx",
      "vita-nova-anti-aging-rejuvenation-center-san-antonio-tx",
      "sa-iv-center-san-antonio-tx",
-     "synergenx-health-new-braunfels-new-braunfels-tx",
      "vitality-testosterone-weight-loss-boerne-tx",
      "gruene-house-med-spa-new-braunfels-tx",
      "advanced-aesthetics-lopez-plastic-surgery-boerne-tx",
+     "synergenx-health-new-braunfels-new-braunfels-tx",
      "new-wellness-san-antonio-tx",
      "icryo-helotes-san-antonio-tx",
      "sweat-equity-san-antonio-tx",
@@ -1014,14 +1014,14 @@
      "viking-alternative-medicine-chesterfield-mo"
     ],
     "tampa": [
-     "thrivewell-tampa-fl",
-     "eternal-beauty-lifestyle-clearwater-fl",
      "new-tampa-wellness-clinic-wesley-chapel-fl",
      "roots-longevity-aesthetics-tampa-fl",
      "coco-med-spa-st-petersburg-fl",
+     "thrivewell-tampa-fl",
      "haven-psychiatry-wellness-tierra-verde-fl",
      "florida-aesthetics-wellness-brandon-fl",
      "florida-regenerative-medicine-tampa-fl",
+     "eternal-beauty-lifestyle-clearwater-fl",
      "priority-you-md-clearwater-fl",
      "adare-longevity-aesthetics-tampa-fl",
      "pure-health-hormone-center-tampa-fl",
@@ -1043,14 +1043,14 @@
      "sunshine-health-dpc-virginia-beach-va"
     ],
     "washington": [
-     "the-gajer-practice-vienna-va",
      "dermestetics-vienna-va",
      "the-dripbar-reston-reston-va",
      "center-for-plastic-surgery-tysons-corner-va",
      "osteopathic-center-for-healing-rockville-md",
      "resculpt-aesthetics-washington-dc",
-     "eunoia-holistic-reston-va",
+     "the-gajer-practice-vienna-va",
      "pendeza-aesthetics-vienna-va",
+     "eunoia-holistic-reston-va",
      "gameday-men-s-health-reston-reston-va",
      "thrive-medical-spa-haymarket-va",
      "renew-vitality-washington-washington-dc",
@@ -1302,9 +1302,9 @@
     ],
     "new-york": [
      "goalbmi-wellness-brooklyn-ny",
-     "pearlman-aesthetic-surgery-new-york-ny",
      "still-well-med-spa-staten-island-ny",
      "skinney-medspa-nyc-new-york-ny",
+     "pearlman-aesthetic-surgery-new-york-ny",
      "dr-alexander-golberg-md-do-functional-aesthetic-medicine-new-york-ny",
      "dr-david-lans-new-rochelle-ny",
      "yth-wellness-montclair-nj",
@@ -1349,20 +1349,20 @@
     ],
     "palm-beach": [
      "revitaliv-jupiter-fl",
-     "manhattan-integrative-medicine-of-south-florida-boca-raton-fl",
      "jupiter-infusion-jupiter-fl",
      "cobblestone-spine-joint-institute-royal-palm-beach-fl",
      "bella-medspa-wellness-clinique-royal-palm-beach-fl",
      "ampup-wellness-delray-beach-fl",
+     "manhattan-integrative-medicine-of-south-florida-boca-raton-fl",
      "regenortho-palm-beach-fl"
     ],
     "philadelphia": [
      "youngermemd-conshohocken-pa",
      "towsen-clinic-west-chester-pa",
      "meeting-point-health-philadelphia-pa",
-     "optibalance-clinic-yardley-pa",
      "philly-iv-lounge-philadelphia-pa",
      "philly-anti-aging-philadelphia-pa",
+     "optibalance-clinic-yardley-pa",
      "philadelphia-medical-group-philadelphia-pa",
      "renew-vitality-philadelphia-philadelphia-pa",
      "healthgains-philadelphia-pa"
@@ -1417,17 +1417,17 @@
      "university-total-wellness-sacramento-ca"
     ],
     "salt-lake-city": [
-     "novu-wellness-and-aesthetics-draper-ut",
      "the-re-clinic-sandy-ut",
      "altitude-med-spa-salt-lake-city-ut",
+     "novu-wellness-and-aesthetics-draper-ut",
      "optimal-performance-clinic-draper-ut",
      "stephanie-king-fnp-dc-salt-lake-city-ut"
     ],
     "san-antonio": [
      "prime-vitality-care-san-antonio-tx",
-     "synergenx-health-new-braunfels-new-braunfels-tx",
      "gruene-house-med-spa-new-braunfels-tx",
      "advanced-aesthetics-lopez-plastic-surgery-boerne-tx",
+     "synergenx-health-new-braunfels-new-braunfels-tx",
      "blue-diamond-med-spa-san-antonio-tx",
      "sweat-equity-san-antonio-tx",
      "infinity-epigenetics-san-antonio-tx",
@@ -1480,12 +1480,12 @@
      "concierge-wellness-center-o-fallon-mo"
     ],
     "tampa": [
-     "eternal-beauty-lifestyle-clearwater-fl",
      "new-tampa-wellness-clinic-wesley-chapel-fl",
      "roots-longevity-aesthetics-tampa-fl",
      "coco-med-spa-st-petersburg-fl",
      "haven-psychiatry-wellness-tierra-verde-fl",
      "florida-regenerative-medicine-tampa-fl",
+     "eternal-beauty-lifestyle-clearwater-fl",
      "priority-you-md-clearwater-fl",
      "adare-longevity-aesthetics-tampa-fl",
      "ascend-functional-health-tampa-fl",
@@ -1497,10 +1497,10 @@
      "trt-tampa-tampa-fl"
     ],
     "washington": [
-     "the-gajer-practice-vienna-va",
      "dermestetics-vienna-va",
      "center-for-plastic-surgery-tysons-corner-va",
      "tavicare-functional-medicine-clinic-chevy-chase-md",
+     "the-gajer-practice-vienna-va",
      "eunoia-holistic-reston-va",
      "renew-vitality-washington-washington-dc",
      "myprivia-silver-spring-md"
@@ -1740,10 +1740,10 @@
     ],
     "new-york": [
      "goalbmi-wellness-brooklyn-ny",
-     "pearlman-aesthetic-surgery-new-york-ny",
      "still-well-med-spa-staten-island-ny",
      "jennifer-levine-md-new-york-ny",
      "skinney-medspa-nyc-new-york-ny",
+     "pearlman-aesthetic-surgery-new-york-ny",
      "yth-wellness-montclair-nj",
      "seebeyond-medicine-scarsdale-ny",
      "liquid-luxury-aesthetics-smithtown-ny",
@@ -1781,10 +1781,10 @@
     ],
     "palm-beach": [
      "revitaliv-jupiter-fl",
-     "manhattan-integrative-medicine-of-south-florida-boca-raton-fl",
      "jupiter-infusion-jupiter-fl",
      "bella-medspa-wellness-clinique-royal-palm-beach-fl",
      "ampup-wellness-delray-beach-fl",
+     "manhattan-integrative-medicine-of-south-florida-boca-raton-fl",
      "regenortho-palm-beach-fl"
     ],
     "philadelphia": [
@@ -1845,8 +1845,8 @@
      "sacramento-naturopathic-medical-center-sacramento-ca"
     ],
     "salt-lake-city": [
-     "novu-wellness-and-aesthetics-draper-ut",
      "the-re-clinic-sandy-ut",
+     "novu-wellness-and-aesthetics-draper-ut",
      "optimal-performance-clinic-draper-ut"
     ],
     "san-antonio": [
@@ -1899,13 +1899,13 @@
      "viking-alternative-medicine-chesterfield-mo"
     ],
     "tampa": [
-     "eternal-beauty-lifestyle-clearwater-fl",
      "roots-longevity-aesthetics-tampa-fl",
      "coco-med-spa-st-petersburg-fl",
      "haven-psychiatry-wellness-tierra-verde-fl",
      "florida-aesthetics-wellness-brandon-fl",
      "castellano-cosmetic-surgery-center-tampa-fl",
      "florida-regenerative-medicine-tampa-fl",
+     "eternal-beauty-lifestyle-clearwater-fl",
      "priority-you-md-clearwater-fl",
      "pure-health-hormone-center-tampa-fl",
      "pb-j-wellness-tarpon-springs-fl",
@@ -2149,10 +2149,10 @@
     ],
     "new-york": [
      "goalbmi-wellness-brooklyn-ny",
-     "pearlman-aesthetic-surgery-new-york-ny",
      "still-well-med-spa-staten-island-ny",
      "skinney-medspa-nyc-new-york-ny",
      "extension-health-new-york-ny",
+     "pearlman-aesthetic-surgery-new-york-ny",
      "dr-alexander-golberg-md-do-functional-aesthetic-medicine-new-york-ny",
      "dr-david-lans-new-rochelle-ny",
      "yth-wellness-montclair-nj",
@@ -2187,12 +2187,12 @@
     ],
     "palm-beach": [
      "revitaliv-jupiter-fl",
-     "manhattan-integrative-medicine-of-south-florida-boca-raton-fl",
      "jupiter-infusion-jupiter-fl",
      "cobblestone-spine-joint-institute-royal-palm-beach-fl",
      "bella-medspa-wellness-clinique-royal-palm-beach-fl",
      "aven-clinic-boca-raton-fl",
      "ampup-wellness-delray-beach-fl",
+     "manhattan-integrative-medicine-of-south-florida-boca-raton-fl",
      "regenortho-palm-beach-fl"
     ],
     "philadelphia": [
@@ -2251,17 +2251,17 @@
      "university-total-wellness-sacramento-ca"
     ],
     "salt-lake-city": [
-     "novu-wellness-and-aesthetics-draper-ut",
      "the-re-clinic-sandy-ut",
      "altitude-med-spa-salt-lake-city-ut",
+     "novu-wellness-and-aesthetics-draper-ut",
      "optimal-performance-clinic-draper-ut",
      "stephanie-king-fnp-dc-salt-lake-city-ut"
     ],
     "san-antonio": [
      "prime-vitality-care-san-antonio-tx",
-     "synergenx-health-new-braunfels-new-braunfels-tx",
      "gruene-house-med-spa-new-braunfels-tx",
      "advanced-aesthetics-lopez-plastic-surgery-boerne-tx",
+     "synergenx-health-new-braunfels-new-braunfels-tx",
      "blue-diamond-med-spa-san-antonio-tx",
      "sweat-equity-san-antonio-tx",
      "infinity-epigenetics-san-antonio-tx",
@@ -2308,11 +2308,11 @@
      "kare-chiropractic-st-peters-mo"
     ],
     "tampa": [
-     "eternal-beauty-lifestyle-clearwater-fl",
      "new-tampa-wellness-clinic-wesley-chapel-fl",
      "roots-longevity-aesthetics-tampa-fl",
      "haven-psychiatry-wellness-tierra-verde-fl",
      "florida-regenerative-medicine-tampa-fl",
+     "eternal-beauty-lifestyle-clearwater-fl",
      "priority-you-md-clearwater-fl",
      "ascend-functional-health-tampa-fl",
      "vitality-aesthetic-regenerative-medicine-palm-harbor-fl",
@@ -2322,10 +2322,10 @@
      "trt-tampa-tampa-fl"
     ],
     "washington": [
-     "the-gajer-practice-vienna-va",
      "dermestetics-vienna-va",
      "center-for-plastic-surgery-tysons-corner-va",
      "tavicare-functional-medicine-clinic-chevy-chase-md",
+     "the-gajer-practice-vienna-va",
      "eunoia-holistic-reston-va",
      "glow-aesthetics-medical-center-silver-spring-md",
      "myprivia-silver-spring-md"
@@ -2496,8 +2496,8 @@
      "thefatigueclinic-collierville-tn"
     ],
     "miami": [
-     "florida-men-s-health-center-fort-lauderdale-fl",
      "south-florida-face-and-body-miami-beach-fl",
+     "florida-men-s-health-center-fort-lauderdale-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "amma-aesthetics-miami-fl",
      "ageless-perfection-medical-care-aesthetics-miami-fl",
@@ -2530,9 +2530,9 @@
     ],
     "new-york": [
      "goalbmi-wellness-brooklyn-ny",
-     "pearlman-aesthetic-surgery-new-york-ny",
      "still-well-med-spa-staten-island-ny",
      "jennifer-levine-md-new-york-ny",
+     "pearlman-aesthetic-surgery-new-york-ny",
      "dr-alexander-golberg-md-do-functional-aesthetic-medicine-new-york-ny",
      "yth-wellness-montclair-nj",
      "liquid-luxury-aesthetics-smithtown-ny",
@@ -2627,8 +2627,8 @@
      "sacramento-naturopathic-medical-center-sacramento-ca"
     ],
     "salt-lake-city": [
-     "novu-wellness-and-aesthetics-draper-ut",
      "the-re-clinic-sandy-ut",
+     "novu-wellness-and-aesthetics-draper-ut",
      "optimal-performance-clinic-draper-ut",
      "stephanie-king-fnp-dc-salt-lake-city-ut"
     ],
@@ -2667,12 +2667,12 @@
      "innovative-men-s-health-bellevue-wa"
     ],
     "tampa": [
-     "eternal-beauty-lifestyle-clearwater-fl",
      "new-tampa-wellness-clinic-wesley-chapel-fl",
      "roots-longevity-aesthetics-tampa-fl",
      "haven-psychiatry-wellness-tierra-verde-fl",
      "castellano-cosmetic-surgery-center-tampa-fl",
      "florida-regenerative-medicine-tampa-fl",
+     "eternal-beauty-lifestyle-clearwater-fl",
      "priority-you-md-clearwater-fl",
      "adare-longevity-aesthetics-tampa-fl",
      "pure-health-hormone-center-tampa-fl",
@@ -2839,10 +2839,10 @@
      "wellness-one-memphis-pc-memphis-tn"
     ],
     "miami": [
-     "florida-men-s-health-center-fort-lauderdale-fl",
      "bodywelle-miami-beach-fl",
      "genesis-health-institute-fort-lauderdale-fl",
      "nexsis-biohealth-miami-fl",
+     "florida-men-s-health-center-fort-lauderdale-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "ageless-perfection-medical-care-aesthetics-miami-fl",
      "dynamink-health-miami-fl",
@@ -2911,18 +2911,18 @@
     ],
     "palm-beach": [
      "revitaliv-jupiter-fl",
-     "manhattan-integrative-medicine-of-south-florida-boca-raton-fl",
      "jupiter-infusion-jupiter-fl",
      "ampup-wellness-delray-beach-fl",
+     "manhattan-integrative-medicine-of-south-florida-boca-raton-fl",
      "regenortho-palm-beach-fl"
     ],
     "philadelphia": [
      "youngermemd-conshohocken-pa",
      "meeting-point-health-philadelphia-pa",
-     "optibalance-clinic-yardley-pa",
      "next-level-health-voorhees-township-nj",
      "philly-iv-lounge-philadelphia-pa",
      "philly-anti-aging-philadelphia-pa",
+     "optibalance-clinic-yardley-pa",
      "philadelphia-medical-group-philadelphia-pa",
      "gameday-men-s-health-king-of-prussia-king-of-prussia-pa",
      "renew-vitality-philadelphia-philadelphia-pa",
@@ -2970,15 +2970,15 @@
      "rocklin-healthcare-rocklin-ca"
     ],
     "salt-lake-city": [
-     "novu-wellness-and-aesthetics-draper-ut",
      "the-re-clinic-sandy-ut",
+     "novu-wellness-and-aesthetics-draper-ut",
      "imago-medical-spa-salt-lake-city-ut",
      "optimal-performance-clinic-draper-ut"
     ],
     "san-antonio": [
      "prime-vitality-care-san-antonio-tx",
-     "synergenx-health-new-braunfels-new-braunfels-tx",
      "gruene-house-med-spa-new-braunfels-tx",
+     "synergenx-health-new-braunfels-new-braunfels-tx",
      "new-wellness-san-antonio-tx",
      "icryo-helotes-san-antonio-tx",
      "texas-low-t-san-antonio-tx",
@@ -3034,9 +3034,9 @@
      "trt-tampa-tampa-fl"
     ],
     "washington": [
-     "the-gajer-practice-vienna-va",
      "dermestetics-vienna-va",
      "tavicare-functional-medicine-clinic-chevy-chase-md",
+     "the-gajer-practice-vienna-va",
      "eunoia-holistic-reston-va",
      "gameday-men-s-health-reston-reston-va",
      "thrive-medical-spa-haymarket-va",
@@ -3235,9 +3235,9 @@
     ],
     "new-york": [
      "goalbmi-wellness-brooklyn-ny",
-     "pearlman-aesthetic-surgery-new-york-ny",
      "still-well-med-spa-staten-island-ny",
      "skinney-medspa-nyc-new-york-ny",
+     "pearlman-aesthetic-surgery-new-york-ny",
      "dr-david-lans-new-rochelle-ny",
      "yth-wellness-montclair-nj",
      "seebeyond-medicine-scarsdale-ny",
@@ -3373,10 +3373,10 @@
      "concierge-wellness-center-o-fallon-mo"
     ],
     "tampa": [
-     "thrivewell-tampa-fl",
      "new-tampa-wellness-clinic-wesley-chapel-fl",
      "roots-longevity-aesthetics-tampa-fl",
      "coco-med-spa-st-petersburg-fl",
+     "thrivewell-tampa-fl",
      "haven-psychiatry-wellness-tierra-verde-fl",
      "castellano-cosmetic-surgery-center-tampa-fl",
      "florida-regenerative-medicine-tampa-fl",
@@ -3389,10 +3389,10 @@
      "sunshine-health-dpc-virginia-beach-va"
     ],
     "washington": [
-     "the-gajer-practice-vienna-va",
      "dermestetics-vienna-va",
      "center-for-plastic-surgery-tysons-corner-va",
      "tavicare-functional-medicine-clinic-chevy-chase-md",
+     "the-gajer-practice-vienna-va",
      "eunoia-holistic-reston-va",
      "glow-aesthetics-medical-center-silver-spring-md"
     ]
@@ -3654,19 +3654,19 @@
      "kare-chiropractic-st-peters-mo"
     ],
     "tampa": [
-     "thrivewell-tampa-fl",
-     "eternal-beauty-lifestyle-clearwater-fl",
      "roots-longevity-aesthetics-tampa-fl",
+     "thrivewell-tampa-fl",
      "haven-psychiatry-wellness-tierra-verde-fl",
      "florida-regenerative-medicine-tampa-fl",
+     "eternal-beauty-lifestyle-clearwater-fl",
      "priority-you-md-clearwater-fl"
     ],
     "washington": [
-     "the-gajer-practice-vienna-va",
      "dermestetics-vienna-va",
      "center-for-plastic-surgery-tysons-corner-va",
      "osteopathic-center-for-healing-rockville-md",
      "tavicare-functional-medicine-clinic-chevy-chase-md",
+     "the-gajer-practice-vienna-va",
      "glow-aesthetics-medical-center-silver-spring-md"
     ]
    }
@@ -3817,8 +3817,8 @@
     ],
     "palm-beach": [
      "stay-young-health-plus-wellness-institute-palm-beach-fl",
-     "manhattan-integrative-medicine-of-south-florida-boca-raton-fl",
-     "ampup-wellness-delray-beach-fl"
+     "ampup-wellness-delray-beach-fl",
+     "manhattan-integrative-medicine-of-south-florida-boca-raton-fl"
     ],
     "philadelphia": [
      "towsen-clinic-west-chester-pa",
@@ -3855,9 +3855,9 @@
      "gemini-health-wellness-roseville-ca"
     ],
     "salt-lake-city": [
-     "novu-wellness-and-aesthetics-draper-ut",
      "the-re-clinic-sandy-ut",
      "altitude-med-spa-salt-lake-city-ut",
+     "novu-wellness-and-aesthetics-draper-ut",
      "optimal-performance-clinic-draper-ut",
      "stephanie-king-fnp-dc-salt-lake-city-ut"
     ],
@@ -3897,9 +3897,9 @@
      "evolving-vitality-clearwater-fl"
     ],
     "washington": [
-     "the-gajer-practice-vienna-va",
      "dermestetics-vienna-va",
-     "tavicare-functional-medicine-clinic-chevy-chase-md"
+     "tavicare-functional-medicine-clinic-chevy-chase-md",
+     "the-gajer-practice-vienna-va"
     ]
    }
   },
@@ -4106,19 +4106,19 @@
      "concierge-wellness-center-o-fallon-mo"
     ],
     "tampa": [
-     "eternal-beauty-lifestyle-clearwater-fl",
      "haven-psychiatry-wellness-tierra-verde-fl",
      "florida-regenerative-medicine-tampa-fl",
+     "eternal-beauty-lifestyle-clearwater-fl",
      "priority-you-md-clearwater-fl",
      "ascend-functional-health-tampa-fl",
      "elevated-health-st-petersburg-fl"
     ],
     "washington": [
-     "the-gajer-practice-vienna-va",
      "dermestetics-vienna-va",
      "center-for-plastic-surgery-tysons-corner-va",
      "osteopathic-center-for-healing-rockville-md",
-     "tavicare-functional-medicine-clinic-chevy-chase-md"
+     "tavicare-functional-medicine-clinic-chevy-chase-md",
+     "the-gajer-practice-vienna-va"
     ]
    }
   },
@@ -4328,10 +4328,10 @@
      "concierge-wellness-center-o-fallon-mo"
     ],
     "tampa": [
-     "eternal-beauty-lifestyle-clearwater-fl",
      "haven-psychiatry-wellness-tierra-verde-fl",
      "castellano-cosmetic-surgery-center-tampa-fl",
      "florida-regenerative-medicine-tampa-fl",
+     "eternal-beauty-lifestyle-clearwater-fl",
      "priority-you-md-clearwater-fl",
      "adare-longevity-aesthetics-tampa-fl"
     ],
@@ -4339,8 +4339,8 @@
      "sunshine-health-dpc-virginia-beach-va"
     ],
     "washington": [
-     "the-gajer-practice-vienna-va",
      "dermestetics-vienna-va",
+     "the-gajer-practice-vienna-va",
      "eunoia-holistic-reston-va"
     ]
    }
@@ -4554,10 +4554,10 @@
      "ascend-functional-health-tampa-fl"
     ],
     "washington": [
-     "the-gajer-practice-vienna-va",
      "dermestetics-vienna-va",
      "center-for-plastic-surgery-tysons-corner-va",
      "tavicare-functional-medicine-clinic-chevy-chase-md",
+     "the-gajer-practice-vienna-va",
      "eunoia-holistic-reston-va"
     ]
    }
@@ -4777,9 +4777,9 @@
      "sunshine-health-dpc-virginia-beach-va"
     ],
     "washington": [
-     "the-gajer-practice-vienna-va",
      "dermestetics-vienna-va",
-     "tavicare-functional-medicine-clinic-chevy-chase-md"
+     "tavicare-functional-medicine-clinic-chevy-chase-md",
+     "the-gajer-practice-vienna-va"
     ]
    }
   },
@@ -4970,11 +4970,11 @@
      "sunshine-health-dpc-virginia-beach-va"
     ],
     "washington": [
-     "the-gajer-practice-vienna-va",
      "dermestetics-vienna-va",
      "center-for-plastic-surgery-tysons-corner-va",
      "osteopathic-center-for-healing-rockville-md",
-     "tavicare-functional-medicine-clinic-chevy-chase-md"
+     "tavicare-functional-medicine-clinic-chevy-chase-md",
+     "the-gajer-practice-vienna-va"
     ]
    }
   },
@@ -5158,8 +5158,8 @@
      "barr-center-for-innovative-pain-regenerative-therapies-virginia-beach-va"
     ],
     "washington": [
-     "the-gajer-practice-vienna-va",
-     "osteopathic-center-for-healing-rockville-md"
+     "osteopathic-center-for-healing-rockville-md",
+     "the-gajer-practice-vienna-va"
     ]
    }
   },
@@ -6274,8 +6274,8 @@
      "blur-med-spa-austin-tx",
      "gonstead-chiropractic-wellness-atx-austin-tx",
      "beyond-healthy-md-austin-tx",
-     "grace-medspa-and-body-solutions-austin-tx",
      "georgetown-wellness-weight-loss-clinic-round-rock-tx",
+     "grace-medspa-and-body-solutions-austin-tx",
      "p-r-life-medical-austin-tx",
      "skin-by-deep-roots-cedar-park-tx",
      "forever-glow-aesthetics-wellness-leander-tx",
@@ -6482,10 +6482,10 @@
      "juvemd-las-vegas-nv"
     ],
     "los-angeles": [
-     "naya-wellness-chatsworth-ca",
      "dr-shadi-concierge-medspa-anaheim-ca",
      "rejuvalife-vitality-institute-los-angeles-ca",
      "radiant-sun-medical-irvine-ca",
+     "naya-wellness-chatsworth-ca",
      "michael-r-schwartz-md-westlake-village-ca",
      "beauty-body-by-flora-woodland-hills-ca",
      "evolve-longevity-center-irvine-ca",
@@ -6503,11 +6503,11 @@
      "wellness-one-memphis-pc-memphis-tn"
     ],
     "miami": [
-     "florida-men-s-health-center-fort-lauderdale-fl",
      "bodywelle-miami-beach-fl",
      "genesis-health-institute-fort-lauderdale-fl",
      "south-florida-face-and-body-miami-beach-fl",
      "nexsis-biohealth-miami-fl",
+     "florida-men-s-health-center-fort-lauderdale-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "ageless-perfection-medical-care-aesthetics-miami-fl",
      "amado-clinic-doral-fl",
@@ -6554,10 +6554,10 @@
     ],
     "new-york": [
      "goalbmi-wellness-brooklyn-ny",
-     "pearlman-aesthetic-surgery-new-york-ny",
      "still-well-med-spa-staten-island-ny",
      "jennifer-levine-md-new-york-ny",
      "skinney-medspa-nyc-new-york-ny",
+     "pearlman-aesthetic-surgery-new-york-ny",
      "evolve-medical-deer-park-ny",
      "dr-david-lans-new-rochelle-ny",
      "rethink-aesthetics-wellness-manhasset-ny",
@@ -6608,12 +6608,12 @@
     ],
     "palm-beach": [
      "revitaliv-jupiter-fl",
-     "manhattan-integrative-medicine-of-south-florida-boca-raton-fl",
      "tringali-vibrant-health-palm-beach-fl",
      "cobblestone-spine-joint-institute-royal-palm-beach-fl",
      "bella-medspa-wellness-clinique-royal-palm-beach-fl",
      "aven-clinic-boca-raton-fl",
      "ampup-wellness-delray-beach-fl",
+     "manhattan-integrative-medicine-of-south-florida-boca-raton-fl",
      "regenortho-palm-beach-fl",
      "nirvana-hydration-and-wellness-palm-beach-gardens-fl"
     ],
@@ -6623,12 +6623,12 @@
      "meeting-point-health-philadelphia-pa",
      "fishtown-medicine-philadelphia-pa",
      "novique-medical-aesthetics-doylestown-pa",
-     "optibalance-clinic-yardley-pa",
      "young-medical-spa-lansdale-pa",
      "kennedy-health-center-wilmington-de",
      "renew-integrative-health-newark-de",
      "vitality-rejuvenation-cherry-hill-nj",
      "philly-anti-aging-philadelphia-pa",
+     "optibalance-clinic-yardley-pa",
      "philadelphia-medical-group-philadelphia-pa",
      "gameday-men-s-health-king-of-prussia-king-of-prussia-pa",
      "optimal-weight-loss-wilmington-de",
@@ -6672,8 +6672,8 @@
      "optimize-360-pittsburgh-pa"
     ],
     "portland": [
-     "full-potential-hrt-clinic-tigard-or",
      "moonstone-medical-aesthetics-vancouver-wa",
+     "full-potential-hrt-clinic-tigard-or",
      "okojie-wellness-vancouver-wa",
      "thrive-aesthetic-wellness-portland-or"
     ],
@@ -6716,10 +6716,10 @@
      "jb-medical-clinic-folsom-llc-folsom-ca"
     ],
     "salt-lake-city": [
-     "novu-wellness-and-aesthetics-draper-ut",
      "the-re-clinic-sandy-ut",
-     "imago-medical-spa-salt-lake-city-ut",
      "altitude-med-spa-salt-lake-city-ut",
+     "novu-wellness-and-aesthetics-draper-ut",
+     "imago-medical-spa-salt-lake-city-ut",
      "optimal-performance-clinic-draper-ut",
      "foothill-wellness-salt-lake-city-ut",
      "stephanie-king-fnp-dc-salt-lake-city-ut"
@@ -6728,9 +6728,9 @@
      "prime-vitality-care-san-antonio-tx",
      "vita-nova-anti-aging-rejuvenation-center-san-antonio-tx",
      "sa-iv-center-san-antonio-tx",
-     "synergenx-health-new-braunfels-new-braunfels-tx",
      "medberry-san-antonio-tx",
      "vitality-testosterone-weight-loss-boerne-tx",
+     "synergenx-health-new-braunfels-new-braunfels-tx",
      "py-healthcare-shavano-park-tx",
      "new-wellness-san-antonio-tx",
      "fountain-of-youth-lite-san-antonio-tx",
@@ -6794,17 +6794,17 @@
      "viking-alternative-medicine-chesterfield-mo"
     ],
     "tampa": [
-     "thrivewell-tampa-fl",
      "evo-medical-spa-tampa-fl",
-     "eternal-beauty-lifestyle-clearwater-fl",
      "new-tampa-wellness-clinic-wesley-chapel-fl",
      "roots-longevity-aesthetics-tampa-fl",
+     "thrivewell-tampa-fl",
      "haven-psychiatry-wellness-tierra-verde-fl",
      "florida-aesthetics-wellness-brandon-fl",
      "ovi-wellness-st-petersburg-fl",
      "water-s-edge-medical-clinic-st-petersburg-fl",
      "florida-regenerative-medicine-tampa-fl",
      "optimal-wellness-st-pete-st-petersburg-fl",
+     "eternal-beauty-lifestyle-clearwater-fl",
      "priority-you-md-clearwater-fl",
      "pure-health-hormone-center-tampa-fl",
      "ascend-functional-health-tampa-fl",
@@ -7074,10 +7074,10 @@
      "juvemd-las-vegas-nv"
     ],
     "los-angeles": [
-     "naya-wellness-chatsworth-ca",
      "dr-shadi-concierge-medspa-anaheim-ca",
      "rejuvalife-vitality-institute-los-angeles-ca",
      "modmd-wellness-medspa-los-angeles-ca",
+     "naya-wellness-chatsworth-ca",
      "michael-r-schwartz-md-westlake-village-ca",
      "beauty-body-by-flora-woodland-hills-ca",
      "evolve-longevity-center-irvine-ca",
@@ -7095,11 +7095,11 @@
      "wellness-one-memphis-pc-memphis-tn"
     ],
     "miami": [
-     "florida-men-s-health-center-fort-lauderdale-fl",
      "bodywelle-miami-beach-fl",
      "genesis-health-institute-fort-lauderdale-fl",
      "south-florida-face-and-body-miami-beach-fl",
      "nexsis-biohealth-miami-fl",
+     "florida-men-s-health-center-fort-lauderdale-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "amma-aesthetics-miami-fl",
      "ageless-perfection-medical-care-aesthetics-miami-fl",
@@ -7147,9 +7147,9 @@
     ],
     "new-york": [
      "goalbmi-wellness-brooklyn-ny",
-     "pearlman-aesthetic-surgery-new-york-ny",
      "jennifer-levine-md-new-york-ny",
      "skinney-medspa-nyc-new-york-ny",
+     "pearlman-aesthetic-surgery-new-york-ny",
      "evolve-medical-deer-park-ny",
      "dr-david-lans-new-rochelle-ny",
      "seebeyond-medicine-scarsdale-ny",
@@ -7197,11 +7197,11 @@
     ],
     "palm-beach": [
      "revitaliv-jupiter-fl",
-     "manhattan-integrative-medicine-of-south-florida-boca-raton-fl",
      "tringali-vibrant-health-palm-beach-fl",
      "cobblestone-spine-joint-institute-royal-palm-beach-fl",
      "aven-clinic-boca-raton-fl",
      "ampup-wellness-delray-beach-fl",
+     "manhattan-integrative-medicine-of-south-florida-boca-raton-fl",
      "regenortho-palm-beach-fl",
      "nirvana-hydration-and-wellness-palm-beach-gardens-fl"
     ],
@@ -7210,13 +7210,13 @@
      "towsen-clinic-west-chester-pa",
      "meeting-point-health-philadelphia-pa",
      "fishtown-medicine-philadelphia-pa",
-     "optibalance-clinic-yardley-pa",
      "young-medical-spa-lansdale-pa",
      "kennedy-health-center-wilmington-de",
      "next-level-health-voorhees-township-nj",
      "renew-integrative-health-newark-de",
      "vitality-rejuvenation-cherry-hill-nj",
      "philly-anti-aging-philadelphia-pa",
+     "optibalance-clinic-yardley-pa",
      "philadelphia-medical-group-philadelphia-pa",
      "gameday-men-s-health-king-of-prussia-king-of-prussia-pa"
     ],
@@ -7258,8 +7258,8 @@
      "optimize-360-pittsburgh-pa"
     ],
     "portland": [
-     "full-potential-hrt-clinic-tigard-or",
      "moonstone-medical-aesthetics-vancouver-wa",
+     "full-potential-hrt-clinic-tigard-or",
      "thrive-aesthetic-wellness-portland-or"
     ],
     "providence": [
@@ -7299,10 +7299,10 @@
      "jb-medical-clinic-folsom-llc-folsom-ca"
     ],
     "salt-lake-city": [
-     "novu-wellness-and-aesthetics-draper-ut",
      "the-re-clinic-sandy-ut",
-     "imago-medical-spa-salt-lake-city-ut",
      "altitude-med-spa-salt-lake-city-ut",
+     "novu-wellness-and-aesthetics-draper-ut",
+     "imago-medical-spa-salt-lake-city-ut",
      "optimal-performance-clinic-draper-ut",
      "stephanie-king-fnp-dc-salt-lake-city-ut"
     ],
@@ -7310,9 +7310,9 @@
      "prime-vitality-care-san-antonio-tx",
      "vita-nova-anti-aging-rejuvenation-center-san-antonio-tx",
      "sa-iv-center-san-antonio-tx",
-     "synergenx-health-new-braunfels-new-braunfels-tx",
      "medberry-san-antonio-tx",
      "vitality-testosterone-weight-loss-boerne-tx",
+     "synergenx-health-new-braunfels-new-braunfels-tx",
      "new-wellness-san-antonio-tx",
      "fountain-of-youth-lite-san-antonio-tx",
      "blue-diamond-med-spa-san-antonio-tx",
@@ -7372,17 +7372,17 @@
      "viking-alternative-medicine-chesterfield-mo"
     ],
     "tampa": [
-     "thrivewell-tampa-fl",
      "evo-medical-spa-tampa-fl",
-     "eternal-beauty-lifestyle-clearwater-fl",
      "new-tampa-wellness-clinic-wesley-chapel-fl",
      "roots-longevity-aesthetics-tampa-fl",
+     "thrivewell-tampa-fl",
      "haven-psychiatry-wellness-tierra-verde-fl",
      "florida-aesthetics-wellness-brandon-fl",
      "ovi-wellness-st-petersburg-fl",
      "water-s-edge-medical-clinic-st-petersburg-fl",
      "florida-regenerative-medicine-tampa-fl",
      "optimal-wellness-st-pete-st-petersburg-fl",
+     "eternal-beauty-lifestyle-clearwater-fl",
      "priority-you-md-clearwater-fl",
      "pure-health-hormone-center-tampa-fl",
      "ascend-functional-health-tampa-fl",
@@ -7399,7 +7399,6 @@
      "sunshine-health-dpc-virginia-beach-va"
     ],
     "washington": [
-     "the-gajer-practice-vienna-va",
      "dermestetics-vienna-va",
      "bloom-aesthetics-wellness-frederick-md",
      "the-dripbar-reston-reston-va",
@@ -7409,6 +7408,7 @@
      "thrive-wellness-laurel-md",
      "evexia-medspa-mclean-va",
      "tavicare-functional-medicine-clinic-chevy-chase-md",
+     "the-gajer-practice-vienna-va",
      "gameday-men-s-health-reston-reston-va",
      "district-testosterone-washington-dc",
      "glow-aesthetics-medical-center-silver-spring-md",
