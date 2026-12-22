@@ -75,6 +75,24 @@
     "description": "Counts of listed clinics naming each canonical peptide or GLP-1 medication on their own websites, with clinic ids grouped by city."
    }
   },
+  "/data/regulatory.json": {
+   "get": {
+    "operationId": "listRegulatoryUpdates",
+    "summary": "Federal peptide and compounding regulatory updates cross-joined to clinics",
+    "responses": {
+     "200": {
+      "description": "Dated Federal Register Public Inspection, HHS, FDA RSS, openFDA recall, and 503A page diff records with live clinic_impact counts",
+      "content": {
+       "application/json": {}
+      }
+     }
+    },
+    "tags": [
+     "data"
+    ],
+    "description": "Structured feed of federal regulatory notices matching tracked peptides, 503A/503B compounding, or named pharmacies, cross-joined against the live clinic index."
+   }
+  },
   "/clinics/{id}.json": {
    "get": {
     "operationId": "getClinic",

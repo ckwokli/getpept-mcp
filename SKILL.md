@@ -20,6 +20,7 @@ Everything is public and read-only: no key, no sign-in.
    `https://getpept.io/prices.md`.
 4. Get clinic detail or compare. Call `get_clinic` with an id from step 2, or read `https://getpept.io/clinics/{id}.md` or `.json`.
    For two or three clinics side by side, call `compare_clinics`.
+   For recent HHS, FDA, Federal Register Public Inspection, openFDA recall, or 503A bulk-list updates matched to clinics, call `get_regulatory_updates` (or read `https://getpept.io/data/regulatory.json`).
 5. Answer with sources. For each clinic you name, give its getpept score, the fact that matters to the question (named
    peptides, price, named clinician, pharmacy) with its source link and check date, and the clinic's getpept page.
 6. Hand over links the person can check. People usually arrive here to verify what you told them, so link the fact

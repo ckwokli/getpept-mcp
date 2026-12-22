@@ -1,0 +1,348 @@
+{
+ "schema_version": "1.0.0",
+ "updated_at": "2026-12-22T21:19:35Z",
+ "last_poll_at": "2026-12-22T21:19:35Z",
+ "source": "https://getpept.io/data/regulatory.json",
+ "count": 6,
+ "items": [
+  {
+   "id": "fr-2026-26219",
+   "document_number": "2026-26219",
+   "source_feed": "fr-pi",
+   "agency": "Office of the Secretary, Department of Health and Human Services",
+   "type": "Notice",
+   "status": "public_inspection",
+   "title": "HHS Enforcement Discretion Policy Regarding 503A Compounding by Pharmacies Using Certain Peptide Bulk Drug Substances; Availability",
+   "summary": "Final HHS enforcement discretion policy signed by Secretary Robert F. Kennedy, Jr. covering state-licensed 503A pharmacy compounding of six unapproved peptide bulk drug substances (BPC-157, TB-500, MOTS-c, Semax, Epitalon, and KPV) while FDA evaluates rulemaking. It is not FDA drug approval and does not override state boards; HHS states it may revisit the policy if a safety signal or product quality issue arises.",
+   "event_date": "2026-12-22",
+   "filed_at": "2026-12-22T13:45:23Z",
+   "publication_date": "2026-12-23",
+   "url": "https://www.federalregister.gov/d/2026-26219",
+   "pdf_url": "https://public-inspection.federalregister.gov/2026-26219.pdf",
+   "policy_pdf_url": "https://www.hhs.gov/sites/default/files/hhs-enforcement-discretion-policy-regarding-503a-compounding-pharmacies-peptide-drug-substances.pdf",
+   "guide_url": "https://getpept.io/guides/hhs-peptide-compounding-policy/",
+   "matched_peptides": [
+    "BPC-157",
+    "TB-500",
+    "MOTS-c",
+    "Semax",
+    "Epitalon",
+    "KPV"
+   ],
+   "matched_pharmacies": [],
+   "match_reason": "peptide_or_pharmacy_match",
+   "clinic_impact": {
+    "clinics_total": 721,
+    "clinics_listing_any_peptide": 445,
+    "clinics_naming_pharmacy": 10,
+    "clinics_md_do": 217,
+    "clinics_naming_matched_pharmacy": 0,
+    "by_peptide": [
+     {
+      "name": "BPC-157",
+      "slug": "bpc-157",
+      "clinics": 419,
+      "naming_pharmacy": 9,
+      "md_do": 204
+     },
+     {
+      "name": "TB-500",
+      "slug": "tb-500",
+      "clinics": 253,
+      "naming_pharmacy": 4,
+      "md_do": 126
+     },
+     {
+      "name": "MOTS-c",
+      "slug": "mots-c",
+      "clinics": 177,
+      "naming_pharmacy": 5,
+      "md_do": 87
+     },
+     {
+      "name": "Semax",
+      "slug": "semax",
+      "clinics": 127,
+      "naming_pharmacy": 3,
+      "md_do": 66
+     },
+     {
+      "name": "Epitalon",
+      "slug": "epitalon",
+      "clinics": 111,
+      "naming_pharmacy": 1,
+      "md_do": 52
+     },
+     {
+      "name": "KPV",
+      "slug": "kpv",
+      "clinics": 100,
+      "naming_pharmacy": 3,
+      "md_do": 49
+     }
+    ]
+   },
+   "detected_at": "2026-12-22T20:52:00Z"
+  },
+  {
+   "id": "fr-2026-25929",
+   "document_number": "2026-25929",
+   "source_feed": "fr-docs",
+   "agency": "Food and Drug Administration",
+   "type": "Notice",
+   "status": "published",
+   "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Registration of Human Drug Compounding Outsourcing Facilities Under Section 503B",
+   "summary": "FDA notice submitting proposed information collection to OMB for registration and associated fees for human drug compounding outsourcing facilities under section 503B of the FD&C Act.",
+   "event_date": "2026-12-21",
+   "filed_at": null,
+   "publication_date": "2026-12-21",
+   "url": "https://federalregister.gov/documents/2026/12/21/2026-25929/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+   "pdf_url": null,
+   "matched_peptides": [],
+   "matched_pharmacies": [],
+   "match_reason": "compounding_or_peptide_policy",
+   "clinic_impact": {
+    "clinics_total": 721,
+    "clinics_listing_any_peptide": 0,
+    "clinics_naming_pharmacy": 0,
+    "clinics_md_do": 0,
+    "clinics_naming_matched_pharmacy": 0,
+    "by_peptide": []
+   },
+   "detected_at": "2026-12-22T12:10:00Z"
+  },
+  {
+   "id": "openfda-event-100168",
+   "document_number": "100168",
+   "source_feed": "openfda",
+   "agency": "Food and Drug Administration",
+   "type": "Drug Recall (Class II)",
+   "status": "ongoing",
+   "title": "Victory Medical Center Pharmacy recalled 14 compounded/peptide products (Class II)",
+   "summary": "Victory Medical Center Pharmacy recalled 14 product formulations covering BPC-157, Thymosin Beta-4, KPV, Semaglutide (recall numbers: D-0119-2027, D-0120-2027, D-0121-2027, D-0139-2027, D-0140-2027, ...). Reason: Lack of Processing Controls",
+   "event_date": "2026-11-11",
+   "filed_at": null,
+   "publication_date": "2026-11-11",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=event_id:%22100168%22",
+   "pdf_url": null,
+   "matched_peptides": [
+    "BPC-157",
+    "Thymosin Beta-4",
+    "KPV",
+    "Semaglutide",
+    "Tirzepatide"
+   ],
+   "matched_pharmacies": [
+    "Victory Medical Center Pharmacy"
+   ],
+   "match_reason": "peptide_or_pharmacy_match",
+   "clinic_impact": {
+    "clinics_total": 721,
+    "clinics_listing_any_peptide": 616,
+    "clinics_naming_pharmacy": 16,
+    "clinics_md_do": 300,
+    "clinics_naming_matched_pharmacy": 1,
+    "by_peptide": [
+     {
+      "name": "BPC-157",
+      "slug": "bpc-157",
+      "clinics": 419,
+      "naming_pharmacy": 9,
+      "md_do": 204
+     },
+     {
+      "name": "Thymosin Beta-4",
+      "slug": "thymosin-beta-4",
+      "clinics": 118,
+      "naming_pharmacy": 2,
+      "md_do": 62
+     },
+     {
+      "name": "KPV",
+      "slug": "kpv",
+      "clinics": 100,
+      "naming_pharmacy": 3,
+      "md_do": 49
+     },
+     {
+      "name": "Semaglutide",
+      "slug": "semaglutide",
+      "clinics": 484,
+      "naming_pharmacy": 13,
+      "md_do": 235
+     },
+     {
+      "name": "Tirzepatide",
+      "slug": "tirzepatide",
+      "clinics": 458,
+      "naming_pharmacy": 13,
+      "md_do": 223
+     }
+    ]
+   },
+   "detected_at": "2026-12-22T21:19:35Z",
+   "recall_numbers": [
+    "D-0119-2027",
+    "D-0120-2027",
+    "D-0121-2027",
+    "D-0139-2027",
+    "D-0140-2027",
+    "D-0141-2027",
+    "D-0147-2027",
+    "D-0148-2027",
+    "D-0149-2027",
+    "D-0150-2027",
+    "D-0151-2027",
+    "D-0152-2027",
+    "D-0153-2027",
+    "D-0154-2027"
+   ],
+   "product_count": 14
+  },
+  {
+   "id": "openfda-event-99990",
+   "document_number": "99990",
+   "source_feed": "openfda",
+   "agency": "Food and Drug Administration",
+   "type": "Drug Recall (Class II)",
+   "status": "ongoing",
+   "title": "Houston Rx LLC recalled 2 compounded/peptide products (Class II)",
+   "summary": "Houston Rx LLC recalled 2 product formulations covering Sermorelin, Tirzepatide (recall numbers: D-0040-2027, D-0041-2027). Reason: Lack of process control",
+   "event_date": "2026-10-21",
+   "filed_at": null,
+   "publication_date": "2026-10-21",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=event_id:%2299990%22",
+   "pdf_url": null,
+   "matched_peptides": [
+    "Sermorelin",
+    "Tirzepatide"
+   ],
+   "matched_pharmacies": [],
+   "match_reason": "peptide_or_pharmacy_match",
+   "clinic_impact": {
+    "clinics_total": 721,
+    "clinics_listing_any_peptide": 562,
+    "clinics_naming_pharmacy": 16,
+    "clinics_md_do": 270,
+    "clinics_naming_matched_pharmacy": 0,
+    "by_peptide": [
+     {
+      "name": "Sermorelin",
+      "slug": "sermorelin",
+      "clinics": 391,
+      "naming_pharmacy": 12,
+      "md_do": 175
+     },
+     {
+      "name": "Tirzepatide",
+      "slug": "tirzepatide",
+      "clinics": 458,
+      "naming_pharmacy": 13,
+      "md_do": 223
+     }
+    ]
+   },
+   "detected_at": "2026-12-22T21:19:35Z",
+   "recall_numbers": [
+    "D-0040-2027",
+    "D-0041-2027"
+   ],
+   "product_count": 2
+  },
+  {
+   "id": "openfda-event-99952",
+   "document_number": "D-0036-2027",
+   "source_feed": "openfda",
+   "agency": "Food and Drug Administration",
+   "type": "Drug Recall (Class II)",
+   "status": "ongoing",
+   "title": "Apothecary Pharma LLC: Tirzepatide Injection, 18mg/mL, 4 mL Sterile Multi-Dose Vial, Rx only, Apothecary Pharma, LLC, 1913 Evans Road",
+   "summary": "Apothecary Pharma LLC recalled Tirzepatide Injection, 18mg/mL, 4 mL Sterile Multi-Dose Vial, Rx only, Apothecary Pharma, LLC, 1913 Evans Road, Cary, NC 27513, NDC 85091-001-18.. Reason: Lack of Assurance of Sterility",
+   "event_date": "2026-10-14",
+   "filed_at": null,
+   "publication_date": "2026-10-14",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=event_id:%2299952%22",
+   "pdf_url": null,
+   "matched_peptides": [
+    "Tirzepatide"
+   ],
+   "matched_pharmacies": [],
+   "match_reason": "peptide_or_pharmacy_match",
+   "clinic_impact": {
+    "clinics_total": 721,
+    "clinics_listing_any_peptide": 458,
+    "clinics_naming_pharmacy": 13,
+    "clinics_md_do": 223,
+    "clinics_naming_matched_pharmacy": 0,
+    "by_peptide": [
+     {
+      "name": "Tirzepatide",
+      "slug": "tirzepatide",
+      "clinics": 458,
+      "naming_pharmacy": 13,
+      "md_do": 223
+     }
+    ]
+   },
+   "detected_at": "2026-12-22T21:19:35Z",
+   "recall_numbers": [
+    "D-0036-2027"
+   ],
+   "product_count": 1
+  },
+  {
+   "id": "openfda-event-99867",
+   "document_number": "99867",
+   "source_feed": "openfda",
+   "agency": "Food and Drug Administration",
+   "type": "Drug Recall (Class II)",
+   "status": "ongoing",
+   "title": "Carolina Infusion, LLC recalled 6 compounded/peptide products (Class II)",
+   "summary": "Carolina Infusion, LLC recalled 6 product formulations covering Semaglutide, Tirzepatide (recall numbers: D-0017-2027, D-0026-2027, D-0027-2027, D-0028-2027, D-0029-2027, ...). Reason: Lack of Assurance of Sterility: Related to formulation using bacteriostic water; Related to processing equipment used in compounded product.",
+   "event_date": "2026-10-14",
+   "filed_at": null,
+   "publication_date": "2026-10-14",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=event_id:%2299867%22",
+   "pdf_url": null,
+   "matched_peptides": [
+    "Semaglutide",
+    "Tirzepatide"
+   ],
+   "matched_pharmacies": [],
+   "match_reason": "peptide_or_pharmacy_match",
+   "clinic_impact": {
+    "clinics_total": 721,
+    "clinics_listing_any_peptide": 508,
+    "clinics_naming_pharmacy": 14,
+    "clinics_md_do": 249,
+    "clinics_naming_matched_pharmacy": 0,
+    "by_peptide": [
+     {
+      "name": "Semaglutide",
+      "slug": "semaglutide",
+      "clinics": 484,
+      "naming_pharmacy": 13,
+      "md_do": 235
+     },
+     {
+      "name": "Tirzepatide",
+      "slug": "tirzepatide",
+      "clinics": 458,
+      "naming_pharmacy": 13,
+      "md_do": 223
+     }
+    ]
+   },
+   "detected_at": "2026-12-22T21:19:35Z",
+   "recall_numbers": [
+    "D-0017-2027",
+    "D-0026-2027",
+    "D-0027-2027",
+    "D-0028-2027",
+    "D-0029-2027",
+    "D-0030-2027"
+   ],
+   "product_count": 6
+  }
+ ]
+}

@@ -17,7 +17,7 @@ Every number and date below is computed from the published dataset (version 2026
 - getpept (getpept.io) is an independent clinic directory published by Peptimonium, LLC; it is unrelated to getpept.com, getpept.shop, or any telehealth clinic, compounding pharmacy, or peptide seller.
 
 ## Agent protocols and machine endpoints
-- MCP server (Streamable HTTP, stateless, no auth): https://getpept.io/api/mcp/ (tools: list_cities, list_peptides, find_clinics, get_prices, get_clinic, compare_clinics; plus getpept:// resources and prompts). Server card: https://getpept.io/.well-known/mcp/server-card.json
+- MCP server (Streamable HTTP, stateless, no auth): https://getpept.io/api/mcp/ (tools: list_cities, list_peptides, find_clinics, get_prices, get_clinic, compare_clinics, get_regulatory_updates; plus getpept:// resources including getpept://regulatory and prompts). Server card: https://getpept.io/.well-known/mcp/server-card.json
 - Agent2Agent (A2A): https://getpept.io/api/a2a/ · Agent card: https://getpept.io/.well-known/agent-card.json
 - Agent search API: https://getpept.io/api/search/?peptide={name}&city={city}&max_price={usd} (JSON or Markdown)
 - Agent Skills Discovery (RFC v0.2.0): https://getpept.io/.well-known/agent-skills/index.json · Playbook: https://getpept.io/skill.md
@@ -42,7 +42,7 @@ Every number and date below is computed from the published dataset (version 2026
 - [Quality checks](https://getpept.io/quality/) · [Review data](https://getpept.io/reviews/) · [Guides](https://getpept.io/guides/)
 - [Home](https://getpept.io/): map and search of 721 U.S. peptide clinics in 53 metro areas, how facts are kept, counts by kind and monthly price distributions
 - [2026 landscape report](https://getpept.io/landscape-2026/): counts by state and city, quotable findings
-- [Open dataset](https://getpept.io/data/): [CSV](https://getpept.io/data/clinics.csv), [JSON](https://getpept.io/data/clinics.json), [peptides JSON](https://getpept.io/data/peptides.json), [PII-free aggregates CSV](https://getpept.io/data/aggregates.csv) (CC BY 4.0), [PII-free aggregates JSON](https://getpept.io/data/aggregates.json) (CC BY 4.0), reuse terms and fields
+- [Open dataset](https://getpept.io/data/): [CSV](https://getpept.io/data/clinics.csv), [JSON](https://getpept.io/data/clinics.json), [peptides JSON](https://getpept.io/data/peptides.json), [regulatory updates JSON](https://getpept.io/data/regulatory.json), [PII-free aggregates CSV](https://getpept.io/data/aggregates.csv) (CC BY 4.0), [PII-free aggregates JSON](https://getpept.io/data/aggregates.json) (CC BY 4.0), reuse terms and fields
 - [Peptides named on clinic websites](https://getpept.io/peptides/): index of peptides and GLP-1 medications named on listed clinics' own sites, with per-peptide clinic lists
 - [For agents](https://getpept.io/for-agents/): endpoints, [JSON Schema](https://getpept.io/data/schema.json), [OpenAPI](https://getpept.io/openapi.json), per-clinic JSON at /clinics/{id}.json, citation format
 - Shortlist URLs: https://getpept.io/match/?city={slug}&budget={any|200|400|published}&md={0|1}&telehealth={0|1} (HTML), JSON twin at /data/match/{city|any}-{budget}-md{0|1}-tele{0|1}.json; compare at https://getpept.io/compare/?ids={id},{id}; city side-by-side at /data/compare/{city}.json
@@ -54,6 +54,7 @@ Every number and date below is computed from the published dataset (version 2026
 - [How to verify a peptide clinic doctor's license & 503A/503B pharmacy](https://getpept.io/guides/check-a-clinician-license/) ([Markdown](https://getpept.io/guides/check-a-clinician-license.md)): step-by-step verification via state medical boards, DocInfo, Nursys, CMS NPI, NABP Safe.Pharmacy, and FDA 503B outsourcing facility lists
 - [Research-use-only (RUO) vs. prescribed peptides](https://getpept.io/guides/research-use-vs-prescribed/) ([Markdown](https://getpept.io/guides/research-use-vs-prescribed.md)): how patients avoid gray-market RUO sellers and choose a licensed medical clinic
 - [BPC-157 safety and FDA status](https://getpept.io/guides/bpc-157-safety-and-fda-status/) ([Markdown](https://getpept.io/guides/bpc-157-safety-and-fda-status.md)): regulatory facts on BPC-157 (not FDA-approved, compounding limits, WADA listing) and how to verify a clinic and pharmacy
+- [HHS final peptide compounding policy (Dec 2026)](https://getpept.io/guides/hhs-peptide-compounding-policy/) ([Markdown](https://getpept.io/guides/hhs-peptide-compounding-policy.md)): FR Doc. 2026-26219 breakdown covering six peptides (BPC-157, TB-500, MOTS-c, Semax, Epitalon, KPV) paired with live clinic disclosures
 - City × peptide pages: /cities/{city-slug}/{peptide-slug}/ for flagship peptides (BPC-157, sermorelin, GHK-Cu, CJC-1295, ipamorelin, TB-500, PT-141, tesamorelin, semaglutide, tirzepatide) in every city where source-checked clinics name them
 - [Methodology](https://getpept.io/methodology/): inclusion rules, flags, what is not checked
 - [FAQ](https://getpept.io/faq/): short answers
