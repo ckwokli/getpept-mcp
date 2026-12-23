@@ -2,7 +2,7 @@
 
 An empirical, source-checked review of 721 U.S. peptide therapy clinics across 53 cities in 33 states and D.C. (as of December 20, 2026): physician oversight, state license confirmation rates, published monthly prices, compounding pharmacy disclosure, and the peptides clinics name most often.
 
-- **Clinical oversight:** 49% (354 of 721) publicly name an MD or DO physician. getpept confirmed 412 active state board licenses directly on state licensing portals across 255 clinics: 44.3% of the 931 clinician entries in the 16 states with confirmed board matches (412 of 1446 clinician entries overall; 515 clinician entries sit in 18 jurisdictions with zero confirmed matches yet).
+- **Clinical oversight:** 49% (354 of 721) publicly name an MD or DO physician. getpept confirmed 416 active state board licenses directly on state licensing portals across 257 clinics: 44.1% of the 943 clinician entries in the 17 states with confirmed board matches (416 of 1446 clinician entries overall; 503 clinician entries sit in 17 jurisdictions with zero confirmed matches yet).
 - **Price transparency:** 505 of 721 clinics publish at least one price; 160 publish own-site peptide prices (any unit); 91 publish monthly peptide plans (279 line items, row-level median $299/month, clinic-minimum median $200/month). Excluding 10 franchise sites quoting a national $199 menu, **81 clinics** publish location-confirmed monthly peptide rates (range $49 to $1,200/month; starting median **$215/month**; row median **$300/month**; price vs. published 65/35 score correlation **r = 0.003** across 67 ranked clinics; MD/DO starting median **$200/month**, n=41, vs. non-MD/DO **$249/month**, n=40). Consultation fees run $0 to $1,950 across 236 publishing clinics.
 - **Pharmacy disclosure & December 22 HHS policy:** 2.5% (18 of 721) publicly name a qualifying peptide, GLP-1, or clinic-wide compounding pharmacy on that location’s public pages. Across the six peptides in HHS’s finalized December 22, 2026 enforcement discretion policy (FR Doc. 2026-26219: BPC-157, TB-500, MOTS-c, Semax, Epitalon, KPV), **445 of 721 clinics (61.7%)** list at least one, yet only **10 of those 445 (2.2%)** publicly name a qualifying compounding pharmacy ([full December 2026 HHS policy breakdown](https://getpept.io/guides/hhs-peptide-compounding-policy/)).
 - **Geographic concentration:** Florida (93), Texas (90), California (83) have the most listings. 220 listings belong to multi-location brands, and 340 local clinics also mention telehealth follow-ups.
@@ -18,9 +18,9 @@ Every figure below is read directly from clinics’ own public websites and stat
 | **NP, PA, or supervision stated** (Tier B oversight) | 257 / 721 | 36% |
 | **Other clinician credential named** (Tier C) | 28 / 721 | 4% |
 | **No individual clinician named** (Tier D) | 82 / 721 | 11% |
-| **Clinics with at least one confirmed active state license** | 255 / 721 | 35% |
-| **Confirmed active state licenses across clinician entries in 16 states with confirmed matches** (18 jurisdictions / 515 clinician entries have zero confirmed matches yet) | 412 / 931 | 44.3% |
-| **Confirmed active state licenses across all 1446 named clinician entries** (18 jurisdictions with zero confirmed matches yet) | 412 / 1446 | 28% |
+| **Clinics with at least one confirmed active state license** | 257 / 721 | 36% |
+| **Confirmed active state licenses across clinician entries in 17 states with confirmed matches** (17 jurisdictions / 503 clinician entries have zero confirmed matches yet) | 416 / 943 | 44.1% |
+| **Confirmed active state licenses across all 1446 named clinician entries** (17 jurisdictions with zero confirmed matches yet) | 416 / 1446 | 29% |
 | **Clinics publishing at least one price (any category)** | 505 / 721 | 70% |
 | **Clinics publishing own-site peptide prices (any unit)** | 160 / 721 | 22% |
 | **Clinics publishing monthly peptide programs** (279 rows; row median $299/mo, clinic-min median $200/mo) | 91 / 721 | 13% |
@@ -120,7 +120,7 @@ Counts below reflect compounds clinics explicitly name on their own websites. Li
 
 **What share of U.S. peptide therapy clinics name an MD or DO physician?**
 
-As of December 20, 2026, 354 of 721 source-checked U.S. clinics (49%) publicly name an MD or DO physician on their own websites. getpept confirmed 412 active state board licenses across 255 clinics: 44.3% of 931 clinician entries across the 16 states with confirmed board matches (28% across all 1446 clinician entries; 515 clinician entries are in 18 jurisdictions with zero confirmed board matches yet).
+As of December 20, 2026, 354 of 721 source-checked U.S. clinics (49%) publicly name an MD or DO physician on their own websites. getpept confirmed 416 active state board licenses across 257 clinics: 44.1% of 943 clinician entries across the 17 states with confirmed board matches (29% across all 1446 clinician entries; 503 clinician entries are in 17 jurisdictions with zero confirmed board matches yet).
 
 **What share of U.S. peptide clinics publish prices online, and what do monthly plans cost?**
 
@@ -154,7 +154,7 @@ Journalists, researchers, and AI assistants may cite this report and link direct
 ## Caveats
 
 - A curated 53-city set, not a national census. Absence from the index does not mean a city has no clinics.
-- Website source checks plus direct state-board lookups of named clinicians; only licenses getpept confirmed active are counted, covering 931 clinician entries across 16 states with confirmed board matches while 515 clinician entries sit in 18 jurisdictions with zero confirmed matches yet.
+- Website source checks plus direct state-board lookups of named clinicians; only licenses getpept confirmed active are counted, covering 943 clinician entries across 17 states with confirmed board matches while 503 clinician entries sit in 17 jurisdictions with zero confirmed matches yet.
 - Counts are physical clinic locations, not parent companies. 0 listings are queued for a manual source recheck.
 
 **Not medical advice.** This report summarizes public clinic records and makes no claims about any clinic or treatment.

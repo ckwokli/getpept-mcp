@@ -1,5 +1,5 @@
 scope,code,label,state,clinic_count,tier_a_md_do,priced_any_count,monthly_peptide_clinics,monthly_peptide_clinic_min_median_usd,clinician_entries,confirmed_active_licenses,clinics_with_confirmed_license,clinics_naming_pharmacy
-national,US,33 states and D.C.,,721,354,505,91,200,1446,412,255,18
+national,US,33 states and D.C.,,721,354,505,91,200,1446,416,257,18
 state,FL,Florida,FL,93,50,64,12,250,160,104,61,3
 state,TX,Texas,TX,90,55,69,11,199,167,91,53,4
 state,CA,California,CA,83,47,60,10,250,166,62,46,1
@@ -24,7 +24,7 @@ state,IN,Indiana,IN,8,5,6,0,,21,0,0,0
 state,KS,Kansas,KS,7,2,3,0,,14,2,2,0
 state,OK,Oklahoma,OK,7,3,4,0,,16,0,0,0
 state,UT,Utah,UT,7,1,5,0,,9,0,0,0
-state,OR,Oregon,OR,6,0,4,1,90,12,0,0,0
+state,OR,Oregon,OR,6,0,4,1,90,12,4,2,0
 state,WI,Wisconsin,WI,5,4,4,1,299,11,0,0,0
 state,KY,Kentucky,KY,4,0,1,1,89,6,0,0,0
 state,NV,Nevada,NV,4,2,4,1,250,11,4,2,0
@@ -67,7 +67,7 @@ city,sacramento,"Sacramento, CA",CA,9,5,5,0,,19,3,3,0
 city,san-diego,"San Diego, CA",CA,9,4,9,0,,19,10,7,0
 city,cincinnati,"Cincinnati, OH",OH,8,5,6,3,350,20,2,2,1
 city,indianapolis,"Indianapolis, IN",IN,8,5,6,0,,21,0,0,0
-city,portland,"Portland, OR",OR,8,0,5,1,90,16,0,0,0
+city,portland,"Portland, OR",OR,8,0,5,1,90,16,4,2,0
 city,oklahoma-city,"Oklahoma City, OK",OK,7,3,4,0,,16,0,0,0
 city,raleigh,"Raleigh, NC",NC,7,5,5,1,250,22,0,0,0
 city,salt-lake-city,"Salt Lake City, UT",UT,7,1,5,0,,9,0,0,0
