@@ -20,13 +20,14 @@ Official public MCP server, Agent Skill (`SKILL.md`), Agent2Agent (A2A) interfac
 - [Who Can Prescribe Peptides by State](guides/who-can-prescribe-peptides-by-state.md) ([live](https://getpept.io/guides/who-can-prescribe-peptides-by-state/))
 - [Insurance, HSA/FSA & WADA Sports Rules](guides/peptide-therapy-insurance-hsa-and-sports.md) ([live](https://getpept.io/guides/peptide-therapy-insurance-hsa-and-sports/))
 - [Compounded Semaglutide & Tirzepatide Rules (Dec 2026)](guides/compounded-semaglutide-tirzepatide-2026-rules.md) ([live](https://getpept.io/guides/compounded-semaglutide-tirzepatide-2026-rules/))
+- [FDA-Approved vs. Compounded Peptides (2026)](guides/fda-approved-vs-compounded-peptides.md) ([live](https://getpept.io/guides/fda-approved-vs-compounded-peptides/))
 - [National Telehealth Peptide Index (25 Online Programs)](guides/telehealth-peptide-index.md) ([live](https://getpept.io/telehealth/))
 - [State-by-State Clinic License Checker](guides/check-a-clinic.md) ([live](https://getpept.io/check-a-clinic/))
 - [Compounding Pharmacies Named by Audited Clinics](guides/compounding-pharmacies.md) ([live](https://getpept.io/pharmacies/))
 
 - **Website:** [https://getpept.io](https://getpept.io/)
 - **2026 Data Report:** [2026 U.S. Peptide Clinic Pricing & Oversight Report](https://getpept.io/landscape-2026/)
-- **Published Prices:** [https://getpept.io/prices/](https://getpept.io/prices/) ([Sermorelin](https://getpept.io/prices/sermorelin/) · [BPC-157](https://getpept.io/prices/bpc-157/) · [Tirzepatide](https://getpept.io/prices/tirzepatide/) · [Semaglutide](https://getpept.io/prices/semaglutide/) · [Telehealth Index](https://getpept.io/telehealth/))
+- **Published Prices:** [https://getpept.io/prices/](https://getpept.io/prices/) ([Sermorelin](https://getpept.io/prices/sermorelin/) · [BPC-157](https://getpept.io/prices/bpc-157/) · [CJC-1295](https://getpept.io/prices/cjc-1295/) · [Ipamorelin](https://getpept.io/prices/ipamorelin/) · [GHK-Cu](https://getpept.io/prices/ghk-cu/) · [Tirzepatide](https://getpept.io/prices/tirzepatide/) · [Semaglutide](https://getpept.io/prices/semaglutide/) · [Telehealth Index](https://getpept.io/telehealth/))
 - **Agent & Developer Reference:** [https://getpept.io/for-agents/](https://getpept.io/for-agents/)
 - **Glama Connector:** [https://glama.ai/mcp/connectors/io.getpept/clinics](https://glama.ai/mcp/connectors/io.getpept/clinics)
 - **MCP Endpoint (Streamable HTTP, stateless, no auth):** `https://getpept.io/api/mcp/`

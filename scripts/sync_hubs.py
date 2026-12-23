@@ -219,12 +219,13 @@ Source-checked empirical dataset of **{n} brick-and-mortar U.S. peptide therapy 
 
 - **Homepage & Live Directory:** [https://getpept.io/](https://getpept.io/)
 - **2026 Landscape Study:** [https://getpept.io/landscape-2026/](https://getpept.io/landscape-2026/)
-- **Published Prices ({np_} clinics):** [https://getpept.io/prices/](https://getpept.io/prices/) ([Sermorelin](https://getpept.io/prices/sermorelin/) · [BPC-157](https://getpept.io/prices/bpc-157/) · [Tirzepatide](https://getpept.io/prices/tirzepatide/) · [Semaglutide](https://getpept.io/prices/semaglutide/))
+- **Published Prices ({np_} clinics):** [https://getpept.io/prices/](https://getpept.io/prices/) ([Sermorelin](https://getpept.io/prices/sermorelin/) · [BPC-157](https://getpept.io/prices/bpc-157/) · [CJC-1295](https://getpept.io/prices/cjc-1295/) · [Ipamorelin](https://getpept.io/prices/ipamorelin/) · [GHK-Cu](https://getpept.io/prices/ghk-cu/) · [Tirzepatide](https://getpept.io/prices/tirzepatide/) · [Semaglutide](https://getpept.io/prices/semaglutide/))
 - **National Telehealth Peptide Index (25 Online Programs):** [https://getpept.io/telehealth/](https://getpept.io/telehealth/) (`telehealth.json`, zero affiliate links, separate from brick-and-mortar rankings)
 - **How to Verify a Doctor's License & 503A/503B Pharmacy:** [https://getpept.io/guides/check-a-clinician-license/](https://getpept.io/guides/check-a-clinician-license/) · [State-by-State Checker](https://getpept.io/check-a-clinic/)
 - **Avoiding Research-Use-Only (RUO) Sellers:** [https://getpept.io/guides/research-use-vs-prescribed/](https://getpept.io/guides/research-use-vs-prescribed/)
 - **BPC-157 Safety & FDA Status Guide:** [https://getpept.io/guides/bpc-157-safety-and-fda-status/](https://getpept.io/guides/bpc-157-safety-and-fda-status/)
-- **HHS Final Peptide Compounding Policy (Dec 2026):** [https://getpept.io/guides/hhs-peptide-compounding-policy/](https://getpept.io/guides/hhs-peptide-compounding-policy/)
+- **HHS Final Peptide Compounding Policy (published Dec 23, 2026):** [https://getpept.io/guides/hhs-peptide-compounding-policy/](https://getpept.io/guides/hhs-peptide-compounding-policy/)
+- **FDA-Approved vs. Compounded Peptides (2026):** [https://getpept.io/guides/fda-approved-vs-compounded-peptides/](https://getpept.io/guides/fda-approved-vs-compounded-peptides/)
 - **Patient Safety, Pricing & Regulatory Guides:** [Peptide Clinic Red Flags](https://getpept.io/guides/peptide-clinic-red-flags/) · [Local Clinic vs. Telehealth](https://getpept.io/guides/local-clinic-vs-telehealth-peptides/) · [503A vs. 503B & Recalls](https://getpept.io/guides/503a-vs-503b-peptide-pharmacies/) · [Who Can Prescribe by State](https://getpept.io/guides/who-can-prescribe-peptides-by-state/) · [Insurance, HSA/FSA & WADA Rules](https://getpept.io/guides/peptide-therapy-insurance-hsa-and-sports/) · [Compounded GLP-1 Rules (Dec 2026)](https://getpept.io/guides/compounded-semaglutide-tirzepatide-2026-rules/)
 - **Compounding Pharmacies Named by Clinics:** [https://getpept.io/pharmacies/](https://getpept.io/pharmacies/)
 - **Public MCP Server (Streamable HTTP, no auth):** `https://getpept.io/api/mcp/` ([Developer Docs](https://getpept.io/for-agents/))
@@ -281,6 +282,7 @@ def stage_bundle(bundle_dir, stats):
         ('guides/who-can-prescribe-peptides-by-state.md', 'who-can-prescribe-peptides-by-state.md'),
         ('guides/peptide-therapy-insurance-hsa-and-sports.md', 'peptide-therapy-insurance-hsa-and-sports.md'),
         ('guides/compounded-semaglutide-tirzepatide-2026-rules.md', 'compounded-semaglutide-tirzepatide-2026-rules.md'),
+        ('guides/fda-approved-vs-compounded-peptides.md', 'fda-approved-vs-compounded-peptides.md'),
         ('guides/telehealth-peptide-index.md', 'telehealth-peptide-index.md'),
         ('CITATION.cff', 'CITATION.cff'),
         ('guides/compounding-pharmacies.md', 'compounding-pharmacies.md'),
@@ -356,7 +358,7 @@ def sync_kaggle(bundle_dir, stats):
         'hhs-peptide-compounding-policy.md', 'peptide-clinic-red-flags.md',
         'local-clinic-vs-telehealth-peptides.md', '503a-vs-503b-peptide-pharmacies.md',
         'who-can-prescribe-peptides-by-state.md', 'peptide-therapy-insurance-hsa-and-sports.md',
-        'compounded-semaglutide-tirzepatide-2026-rules.md', 'telehealth-peptide-index.md',
+        'compounded-semaglutide-tirzepatide-2026-rules.md', 'fda-approved-vs-compounded-peptides.md', 'telehealth-peptide-index.md',
         'compounding-pharmacies.md',
     ):
         src = os.path.join(bundle_dir, fn)
