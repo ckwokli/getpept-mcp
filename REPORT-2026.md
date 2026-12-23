@@ -10,7 +10,7 @@ An empirical, source-checked review of 721 U.S. peptide therapy clinics across 5
 
 ## 1. Clinical oversight, state licenses, and pharmacy transparency
 
-Every figure below is read directly from clinics’ own public websites and state licensing boards, with zero self-reported survey data and zero paid placement. See our [license & 503A/503B verification guide](https://getpept.io/guides/check-a-clinician-license/) and [methodology](https://getpept.io/methodology/).
+Every figure below is read directly from clinics’ own public websites and state licensing boards, with zero self-reported survey data and zero paid placement. See our [license & 503A/503B verification guide](https://getpept.io/guides/check-a-clinician-license/), [who can prescribe peptides by state](https://getpept.io/guides/who-can-prescribe-peptides-by-state/), [503A vs. 503B & recall guide](https://getpept.io/guides/503a-vs-503b-peptide-pharmacies/), [clinic red flags](https://getpept.io/guides/peptide-clinic-red-flags/), and [methodology](https://getpept.io/methodology/).
 
 | Metric (publicly verified across U.S. clinics) | Count | Share |
 | --- | --- | --- |

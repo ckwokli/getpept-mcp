@@ -2,7 +2,7 @@
 
 > The neutral, source-checked guide to U.S. peptide clinics: 721 clinic locations in 53 U.S. cities; 634 are ranked by one published formula built from public reviews, named clinical oversight and transparency. Payment is never an input. getpept gives no medical advice, sells no peptides and does not endorse clinics.
 
-Every number and date below is computed from the published dataset (version 2026.12.21) when the site is built. The latest dated change was on December 22, 2026.
+Every number and date below is computed from the published dataset (version 2026.12.21) when the site is built. The latest dated change was on December 23, 2026.
 
 ## Key facts
 - Coverage: 721 clinic locations across 53 U.S. cities in 33 states and D.C. (Alabama, Arizona, California, Colorado, Connecticut, Delaware, District of Columbia, Florida, Georgia, Illinois, Indiana, Kansas, Kentucky, Maryland, Massachusetts, Michigan, Minnesota, Missouri, Nevada, New Jersey, New York, North Carolina, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, Tennessee, Texas, Utah, Virginia, Washington and Wisconsin). A curated starting set, not a census.
@@ -56,6 +56,12 @@ Every number and date below is computed from the published dataset (version 2026
 - [Research-use-only (RUO) vs. prescribed peptides](https://getpept.io/guides/research-use-vs-prescribed/) ([Markdown](https://getpept.io/guides/research-use-vs-prescribed.md)): how patients avoid gray-market RUO sellers and choose a licensed medical clinic
 - [BPC-157 safety and FDA status](https://getpept.io/guides/bpc-157-safety-and-fda-status/) ([Markdown](https://getpept.io/guides/bpc-157-safety-and-fda-status.md)): regulatory facts on BPC-157 (not FDA-approved, compounding limits, WADA listing) and how to verify a clinic and pharmacy
 - [HHS final peptide compounding policy (Dec 2026)](https://getpept.io/guides/hhs-peptide-compounding-policy/) ([Markdown](https://getpept.io/guides/hhs-peptide-compounding-policy.md)): FR Doc. 2026-26219 breakdown covering six peptides (BPC-157, TB-500, MOTS-c, Semax, Epitalon, KPV) paired with live clinic disclosures
+- [Peptide clinic red flags](https://getpept.io/guides/peptide-clinic-red-flags/) ([Markdown](https://getpept.io/guides/peptide-clinic-red-flags.md)): pharmacy silence, unlabeled vials, no-consult shipping, and spotting pay-to-play clinic lists
+- [Local peptide clinic vs. online telehealth (2026)](https://getpept.io/guides/local-clinic-vs-telehealth-peptides/) ([Markdown](https://getpept.io/guides/local-clinic-vs-telehealth-peptides.md)): why local clinics quote $300 to $450/mo vs. online ads, hidden fee checklist, and side-by-side primary data
+- [503A vs. 503B peptide pharmacies](https://getpept.io/guides/503a-vs-503b-peptide-pharmacies/) ([Markdown](https://getpept.io/guides/503a-vs-503b-peptide-pharmacies.md)): reading vial labels, FDA inspection observations, warning letters, and Class I/II/III recalls
+- [Who can prescribe peptides by state](https://getpept.io/guides/who-can-prescribe-peptides-by-state/) ([Markdown](https://getpept.io/guides/who-can-prescribe-peptides-by-state.md)): MD/DO/NP/PA/ND/DC scope, why NPI numbers do not prove active licensure, and FL/TX/CA/NY/OH/IL state boards
+- [Insurance, HSA/FSA, and WADA sports rules](https://getpept.io/guides/peptide-therapy-insurance-hsa-and-sports/) ([Markdown](https://getpept.io/guides/peptide-therapy-insurance-hsa-and-sports.md)): cash-pay norms, HSA/FSA substantiation, and WADA/USADA anti-doping categories
+- [Compounded semaglutide and tirzepatide rules (Dec 2026)](https://getpept.io/guides/compounded-semaglutide-tirzepatide-2026-rules/) ([Markdown](https://getpept.io/guides/compounded-semaglutide-tirzepatide-2026-rules.md)): ITC complaint FR Doc. 2026-26363, FDA PCAC meeting FR Doc. 2026-26316, HHS policy boundary, and live GLP-1 pricing
 - City × peptide pages: /cities/{city-slug}/{peptide-slug}/ for flagship peptides (BPC-157, sermorelin, GHK-Cu, CJC-1295, ipamorelin, TB-500, PT-141, tesamorelin, semaglutide, tirzepatide) in every city where source-checked clinics name them
 - [Methodology](https://getpept.io/methodology/): inclusion rules, flags, what is not checked
 - [FAQ](https://getpept.io/faq/): short answers

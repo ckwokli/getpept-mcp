@@ -1,10 +1,74 @@
 {
  "schema_version": "1.0.0",
- "updated_at": "2026-12-22T22:38:50Z",
- "last_poll_at": "2026-12-22T21:48:43Z",
+ "updated_at": "2026-12-23T13:48:26Z",
+ "last_poll_at": "2026-12-23T13:48:26Z",
  "source": "https://getpept.io/data/regulatory.json",
- "count": 6,
+ "count": 8,
  "items": [
+  {
+   "id": "fr-2026-26363",
+   "document_number": "2026-26363",
+   "source_feed": "fr-pi",
+   "agency": "International Trade Commission",
+   "type": "Notice",
+   "status": "public_inspection",
+   "title": "Complaint: Certain Semaglutide Compounds and Products Containing Same",
+   "summary": "Complaint: Certain Semaglutide Compounds and Products Containing Same",
+   "event_date": "2026-12-23",
+   "filed_at": "2026-12-23T08:45:00.000-05:00",
+   "publication_date": "2026-12-28",
+   "url": "https://www.federalregister.gov/public-inspection/2026-26363/complaint-certain-semaglutide-compounds-and-products-containing-same",
+   "pdf_url": "https://public-inspection.federalregister.gov/2026-26363.pdf",
+   "matched_peptides": [
+    "Semaglutide"
+   ],
+   "matched_pharmacies": [],
+   "match_reason": "peptide_or_pharmacy_match",
+   "clinic_impact": {
+    "clinics_total": 721,
+    "clinics_listing_any_peptide": 484,
+    "clinics_naming_pharmacy": 13,
+    "clinics_md_do": 235,
+    "clinics_naming_matched_pharmacy": 0,
+    "by_peptide": [
+     {
+      "name": "Semaglutide",
+      "slug": "semaglutide",
+      "clinics": 484,
+      "naming_pharmacy": 13,
+      "md_do": 235
+     }
+    ]
+   },
+   "detected_at": "2026-12-23T13:48:26Z"
+  },
+  {
+   "id": "fr-2026-26316",
+   "document_number": "2026-26316",
+   "source_feed": "fr-pi",
+   "agency": "Food and Drug Administration",
+   "type": "Notice",
+   "status": "public_inspection",
+   "title": "Hearings, Meetings, Proceedings, etc.: Pharmacy Compounding Advisory Committee",
+   "summary": "Hearings, Meetings, Proceedings, etc.: Pharmacy Compounding Advisory Committee",
+   "event_date": "2026-12-23",
+   "filed_at": "2026-12-23T08:45:00.000-05:00",
+   "publication_date": "2026-12-28",
+   "url": "https://www.federalregister.gov/public-inspection/2026-26316/hearings-meetings-proceedings-etc-pharmacy-compounding-advisory-committee",
+   "pdf_url": "https://public-inspection.federalregister.gov/2026-26316.pdf",
+   "matched_peptides": [],
+   "matched_pharmacies": [],
+   "match_reason": "compounding_or_peptide_policy",
+   "clinic_impact": {
+    "clinics_total": 721,
+    "clinics_listing_any_peptide": 0,
+    "clinics_naming_pharmacy": 0,
+    "clinics_md_do": 0,
+    "clinics_naming_matched_pharmacy": 0,
+    "by_peptide": []
+   },
+   "detected_at": "2026-12-23T13:48:26Z"
+  },
   {
    "id": "fr-2026-26219",
    "document_number": "2026-26219",
