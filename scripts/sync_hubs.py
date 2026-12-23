@@ -219,10 +219,13 @@ Source-checked empirical dataset of **{n} brick-and-mortar U.S. peptide therapy 
 
 - **Homepage & Live Directory:** [https://getpept.io/](https://getpept.io/)
 - **2026 Landscape Study:** [https://getpept.io/landscape-2026/](https://getpept.io/landscape-2026/)
-- **Published Prices ({np_} clinics):** [https://getpept.io/prices/](https://getpept.io/prices/)
+- **Published Prices ({np_} clinics):** [https://getpept.io/prices/](https://getpept.io/prices/) ([Sermorelin](https://getpept.io/prices/sermorelin/) · [BPC-157](https://getpept.io/prices/bpc-157/) · [Tirzepatide](https://getpept.io/prices/tirzepatide/) · [Semaglutide](https://getpept.io/prices/semaglutide/))
+- **National Telehealth Peptide Index (25 Online Programs):** [https://getpept.io/telehealth/](https://getpept.io/telehealth/) (`telehealth.json`, zero affiliate links, separate from brick-and-mortar rankings)
 - **How to Verify a Doctor's License & 503A/503B Pharmacy:** [https://getpept.io/guides/check-a-clinician-license/](https://getpept.io/guides/check-a-clinician-license/) · [State-by-State Checker](https://getpept.io/check-a-clinic/)
 - **Avoiding Research-Use-Only (RUO) Sellers:** [https://getpept.io/guides/research-use-vs-prescribed/](https://getpept.io/guides/research-use-vs-prescribed/)
 - **BPC-157 Safety & FDA Status Guide:** [https://getpept.io/guides/bpc-157-safety-and-fda-status/](https://getpept.io/guides/bpc-157-safety-and-fda-status/)
+- **HHS Final Peptide Compounding Policy (Dec 2026):** [https://getpept.io/guides/hhs-peptide-compounding-policy/](https://getpept.io/guides/hhs-peptide-compounding-policy/)
+- **Patient Safety, Pricing & Regulatory Guides:** [Peptide Clinic Red Flags](https://getpept.io/guides/peptide-clinic-red-flags/) · [Local Clinic vs. Telehealth](https://getpept.io/guides/local-clinic-vs-telehealth-peptides/) · [503A vs. 503B & Recalls](https://getpept.io/guides/503a-vs-503b-peptide-pharmacies/) · [Who Can Prescribe by State](https://getpept.io/guides/who-can-prescribe-peptides-by-state/) · [Insurance, HSA/FSA & WADA Rules](https://getpept.io/guides/peptide-therapy-insurance-hsa-and-sports/) · [Compounded GLP-1 Rules (Dec 2026)](https://getpept.io/guides/compounded-semaglutide-tirzepatide-2026-rules/)
 - **Compounding Pharmacies Named by Clinics:** [https://getpept.io/pharmacies/](https://getpept.io/pharmacies/)
 - **Public MCP Server (Streamable HTTP, no auth):** `https://getpept.io/api/mcp/` ([Developer Docs](https://getpept.io/for-agents/))
 - **Live REST Search API (no auth, CORS `*`):** `https://getpept.io/api/search/?city=chicago&peptide=bpc-157` ([OpenAPI 3.1](https://getpept.io/openapi.json))
@@ -240,9 +243,10 @@ Source-checked empirical dataset of **{n} brick-and-mortar U.S. peptide therapy 
 - `clinics.json`: Full clinic dossiers with source URLs and check dates for every fact.
 - `peptides.json`: Canonical peptides and GLP-1s named across listed clinics, grouped by city.
 - `regulatory.json`: Dated Federal Register Public Inspection, HHS, FDA RSS, openFDA recall, and 503A page diff records cross-joined against listed clinics.
+- `telehealth.json`: Separate 25-provider national telehealth pricing index (sermorelin, semaglutide, tirzepatide) with zero affiliate links.
 - `schema.json` & `openapi.json`: JSON Schema (draft 2020-12) and OpenAPI 3.1 specification.
 - `REPORT-2026.md`: Full 2026 U.S. Peptide Clinic Pricing & Oversight Report.
-- `verify-clinician-license-and-503a-503b-pharmacy.md`, `research-use-only-vs-prescribed-peptides.md`, `bpc-157-safety-and-fda-status.md`, `hhs-peptide-compounding-policy.md`, `check-a-clinic.md`, `compounding-pharmacies.md`: Canonical summary stubs linking to the live guides on getpept.io.
+- Canonical guide summary stubs linking directly to live guides on getpept.io (red flags, local vs. telehealth, 503A vs. 503B & recalls, state prescribing scope, insurance/HSA/WADA rules, Dec. 2026 compounded GLP-1 rules, HHS six-peptide policy, BPC-157 FDA status, license verification, RUO vs. prescribed, clinic checker, compounding pharmacies, and telehealth index).
 
 ## Editorial & Citation Policy
 
@@ -261,6 +265,7 @@ def stage_bundle(bundle_dir, stats):
         ('data/aggregates.json', 'aggregates.json'),
         ('data/peptides.json', 'peptides.json'),
         ('data/regulatory.json', 'regulatory.json'),
+        ('data/telehealth.json', 'telehealth.json'),
         ('data/schema.json', 'schema.json'),
         ('openapi.json', 'openapi.json'),
         ('llms.txt', 'llms.txt'),
@@ -270,6 +275,13 @@ def stage_bundle(bundle_dir, stats):
         ('guides/research-use-only-vs-prescribed-peptides.md', 'research-use-only-vs-prescribed-peptides.md'),
         ('guides/bpc-157-safety-and-fda-status.md', 'bpc-157-safety-and-fda-status.md'),
         ('guides/hhs-peptide-compounding-policy.md', 'hhs-peptide-compounding-policy.md'),
+        ('guides/peptide-clinic-red-flags.md', 'peptide-clinic-red-flags.md'),
+        ('guides/local-clinic-vs-telehealth-peptides.md', 'local-clinic-vs-telehealth-peptides.md'),
+        ('guides/503a-vs-503b-peptide-pharmacies.md', '503a-vs-503b-peptide-pharmacies.md'),
+        ('guides/who-can-prescribe-peptides-by-state.md', 'who-can-prescribe-peptides-by-state.md'),
+        ('guides/peptide-therapy-insurance-hsa-and-sports.md', 'peptide-therapy-insurance-hsa-and-sports.md'),
+        ('guides/compounded-semaglutide-tirzepatide-2026-rules.md', 'compounded-semaglutide-tirzepatide-2026-rules.md'),
+        ('guides/telehealth-peptide-index.md', 'telehealth-peptide-index.md'),
         ('CITATION.cff', 'CITATION.cff'),
         ('guides/compounding-pharmacies.md', 'compounding-pharmacies.md'),
     ]:
@@ -338,9 +350,14 @@ def sync_kaggle(bundle_dir, stats):
     kdir = os.path.join(bundle_dir, '_kaggle')
     os.makedirs(kdir, exist_ok=True)
     for fn in (
-        'aggregates.csv', 'aggregates.json', 'clinics.csv', 'clinics.json', 'peptides.json', 'schema.json', 'openapi.json', 'REPORT-2026.md',
+        'aggregates.csv', 'aggregates.json', 'clinics.csv', 'clinics.json', 'peptides.json', 'regulatory.json', 'telehealth.json', 'schema.json', 'openapi.json', 'REPORT-2026.md',
         'check-a-clinic.md', 'verify-clinician-license-and-503a-503b-pharmacy.md',
-        'research-use-only-vs-prescribed-peptides.md', 'bpc-157-safety-and-fda-status.md', 'compounding-pharmacies.md',
+        'research-use-only-vs-prescribed-peptides.md', 'bpc-157-safety-and-fda-status.md',
+        'hhs-peptide-compounding-policy.md', 'peptide-clinic-red-flags.md',
+        'local-clinic-vs-telehealth-peptides.md', '503a-vs-503b-peptide-pharmacies.md',
+        'who-can-prescribe-peptides-by-state.md', 'peptide-therapy-insurance-hsa-and-sports.md',
+        'compounded-semaglutide-tirzepatide-2026-rules.md', 'telehealth-peptide-index.md',
+        'compounding-pharmacies.md',
     ):
         src = os.path.join(bundle_dir, fn)
         if os.path.exists(src):
