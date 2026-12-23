@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "updated_at": "2026-12-23T13:48:26Z",
- "last_poll_at": "2026-12-23T13:48:26Z",
+ "updated_at": "2026-12-23T16:07:26Z",
+ "last_poll_at": "2026-12-23T16:07:26Z",
  "source": "https://getpept.io/data/regulatory.json",
  "count": 8,
  "items": [
@@ -72,19 +72,17 @@
   {
    "id": "fr-2026-26219",
    "document_number": "2026-26219",
-   "source_feed": "fr-pi",
-   "agency": "Office of the Secretary, Department of Health and Human Services",
+   "source_feed": "fr-docs",
+   "agency": "Health and Human Services Department",
    "type": "Notice",
-   "status": "public_inspection",
+   "status": "published",
    "title": "HHS Enforcement Discretion Policy Regarding 503A Compounding by Pharmacies Using Certain Peptide Bulk Drug Substances; Availability",
-   "summary": "Final HHS enforcement discretion policy signed by Secretary Robert F. Kennedy, Jr. covering state-licensed 503A pharmacy compounding of six unapproved peptide bulk drug substances (BPC-157, TB-500, MOTS-c, Semax, Epitalon, and KPV) while FDA evaluates rulemaking. It is not FDA drug approval and does not override state boards; HHS states it may revisit the policy if a safety signal or product quality issue arises.",
-   "event_date": "2026-12-22",
+   "summary": "The Department of Health and Human Services (HHS or we) is announcing the availability of a final enforcement discretion policy entitled \"HHS Enforcement Discretion Policy Regarding 503A Compounding by Pharmacies Using Certain Peptide Bulk Drug Substances.\"",
+   "event_date": "2026-12-23",
    "filed_at": "2026-12-22T13:45:23Z",
    "publication_date": "2026-12-23",
-   "url": "https://www.federalregister.gov/d/2026-26219",
-   "pdf_url": "https://public-inspection.federalregister.gov/2026-26219.pdf",
-   "policy_pdf_url": "https://www.hhs.gov/sites/default/files/hhs-enforcement-discretion-policy-regarding-503a-compounding-pharmacies-peptide-drug-substances.pdf",
-   "guide_url": "https://getpept.io/guides/hhs-peptide-compounding-policy/",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26219/hhs-enforcement-discretion-policy-regarding-503a-compounding-by-pharmacies-using-certain-peptide",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26219.pdf",
    "matched_peptides": [
     "BPC-157",
     "TB-500",
@@ -146,7 +144,9 @@
      }
     ]
    },
-   "detected_at": "2026-12-22T20:52:00Z"
+   "detected_at": "2026-12-22T20:52:00Z",
+   "policy_pdf_url": "https://www.hhs.gov/sites/default/files/hhs-enforcement-discretion-policy-regarding-503a-compounding-pharmacies-peptide-drug-substances.pdf",
+   "guide_url": "https://getpept.io/guides/hhs-peptide-compounding-policy/"
   },
   {
    "id": "fr-2026-25929",
