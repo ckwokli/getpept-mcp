@@ -17,8 +17,8 @@
   "tier_c_other_doc": 28,
   "tier_d_none_named": 82,
   "clinician_entries": 1454,
-  "confirmed_active_licenses": 416,
-  "clinics_with_confirmed_license": 257,
+  "confirmed_active_licenses": 411,
+  "clinics_with_confirmed_license": 254,
   "states_with_confirmed_matches_count": 17,
   "states_with_confirmed_matches": [
    "AL",
@@ -42,7 +42,7 @@
   "jurisdictions_without_confirmed_matches_count": 17,
   "clinician_entries_in_states_with_confirmed_matches": 946,
   "clinician_entries_in_jurisdictions_without_confirmed_matches": 508,
-  "confirmed_license_rate_in_matched_states_pct": 44.0,
+  "confirmed_license_rate_in_matched_states_pct": 43.4,
   "checked_license_state_count": 17,
   "checked_license_states": [
    "AL",
@@ -66,7 +66,7 @@
   "unchecked_license_state_count": 17,
   "clinician_entries_in_checked_states": 946,
   "clinician_entries_in_unchecked_states": 508,
-  "confirmed_license_rate_checked_states_pct": 44.0,
+  "confirmed_license_rate_checked_states_pct": 43.4,
   "clinics_naming_pharmacy": 18,
   "clinics_any_price": 505,
   "clinics_peptide_price_any_unit": 160,
@@ -207,7 +207,7 @@
    "monthly_peptide_max_usd": 800.0,
    "monthly_peptide_clinic_min_median_usd": 250,
    "clinician_entries": 162,
-   "confirmed_licenses": 104,
+   "confirmed_licenses": 105,
    "clinics_with_confirmed_license": 61,
    "named_pharmacy_clinics": 3
   },
@@ -417,8 +417,8 @@
    "monthly_peptide_max_usd": 220,
    "monthly_peptide_clinic_min_median_usd": 154,
    "clinician_entries": 35,
-   "confirmed_licenses": 15,
-   "clinics_with_confirmed_license": 10,
+   "confirmed_licenses": 9,
+   "clinics_with_confirmed_license": 7,
    "named_pharmacy_clinics": 0
   },
   {
@@ -864,7 +864,7 @@
    "monthly_peptide_max_usd": 275.0,
    "monthly_peptide_clinic_min_median_usd": 207,
    "clinician_entries": 39,
-   "confirmed_licenses": 27,
+   "confirmed_licenses": 28,
    "clinics_with_confirmed_license": 15,
    "named_pharmacy_clinics": 1
   },
@@ -992,8 +992,8 @@
    "monthly_peptide_max_usd": 220,
    "monthly_peptide_clinic_min_median_usd": 154,
    "clinician_entries": 32,
-   "confirmed_licenses": 13,
-   "clinics_with_confirmed_license": 9,
+   "confirmed_licenses": 7,
+   "clinics_with_confirmed_license": 6,
    "named_pharmacy_clinics": 0
   },
   {

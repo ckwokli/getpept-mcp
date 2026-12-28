@@ -1,6 +1,6 @@
 scope,code,label,state,clinic_count,tier_a_md_do,priced_any_count,monthly_peptide_clinics,monthly_peptide_clinic_min_median_usd,clinician_entries,confirmed_active_licenses,clinics_with_confirmed_license,clinics_naming_pharmacy
-national,US,33 states and D.C.,,721,355,505,91,200,1454,416,257,18
-state,FL,Florida,FL,93,50,64,12,250,162,104,61,3
+national,US,33 states and D.C.,,721,355,505,91,200,1454,411,254,18
+state,FL,Florida,FL,93,50,64,12,250,162,105,61,3
 state,TX,Texas,TX,90,55,69,11,199,167,91,53,4
 state,CA,California,CA,83,47,60,10,250,167,62,46,1
 state,AZ,Arizona,AZ,46,10,32,4,225,74,0,0,1
@@ -14,7 +14,7 @@ state,VA,Virginia,VA,22,10,16,5,249,46,0,0,0
 state,PA,Pennsylvania,PA,21,13,15,2,187,32,0,0,1
 state,OH,Ohio,OH,20,16,14,3,350,47,15,11,3
 state,MD,Maryland,MD,19,6,15,3,100,51,12,7,3
-state,MI,Michigan,MI,19,10,12,2,154,35,15,10,0
+state,MI,Michigan,MI,19,10,12,2,154,35,9,7,0
 state,MO,Missouri,MO,18,8,14,2,200,50,0,0,0
 state,MN,Minnesota,MN,15,6,13,3,199,43,0,0,0
 state,MA,Massachusetts,MA,12,5,11,2,238,25,2,1,0
@@ -43,7 +43,7 @@ city,tampa,"Tampa, FL",FL,27,14,18,5,200,51,32,20,2
 city,miami,"Miami, FL",FL,26,14,18,4,275,36,22,15,0
 city,atlanta,"Atlanta, GA",GA,24,16,16,3,199,52,0,0,1
 city,los-angeles,"Los Angeles, CA",CA,24,17,15,4,250,45,18,14,1
-city,orlando,"Orlando, FL",FL,22,11,15,2,207,39,27,15,1
+city,orlando,"Orlando, FL",FL,22,11,15,2,207,39,28,15,1
 city,san-antonio,"San Antonio, TX",TX,22,10,17,4,260,28,18,10,1
 city,austin,"Austin, TX",TX,21,11,13,1,199,52,31,13,1
 city,charlotte,"Charlotte, NC",NC,21,5,19,6,250,32,0,0,0
@@ -51,7 +51,7 @@ city,denver,"Denver, CO",CO,21,10,16,3,174,50,27,14,0
 city,philadelphia,"Philadelphia, PA",PA,21,11,13,2,187,28,0,0,1
 city,houston,"Houston, TX",TX,20,13,19,2,224,31,14,12,2
 city,washington,"Washington, DC",DC,20,9,16,3,249,47,2,2,1
-city,detroit,"Detroit, MI",MI,17,10,11,2,154,32,13,9,0
+city,detroit,"Detroit, MI",MI,17,10,11,2,154,32,7,6,0
 city,riverside,"Riverside, CA",CA,17,7,12,1,199,24,12,9,0
 city,minneapolis,"Minneapolis, MN",MN,15,6,13,3,199,43,0,0,0
 city,st-louis,"St. Louis, MO",MO,14,6,11,2,200,34,0,0,0
