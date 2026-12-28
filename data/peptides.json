@@ -2,7 +2,7 @@
  "name": "getpept: Peptides named on U.S. clinic websites",
  "version": "2026.12.21",
  "generated_at": "2026-12-21T06:26:11-06:00",
- "checked_date": "2026-12-22",
+ "checked_date": "2026-12-28",
  "note": "getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See https://getpept.io/guides/research-use-vs-prescribed/.",
  "groups": {
   "peptide": "Peptides",
@@ -10,7 +10,7 @@
   "other": "Other compounds clinics name"
  },
  "clinic_count_total": 721,
- "clinic_count_with_peptides": 644,
+ "clinic_count_with_peptides": 645,
  "peptides": [
   {
    "name": "BPC-157",
@@ -22,7 +22,7 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 419,
+   "clinic_count": 425,
    "city_count": 52,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
@@ -116,6 +116,7 @@
      "proper-balance-chicago-il",
      "renew-vitality-chicago-chicago-il",
      "vitality-eternal-oak-brook-il",
+     "chicago-stem-cells-and-exosomes-chicago-il",
      "forever-wellness-arlington-heights-il",
      "regenerative-lower-extremity-institute-chicago-il",
      "soma-renew-medical-naperville-il",
@@ -162,6 +163,7 @@
      "invigorate-advanced-aesthetics-centennial-co",
      "eden-health-clubs-greenwood-village-co",
      "juventas-wellness-denver-co",
+     "redbud-medical-spa-denver-co",
      "original-glam-denver-co",
      "axon-integrative-health-denver-co",
      "restorative-health-of-colorado-golden-co",
@@ -286,6 +288,7 @@
      "drn-health-wellness-st-louis-park-mn",
      "infinite-youth-medical-spa-minnetonka-mn",
      "relive-health-minnetonka-mn",
+     "clubhouse-wellness-mendota-heights-mn",
      "renew-vitality-woodbury-woodbury-mn"
     ],
     "nashville": [
@@ -434,6 +437,7 @@
      "regenerate-richmond-richmond-va"
     ],
     "riverside": [
+     "caravel-health-dpc-redlands-ca",
      "derma-aesthetica-med-corona-ca",
      "vivalife-healing-centers-rancho-cucamonga-ca",
      "gardenia-aesthetics-wellness-rancho-cucamonga-ca",
@@ -465,6 +469,7 @@
      "theia-aesthetics-longevity-san-antonio-tx",
      "frontline-alternative-medicine-san-antonio-tx",
      "texas-low-t-san-antonio-tx",
+     "crown-health-wellness-san-antonio-tx",
      "new-life-cosmetic-surgery-medspa-boerne-tx"
     ],
     "san-diego": [
@@ -539,6 +544,7 @@
     ],
     "washington": [
      "dermestetics-vienna-va",
+     "bloom-aesthetics-wellness-frederick-md",
      "alternative-wellness-clinic-sterling-va",
      "osteopathic-center-for-healing-rockville-md",
      "tavicare-functional-medicine-clinic-chevy-chase-md",
@@ -558,7 +564,7 @@
    "aliases": [
     "Semorelin"
    ],
-   "clinic_count": 391,
+   "clinic_count": 392,
    "city_count": 52,
    "page_url": "https://getpept.io/peptides/sermorelin/",
    "clinics_by_city": {
@@ -691,6 +697,7 @@
      "invigorate-advanced-aesthetics-centennial-co",
      "eden-health-clubs-greenwood-village-co",
      "nurture-wellness-aesthetics-denver-co",
+     "redbud-medical-spa-denver-co",
      "original-glam-denver-co",
      "restorative-health-of-colorado-golden-co",
      "optimized-wellness-centennial-co",
@@ -998,7 +1005,6 @@
      "xcellr8-health-scottsdale-az"
     ],
     "seattle": [
-     "2nd-nature-seattle-wa",
      "a-greater-whole-dr-tacita-robertson-kirkland-wa",
      "water-s-edge-natural-medicine-seattle-wa",
      "innovative-men-s-health-bellevue-wa",
@@ -1044,8 +1050,9 @@
     ],
     "washington": [
      "dermestetics-vienna-va",
-     "the-dripbar-reston-reston-va",
+     "bloom-aesthetics-wellness-frederick-md",
      "center-for-plastic-surgery-tysons-corner-va",
+     "the-dripbar-reston-reston-va",
      "osteopathic-center-for-healing-rockville-md",
      "resculpt-aesthetics-washington-dc",
      "the-gajer-practice-vienna-va",
@@ -1146,6 +1153,7 @@
      "lively-integrated-health-chicago-il",
      "timeless-mens-health-clinic-vernon-hills-il",
      "renew-vitality-chicago-chicago-il",
+     "chicago-stem-cells-and-exosomes-chicago-il",
      "forever-wellness-arlington-heights-il",
      "soma-renew-medical-naperville-il",
      "synergenx-health-westmont-westmont-il"
@@ -1181,6 +1189,7 @@
     "denver": [
      "invigorate-advanced-aesthetics-centennial-co",
      "juventas-wellness-denver-co",
+     "redbud-medical-spa-denver-co",
      "original-glam-denver-co",
      "axon-integrative-health-denver-co",
      "restorative-health-of-colorado-golden-co",
@@ -1205,7 +1214,6 @@
      "illuminate-sweat-fitness-and-wellness-center-houston-tx",
      "revived-wellness-houston-tx",
      "renove-kingwood-tx",
-     "aevum-restorative-houston-tx",
      "kiss-aesthetics-spring-tx",
      "ricardo-m-bonnor-md-facs-houston-tx",
      "lumos-aesthetics-welness-the-woodlands-tx",
@@ -1468,7 +1476,6 @@
     ],
     "seattle": [
      "men-s-direct-rx-bellevue-wa",
-     "2nd-nature-seattle-wa",
      "lifetime-wellness-center-nw-seattle-wa",
      "a-greater-whole-dr-tacita-robertson-kirkland-wa",
      "innovative-men-s-health-bellevue-wa",
@@ -1515,7 +1522,7 @@
     "GHK Cu",
     "GHKCu"
    ],
-   "clinic_count": 306,
+   "clinic_count": 307,
    "city_count": 50,
    "page_url": "https://getpept.io/peptides/ghk-cu/",
    "clinics_by_city": {
@@ -1564,7 +1571,6 @@
      "renew-iv-therapy-and-wellness-andover-ma-andover-ma"
     ],
     "boulder": [
-     "onus-iv-plus-longevity-boulder-boulder-co",
      "body-balance-strength-wellness-boulder-co"
     ],
     "charlotte": [
@@ -1621,9 +1627,9 @@
      "the-haven-method-dallas-tx"
     ],
     "denver": [
-     "onus-iv-plus-longevity-denver-co",
      "invigorate-advanced-aesthetics-centennial-co",
      "juventas-wellness-denver-co",
+     "redbud-medical-spa-denver-co",
      "axon-integrative-health-denver-co",
      "gleam-medical-spa-denver-co",
      "apex-hormone-health-parker-co",
@@ -1722,7 +1728,8 @@
      "lx-medical-edina-edina-mn",
      "medshape-maple-grove-mn",
      "infinite-youth-medical-spa-minnetonka-mn",
-     "relive-health-minnetonka-mn"
+     "relive-health-minnetonka-mn",
+     "clubhouse-wellness-mendota-heights-mn"
     ],
     "nashville": [
      "nsi-nashville-tn",
@@ -1835,6 +1842,7 @@
      "regenerate-richmond-richmond-va"
     ],
     "riverside": [
+     "caravel-health-dpc-redlands-ca",
      "derma-aesthetica-med-corona-ca",
      "gardenia-aesthetics-wellness-rancho-cucamonga-ca",
      "m-w-aesthetics-and-wellness-chino-ca",
@@ -2006,6 +2014,7 @@
      "meliora-integrative-medicine-evanston-il",
      "lively-integrated-health-chicago-il",
      "timeless-mens-health-clinic-vernon-hills-il",
+     "chicago-stem-cells-and-exosomes-chicago-il",
      "forever-wellness-arlington-heights-il",
      "soma-renew-medical-naperville-il",
      "synergenx-health-westmont-westmont-il"
@@ -2040,6 +2049,7 @@
     "denver": [
      "invigorate-advanced-aesthetics-centennial-co",
      "juventas-wellness-denver-co",
+     "redbud-medical-spa-denver-co",
      "axon-integrative-health-denver-co",
      "restorative-health-of-colorado-golden-co",
      "gleam-medical-spa-denver-co",
@@ -2061,7 +2071,6 @@
      "illuminate-sweat-fitness-and-wellness-center-houston-tx",
      "revived-wellness-houston-tx",
      "renove-kingwood-tx",
-     "aevum-restorative-houston-tx",
      "kiss-aesthetics-spring-tx",
      "ricardo-m-bonnor-md-facs-houston-tx",
      "lumos-aesthetics-welness-the-woodlands-tx",
@@ -2301,7 +2310,6 @@
      "xcellr8-health-scottsdale-az"
     ],
     "seattle": [
-     "2nd-nature-seattle-wa",
      "a-greater-whole-dr-tacita-robertson-kirkland-wa"
     ],
     "st-louis": [
@@ -2340,7 +2348,7 @@
     "TB 500",
     "TB500"
    ],
-   "clinic_count": 253,
+   "clinic_count": 255,
    "city_count": 47,
    "page_url": "https://getpept.io/peptides/tb-500/",
    "clinics_by_city": {
@@ -2407,6 +2415,7 @@
      "lively-integrated-health-chicago-il",
      "timeless-mens-health-clinic-vernon-hills-il",
      "proper-balance-chicago-il",
+     "chicago-stem-cells-and-exosomes-chicago-il",
      "forever-wellness-arlington-heights-il",
      "soma-renew-medical-naperville-il"
     ],
@@ -2433,6 +2442,7 @@
      "invigorate-advanced-aesthetics-centennial-co",
      "eden-health-clubs-greenwood-village-co",
      "juventas-wellness-denver-co",
+     "redbud-medical-spa-denver-co",
      "axon-integrative-health-denver-co",
      "restorative-health-of-colorado-golden-co",
      "optimized-wellness-centennial-co",
@@ -2615,6 +2625,7 @@
      "rva-revive-glen-allen-va"
     ],
     "riverside": [
+     "caravel-health-dpc-redlands-ca",
      "derma-aesthetica-med-corona-ca",
      "vivalife-healing-centers-rancho-cucamonga-ca",
      "m-w-aesthetics-and-wellness-chino-ca",
@@ -2662,7 +2673,6 @@
      "xcellr8-health-scottsdale-az"
     ],
     "seattle": [
-     "2nd-nature-seattle-wa",
      "lifetime-wellness-center-nw-seattle-wa",
      "innovative-men-s-health-bellevue-wa"
     ],
@@ -2702,7 +2712,7 @@
     "PT141",
     "Bremelanotide"
    ],
-   "clinic_count": 243,
+   "clinic_count": 244,
    "city_count": 47,
    "page_url": "https://getpept.io/peptides/pt-141/",
    "clinics_by_city": {
@@ -2841,7 +2851,6 @@
     "miami": [
      "bodywelle-miami-beach-fl",
      "genesis-health-institute-fort-lauderdale-fl",
-     "nexsis-biohealth-miami-fl",
      "florida-men-s-health-center-fort-lauderdale-fl",
      "rewind-anti-aging-of-miami-miami-fl",
      "ageless-perfection-medical-care-aesthetics-miami-fl",
@@ -2853,12 +2862,13 @@
     ],
     "minneapolis": [
      "hypercharge-health-edina-mn",
-     "remedy-medical-aesthetics-wellness-maple-grove-mn",
      "beautox-bar-white-bear-lake-mn",
+     "remedy-medical-aesthetics-wellness-maple-grove-mn",
      "one-agora-health-bloomington-mn",
      "lx-medical-edina-edina-mn",
      "gameday-men-s-health-minnetonka-minnetonka-mn",
      "relive-health-minnetonka-mn",
+     "clubhouse-wellness-mendota-heights-mn",
      "renew-vitality-woodbury-woodbury-mn"
     ],
     "nashville": [
@@ -2960,6 +2970,7 @@
      "regenerate-richmond-richmond-va"
     ],
     "riverside": [
+     "caravel-health-dpc-redlands-ca",
      "peak-performance-yucaipa-yucaipa-ca",
      "unify-care-redlands-ca",
      "gameday-men-s-health-murrieta-murrieta-ca",
@@ -3050,7 +3061,7 @@
    "slug": "tesamorelin",
    "group": "peptide",
    "aliases": [],
-   "clinic_count": 242,
+   "clinic_count": 243,
    "city_count": 50,
    "page_url": "https://getpept.io/peptides/tesamorelin/",
    "clinics_by_city": {
@@ -3390,6 +3401,7 @@
     ],
     "washington": [
      "dermestetics-vienna-va",
+     "bloom-aesthetics-wellness-frederick-md",
      "center-for-plastic-surgery-tysons-corner-va",
      "tavicare-functional-medicine-clinic-chevy-chase-md",
      "the-gajer-practice-vienna-va",
@@ -3406,7 +3418,7 @@
     "MOTS c",
     "MOTSc"
    ],
-   "clinic_count": 177,
+   "clinic_count": 178,
    "city_count": 41,
    "page_url": "https://getpept.io/peptides/mots-c/",
    "clinics_by_city": {
@@ -3663,6 +3675,7 @@
     ],
     "washington": [
      "dermestetics-vienna-va",
+     "bloom-aesthetics-wellness-frederick-md",
      "center-for-plastic-surgery-tysons-corner-va",
      "osteopathic-center-for-healing-rockville-md",
      "tavicare-functional-medicine-clinic-chevy-chase-md",
@@ -3679,7 +3692,7 @@
     "AOD 9604",
     "AOD9604"
    ],
-   "clinic_count": 134,
+   "clinic_count": 135,
    "city_count": 42,
    "page_url": "https://getpept.io/peptides/aod-9604/",
    "clinics_by_city": {
@@ -3865,7 +3878,8 @@
      "prime-vitality-care-san-antonio-tx",
      "advanced-aesthetics-lopez-plastic-surgery-boerne-tx",
      "icryo-helotes-san-antonio-tx",
-     "texas-low-t-san-antonio-tx"
+     "texas-low-t-san-antonio-tx",
+     "crown-health-wellness-san-antonio-tx"
     ],
     "san-francisco": [
      "nubo-med-spa-and-wellness-berkeley-ca",
@@ -3911,7 +3925,7 @@
     "N-Acetyl Semax Amidate",
     "N-Acetyl Semax"
    ],
-   "clinic_count": 127,
+   "clinic_count": 128,
    "city_count": 39,
    "page_url": "https://getpept.io/peptides/semax/",
    "clinics_by_city": {
@@ -3969,6 +3983,7 @@
     "denver": [
      "eden-health-clubs-greenwood-village-co",
      "juventas-wellness-denver-co",
+     "redbud-medical-spa-denver-co",
      "original-glam-denver-co",
      "restorative-health-of-colorado-golden-co",
      "gleam-medical-spa-denver-co"
@@ -4194,7 +4209,6 @@
      "be-well-lifestyle-centers-birmingham-mi"
     ],
     "houston": [
-     "aevum-restorative-houston-tx",
      "ovation-med-spa-houston-tx",
      "sally-thomas-do-houston-tx"
     ],
@@ -4303,7 +4317,8 @@
     "san-antonio": [
      "prime-vitality-care-san-antonio-tx",
      "icryo-helotes-san-antonio-tx",
-     "theia-aesthetics-longevity-san-antonio-tx"
+     "theia-aesthetics-longevity-san-antonio-tx",
+     "crown-health-wellness-san-antonio-tx"
     ],
     "san-francisco": [
      "medlounge-san-ramon-san-ramon-ca",
@@ -4407,6 +4422,7 @@
     ],
     "denver": [
      "juventas-wellness-denver-co",
+     "redbud-medical-spa-denver-co",
      "original-glam-denver-co",
      "restorative-health-of-colorado-golden-co",
      "gleam-medical-spa-denver-co",
@@ -4418,7 +4434,6 @@
     "houston": [
      "illuminate-sweat-fitness-and-wellness-center-houston-tx",
      "revived-wellness-houston-tx",
-     "aevum-restorative-houston-tx",
      "lumos-aesthetics-welness-the-woodlands-tx",
      "ovation-med-spa-houston-tx",
      "kumi-med-spa-katy-tx"
@@ -4571,8 +4586,8 @@
     "Thymosin β-4",
     "Thymosin β4"
    ],
-   "clinic_count": 118,
-   "city_count": 44,
+   "clinic_count": 117,
+   "city_count": 43,
    "page_url": "https://getpept.io/peptides/thymosin-beta-4/",
    "clinics_by_city": {
     "atlanta": [
@@ -4759,9 +4774,6 @@
      "dr-dan-wool-nmd-scottsdale-az",
      "absolute-health-wellness-clinic-scottsdale-az",
      "xcellr8-health-scottsdale-az"
-    ],
-    "seattle": [
-     "2nd-nature-seattle-wa"
     ],
     "st-louis": [
      "o-fallon-crossing-chiropractic-o-fallon-mo"
@@ -5095,7 +5107,6 @@
      "rejuvenate-wellness-center-orlando-fl",
      "maho-health-orlando-fl",
      "you-just-better-medspa-orlando-fl",
-     "dr-kalidas-orlando-fl",
      "hormone-and-regenerative-medicine-lake-mary-fl"
     ],
     "palm-beach": [
@@ -5127,7 +5138,8 @@
     ],
     "san-antonio": [
      "advanced-aesthetics-lopez-plastic-surgery-boerne-tx",
-     "new-wellness-san-antonio-tx"
+     "new-wellness-san-antonio-tx",
+     "crown-health-wellness-san-antonio-tx"
     ],
     "san-francisco": [
      "medlounge-san-ramon-san-ramon-ca",
@@ -5172,7 +5184,7 @@
     "Delta Sleep Inducing Peptide",
     "Emideltide"
    ],
-   "clinic_count": 60,
+   "clinic_count": 61,
    "city_count": 28,
    "page_url": "https://getpept.io/peptides/dsip/",
    "clinics_by_city": {
@@ -5261,6 +5273,7 @@
      "raleigh-well-raleigh-nc"
     ],
     "riverside": [
+     "caravel-health-dpc-redlands-ca",
      "vivalife-healing-centers-rancho-cucamonga-ca"
     ],
     "salt-lake-city": [
@@ -5424,7 +5437,7 @@
     "Kisspeptin-10",
     "Kisspeptin 10"
    ],
-   "clinic_count": 50,
+   "clinic_count": 49,
    "city_count": 27,
    "page_url": "https://getpept.io/peptides/kisspeptin/",
    "clinics_by_city": {
@@ -5459,7 +5472,6 @@
     "houston": [
      "illuminate-sweat-fitness-and-wellness-center-houston-tx",
      "revived-wellness-houston-tx",
-     "aevum-restorative-houston-tx",
      "new-you-wellness-center-tomball-tomball-tx",
      "kumi-med-spa-katy-tx"
     ],
@@ -5864,6 +5876,52 @@
    }
   },
   {
+   "name": "cerebrolysin",
+   "slug": "cerebrolysin",
+   "group": "peptide",
+   "aliases": [],
+   "clinic_count": 13,
+   "city_count": 11,
+   "page_url": "https://getpept.io/peptides/cerebrolysin/",
+   "clinics_by_city": {
+    "cleveland": [
+     "pfister-functional-medicine-chiropractic-medina-oh"
+    ],
+    "denver": [
+     "redbud-medical-spa-denver-co"
+    ],
+    "kansas-city": [
+     "in2great-overland-park-ks"
+    ],
+    "memphis": [
+     "wellness-one-memphis-pc-memphis-tn"
+    ],
+    "minneapolis": [
+     "one-agora-health-bloomington-mn"
+    ],
+    "new-york": [
+     "seebeyond-medicine-scarsdale-ny",
+     "michael-aziz-md-and-associates-new-york-ny"
+    ],
+    "philadelphia": [
+     "meeting-point-health-philadelphia-pa",
+     "philly-anti-aging-philadelphia-pa"
+    ],
+    "phoenix": [
+     "transformyou-tempe-az"
+    ],
+    "scottsdale": [
+     "xcellr8-health-scottsdale-az"
+    ],
+    "seattle": [
+     "lifetime-wellness-center-nw-seattle-wa"
+    ],
+    "tampa": [
+     "priority-you-md-clearwater-fl"
+    ]
+   }
+  },
+  {
    "name": "GHRP-2",
    "slug": "ghrp-2",
    "group": "peptide",
@@ -5911,49 +5969,6 @@
     ],
     "seattle": [
      "water-s-edge-natural-medicine-seattle-wa"
-    ]
-   }
-  },
-  {
-   "name": "cerebrolysin",
-   "slug": "cerebrolysin",
-   "group": "peptide",
-   "aliases": [],
-   "clinic_count": 12,
-   "city_count": 10,
-   "page_url": "https://getpept.io/peptides/cerebrolysin/",
-   "clinics_by_city": {
-    "cleveland": [
-     "pfister-functional-medicine-chiropractic-medina-oh"
-    ],
-    "kansas-city": [
-     "in2great-overland-park-ks"
-    ],
-    "memphis": [
-     "wellness-one-memphis-pc-memphis-tn"
-    ],
-    "minneapolis": [
-     "one-agora-health-bloomington-mn"
-    ],
-    "new-york": [
-     "seebeyond-medicine-scarsdale-ny",
-     "michael-aziz-md-and-associates-new-york-ny"
-    ],
-    "philadelphia": [
-     "meeting-point-health-philadelphia-pa",
-     "philly-anti-aging-philadelphia-pa"
-    ],
-    "phoenix": [
-     "transformyou-tempe-az"
-    ],
-    "scottsdale": [
-     "xcellr8-health-scottsdale-az"
-    ],
-    "seattle": [
-     "lifetime-wellness-center-nw-seattle-wa"
-    ],
-    "tampa": [
-     "priority-you-md-clearwater-fl"
     ]
    }
   },
@@ -7401,8 +7416,8 @@
     "washington": [
      "dermestetics-vienna-va",
      "bloom-aesthetics-wellness-frederick-md",
-     "the-dripbar-reston-reston-va",
      "center-for-plastic-surgery-tysons-corner-va",
+     "the-dripbar-reston-reston-va",
      "osteopathic-center-for-healing-rockville-md",
      "resculpt-aesthetics-washington-dc",
      "thrive-wellness-laurel-md",
@@ -7424,8 +7439,8 @@
     "Saxenda",
     "Victoza"
    ],
-   "clinic_count": 15,
-   "city_count": 13,
+   "clinic_count": 16,
+   "city_count": 14,
    "page_url": "https://getpept.io/peptides/liraglutide/",
    "clinics_by_city": {
     "cincinnati": [
@@ -7468,6 +7483,9 @@
     ],
     "tampa": [
      "florida-regenerative-medicine-tampa-fl"
+    ],
+    "washington": [
+     "bloom-aesthetics-wellness-frederick-md"
     ]
    }
   },

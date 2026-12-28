@@ -55,7 +55,7 @@
     "clinics_total": 721,
     "clinics_listing_any_peptide": 484,
     "clinics_naming_pharmacy": 13,
-    "clinics_md_do": 235,
+    "clinics_md_do": 236,
     "clinics_naming_matched_pharmacy": 0,
     "by_peptide": [
      {
@@ -63,7 +63,7 @@
       "slug": "semaglutide",
       "clinics": 484,
       "naming_pharmacy": 13,
-      "md_do": 235
+      "md_do": 236
      }
     ]
    },
@@ -95,51 +95,51 @@
    "match_reason": "peptide_or_pharmacy_match",
    "clinic_impact": {
     "clinics_total": 721,
-    "clinics_listing_any_peptide": 445,
-    "clinics_naming_pharmacy": 10,
-    "clinics_md_do": 217,
+    "clinics_listing_any_peptide": 450,
+    "clinics_naming_pharmacy": 11,
+    "clinics_md_do": 221,
     "clinics_naming_matched_pharmacy": 0,
     "by_peptide": [
      {
       "name": "BPC-157",
       "slug": "bpc-157",
-      "clinics": 419,
-      "naming_pharmacy": 9,
-      "md_do": 204
+      "clinics": 425,
+      "naming_pharmacy": 10,
+      "md_do": 208
      },
      {
       "name": "TB-500",
       "slug": "tb-500",
-      "clinics": 253,
+      "clinics": 255,
       "naming_pharmacy": 4,
-      "md_do": 126
+      "md_do": 129
      },
      {
       "name": "MOTS-c",
       "slug": "mots-c",
-      "clinics": 177,
+      "clinics": 178,
       "naming_pharmacy": 5,
-      "md_do": 87
+      "md_do": 88
      },
      {
       "name": "Semax",
       "slug": "semax",
-      "clinics": 127,
+      "clinics": 128,
       "naming_pharmacy": 3,
-      "md_do": 66
+      "md_do": 68
      },
      {
       "name": "Epitalon",
       "slug": "epitalon",
       "clinics": 111,
       "naming_pharmacy": 1,
-      "md_do": 52
+      "md_do": 53
      },
      {
       "name": "KPV",
       "slug": "kpv",
       "clinics": 100,
-      "naming_pharmacy": 3,
+      "naming_pharmacy": 4,
       "md_do": 49
      }
     ]
@@ -202,30 +202,30 @@
    "match_reason": "peptide_or_pharmacy_match",
    "clinic_impact": {
     "clinics_total": 721,
-    "clinics_listing_any_peptide": 616,
-    "clinics_naming_pharmacy": 16,
-    "clinics_md_do": 300,
+    "clinics_listing_any_peptide": 617,
+    "clinics_naming_pharmacy": 17,
+    "clinics_md_do": 303,
     "clinics_naming_matched_pharmacy": 1,
     "by_peptide": [
      {
       "name": "BPC-157",
       "slug": "bpc-157",
-      "clinics": 419,
-      "naming_pharmacy": 9,
-      "md_do": 204
+      "clinics": 425,
+      "naming_pharmacy": 10,
+      "md_do": 208
      },
      {
       "name": "Thymosin Beta-4",
       "slug": "thymosin-beta-4",
-      "clinics": 118,
+      "clinics": 117,
       "naming_pharmacy": 2,
-      "md_do": 62
+      "md_do": 63
      },
      {
       "name": "KPV",
       "slug": "kpv",
       "clinics": 100,
-      "naming_pharmacy": 3,
+      "naming_pharmacy": 4,
       "md_do": 49
      },
      {
@@ -233,14 +233,14 @@
       "slug": "semaglutide",
       "clinics": 484,
       "naming_pharmacy": 13,
-      "md_do": 235
+      "md_do": 236
      },
      {
       "name": "Tirzepatide",
       "slug": "tirzepatide",
       "clinics": 458,
       "naming_pharmacy": 13,
-      "md_do": 223
+      "md_do": 224
      }
     ]
    },
@@ -285,24 +285,24 @@
    "match_reason": "peptide_or_pharmacy_match",
    "clinic_impact": {
     "clinics_total": 721,
-    "clinics_listing_any_peptide": 562,
+    "clinics_listing_any_peptide": 561,
     "clinics_naming_pharmacy": 16,
-    "clinics_md_do": 270,
+    "clinics_md_do": 271,
     "clinics_naming_matched_pharmacy": 0,
     "by_peptide": [
      {
       "name": "Sermorelin",
       "slug": "sermorelin",
-      "clinics": 391,
+      "clinics": 392,
       "naming_pharmacy": 12,
-      "md_do": 175
+      "md_do": 177
      },
      {
       "name": "Tirzepatide",
       "slug": "tirzepatide",
       "clinics": 458,
       "naming_pharmacy": 13,
-      "md_do": 223
+      "md_do": 224
      }
     ]
    },
@@ -336,7 +336,7 @@
     "clinics_total": 721,
     "clinics_listing_any_peptide": 458,
     "clinics_naming_pharmacy": 13,
-    "clinics_md_do": 223,
+    "clinics_md_do": 224,
     "clinics_naming_matched_pharmacy": 0,
     "by_peptide": [
      {
@@ -344,7 +344,7 @@
       "slug": "tirzepatide",
       "clinics": 458,
       "naming_pharmacy": 13,
-      "md_do": 223
+      "md_do": 224
      }
     ]
    },
@@ -378,7 +378,7 @@
     "clinics_total": 721,
     "clinics_listing_any_peptide": 508,
     "clinics_naming_pharmacy": 14,
-    "clinics_md_do": 249,
+    "clinics_md_do": 250,
     "clinics_naming_matched_pharmacy": 0,
     "by_peptide": [
      {
@@ -386,14 +386,14 @@
       "slug": "semaglutide",
       "clinics": 484,
       "naming_pharmacy": 13,
-      "md_do": 235
+      "md_do": 236
      },
      {
       "name": "Tirzepatide",
       "slug": "tirzepatide",
       "clinics": 458,
       "naming_pharmacy": 13,
-      "md_do": 223
+      "md_do": 224
      }
     ]
    },
