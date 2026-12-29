@@ -79,7 +79,7 @@
   "monthly_peptide_confirmed_clinic_min_median_usd": 215,
   "monthly_peptide_confirmed_row_median_usd": 300,
   "monthly_price_vs_score_pearson_r": "0.006",
-  "hhs6_policy_clinics": 450,
+  "hhs6_policy_clinics": 449,
   "hhs6_policy_clinics_naming_pharmacy": 11
  },
  "monthly_price_distribution": {

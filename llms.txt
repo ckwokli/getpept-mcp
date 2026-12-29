@@ -2,7 +2,7 @@
 
 > The neutral, source-checked guide to U.S. peptide clinics: 721 clinic locations in 53 U.S. cities; 634 are ranked by one published formula built from public reviews, named clinical oversight and transparency. Payment is never an input. getpept gives no medical advice, sells no peptides and does not endorse clinics.
 
-Every number and date below is computed from the published dataset (version 2026.12.21) when the site is built. The latest dated change was on December 28, 2026.
+Every number and date below is computed from the published dataset (version 2026.12.21) when the site is built. The latest dated change was on December 29, 2026.
 
 ## Key facts
 - Coverage: 721 clinic locations across 53 U.S. cities in 33 states and D.C. (Alabama, Arizona, California, Colorado, Connecticut, Delaware, District of Columbia, Florida, Georgia, Illinois, Indiana, Kansas, Kentucky, Maryland, Massachusetts, Michigan, Minnesota, Missouri, Nevada, New Jersey, New York, North Carolina, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, Tennessee, Texas, Utah, Virginia, Washington and Wisconsin). A curated starting set, not a census.
@@ -77,8 +77,8 @@ Every number and date below is computed from the published dataset (version 2026
 
 
 ## Which clinics name which peptide
-- [All peptides named on clinic websites](https://getpept.io/peptides/) (JSON: https://getpept.io/data/peptides.json): 645 of 721 clinics name at least one peptide or GLP-1 medication on their own sites (checked Dec 28, 2026). getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See ["Research use only" vs prescribed](https://getpept.io/guides/research-use-vs-prescribed/).
-- [Clinics that name BPC-157](https://getpept.io/peptides/bpc-157/): 425 clinics across 52 cities (Peptide).
+- [All peptides named on clinic websites](https://getpept.io/peptides/) (JSON: https://getpept.io/data/peptides.json): 645 of 721 clinics name at least one peptide or GLP-1 medication on their own sites (checked Dec 29, 2026). getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See ["Research use only" vs prescribed](https://getpept.io/guides/research-use-vs-prescribed/).
+- [Clinics that name BPC-157](https://getpept.io/peptides/bpc-157/): 424 clinics across 52 cities (Peptide).
 - [Clinics that name sermorelin](https://getpept.io/peptides/sermorelin/): 392 clinics across 52 cities (Peptide).
 - [Clinics that name ipamorelin](https://getpept.io/peptides/ipamorelin/): 337 clinics across 50 cities (Peptide).
 - [Clinics that name GHK-Cu](https://getpept.io/peptides/ghk-cu/): 307 clinics across 50 cities (Peptide).
@@ -110,8 +110,8 @@ Every number and date below is computed from the published dataset (version 2026
 - [Clinics that name thymalin](https://getpept.io/peptides/thymalin/): 6 clinics across 6 cities (Peptide).
 - [Clinics that name melanotan II](https://getpept.io/peptides/melanotan-ii/): 5 clinics across 4 cities (Peptide).
 - [Clinics that name ARA-290](https://getpept.io/peptides/ara-290/): 3 clinics across 3 cities (Peptide).
-- [Clinics that name semaglutide](https://getpept.io/peptides/semaglutide/): 484 clinics across 53 cities (GLP-1 medication).
-- [Clinics that name tirzepatide](https://getpept.io/peptides/tirzepatide/): 458 clinics across 53 cities (GLP-1 medication).
+- [Clinics that name semaglutide](https://getpept.io/peptides/semaglutide/): 483 clinics across 53 cities (GLP-1 medication).
+- [Clinics that name tirzepatide](https://getpept.io/peptides/tirzepatide/): 457 clinics across 53 cities (GLP-1 medication).
 - [Clinics that name liraglutide](https://getpept.io/peptides/liraglutide/): 16 clinics across 14 cities (GLP-1 medication).
 
 ## Cities

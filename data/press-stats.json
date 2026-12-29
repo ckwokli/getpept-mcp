@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
  "dataset_version": "2026.12.21",
- "updated_at": "2026-12-28",
+ "updated_at": "2026-12-29",
  "built_at": "2026-12-21",
  "source": "https://getpept.io/data/press-stats.json",
  "totals": {
@@ -25,11 +25,11 @@
   "n_regulatory_tracked": 8
  },
  "hhs6": {
-  "clinics": 450,
-  "pct": "62.4",
+  "clinics": 449,
+  "pct": "62.3",
   "naming_qualifying_pharmacy": 11,
   "naming_qualifying_pharmacy_pct": "2.4",
-  "not_naming_qualifying_pharmacy": 439,
+  "not_naming_qualifying_pharmacy": 438,
   "not_naming_qualifying_pharmacy_pct": "97.6",
   "md_do": 221,
   "bpc_tb_both_clinics": 248,
@@ -41,11 +41,11 @@
   "combo_pharm_verb": "names"
  },
  "glp1": {
-  "semaglutide_clinics": 484,
-  "semaglutide_pct": "67.1",
+  "semaglutide_clinics": 483,
+  "semaglutide_pct": "67.0",
   "semaglutide_naming_pharmacy": 13,
   "semaglutide_naming_pharmacy_pct": "2.7",
-  "tirzepatide_clinics": 458,
+  "tirzepatide_clinics": 457,
   "tirzepatide_naming_pharmacy": 13,
   "tirzepatide_naming_pharmacy_pct": "2.8"
  },
@@ -68,7 +68,7 @@
    "citation": "91 FR 86227",
    "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26363/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
-   "clinic_impact_clinics": 484
+   "clinic_impact_clinics": 483
   },
   {
    "id": "fr-2026-26316",
@@ -92,7 +92,7 @@
    "citation": null,
    "title": "HHS Enforcement Discretion Policy Regarding 503A Compounding by Pharmacies Using Certain Peptide Bulk Drug Substances; Availability",
    "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26219/hhs-enforcement-discretion-policy-regarding-503a-compounding-by-pharmacies-using-certain-peptide",
-   "clinic_impact_clinics": 450
+   "clinic_impact_clinics": 449
   },
   {
    "id": "fr-2026-25929",
@@ -128,7 +128,7 @@
    "citation": null,
    "title": "Houston Rx LLC recalled 2 compounded/peptide products (Class II)",
    "url": "https://api.fda.gov/drug/enforcement.json?search=event_id:%2299990%22",
-   "clinic_impact_clinics": 561
+   "clinic_impact_clinics": 560
   },
   {
    "id": "openfda-event-99952",
@@ -140,7 +140,7 @@
    "citation": null,
    "title": "Apothecary Pharma LLC: Tirzepatide Injection, 18mg/mL, 4 mL Sterile Multi-Dose Vial, Rx only, Apothecary Pharma, LLC, 1913 Evans Road",
    "url": "https://api.fda.gov/drug/enforcement.json?search=event_id:%2299952%22",
-   "clinic_impact_clinics": 458
+   "clinic_impact_clinics": 457
   },
   {
    "id": "openfda-event-99867",
@@ -152,7 +152,7 @@
    "citation": null,
    "title": "Carolina Infusion, LLC recalled 6 compounded/peptide products (Class II)",
    "url": "https://api.fda.gov/drug/enforcement.json?search=event_id:%2299867%22",
-   "clinic_impact_clinics": 508
+   "clinic_impact_clinics": 507
   }
  ]
 }

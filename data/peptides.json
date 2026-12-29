@@ -2,7 +2,7 @@
  "name": "getpept: Peptides named on U.S. clinic websites",
  "version": "2026.12.21",
  "generated_at": "2026-12-21T06:26:11-06:00",
- "checked_date": "2026-12-28",
+ "checked_date": "2026-12-29",
  "note": "getpept lists what a clinic names on its own website; whether a treatment is right for a person is for a licensed clinician. See https://getpept.io/guides/research-use-vs-prescribed/.",
  "groups": {
   "peptide": "Peptides",
@@ -22,7 +22,7 @@
     "Body Protection Compound-157",
     "Body Protection Compound 157"
    ],
-   "clinic_count": 425,
+   "clinic_count": 424,
    "city_count": 52,
    "page_url": "https://getpept.io/peptides/bpc-157/",
    "clinics_by_city": {
@@ -467,7 +467,6 @@
      "sweat-equity-san-antonio-tx",
      "infinity-epigenetics-san-antonio-tx",
      "theia-aesthetics-longevity-san-antonio-tx",
-     "frontline-alternative-medicine-san-antonio-tx",
      "texas-low-t-san-antonio-tx",
      "crown-health-wellness-san-antonio-tx",
      "new-life-cosmetic-surgery-medspa-boerne-tx"
@@ -6257,7 +6256,7 @@
     "Wegovy",
     "Rybelsus"
    ],
-   "clinic_count": 484,
+   "clinic_count": 483,
    "city_count": 53,
    "page_url": "https://getpept.io/peptides/semaglutide/",
    "clinics_by_city": {
@@ -6847,7 +6846,6 @@
      "tavicare-functional-medicine-clinic-chevy-chase-md",
      "gameday-men-s-health-reston-reston-va",
      "thrive-medical-spa-haymarket-va",
-     "district-testosterone-washington-dc",
      "glow-aesthetics-medical-center-silver-spring-md",
      "myprivia-silver-spring-md"
     ]
@@ -6861,7 +6859,7 @@
     "Mounjaro",
     "Zepbound"
    ],
-   "clinic_count": 458,
+   "clinic_count": 457,
    "city_count": 53,
    "page_url": "https://getpept.io/peptides/tirzepatide/",
    "clinics_by_city": {
@@ -7425,7 +7423,6 @@
      "tavicare-functional-medicine-clinic-chevy-chase-md",
      "the-gajer-practice-vienna-va",
      "gameday-men-s-health-reston-reston-va",
-     "district-testosterone-washington-dc",
      "glow-aesthetics-medical-center-silver-spring-md",
      "myprivia-silver-spring-md"
     ]

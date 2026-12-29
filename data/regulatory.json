@@ -26,7 +26,7 @@
    "match_reason": "peptide_or_pharmacy_match",
    "clinic_impact": {
     "clinics_total": 721,
-    "clinics_listing_any_peptide": 484,
+    "clinics_listing_any_peptide": 483,
     "clinics_naming_pharmacy": 13,
     "clinics_md_do": 236,
     "clinics_naming_matched_pharmacy": 0,
@@ -34,7 +34,7 @@
      {
       "name": "Semaglutide",
       "slug": "semaglutide",
-      "clinics": 484,
+      "clinics": 483,
       "naming_pharmacy": 13,
       "md_do": 236
      }
@@ -98,7 +98,7 @@
    "match_reason": "peptide_or_pharmacy_match",
    "clinic_impact": {
     "clinics_total": 721,
-    "clinics_listing_any_peptide": 450,
+    "clinics_listing_any_peptide": 449,
     "clinics_naming_pharmacy": 11,
     "clinics_md_do": 221,
     "clinics_naming_matched_pharmacy": 0,
@@ -106,7 +106,7 @@
      {
       "name": "BPC-157",
       "slug": "bpc-157",
-      "clinics": 425,
+      "clinics": 424,
       "naming_pharmacy": 10,
       "md_do": 208
      },
@@ -213,7 +213,7 @@
      {
       "name": "BPC-157",
       "slug": "bpc-157",
-      "clinics": 425,
+      "clinics": 424,
       "naming_pharmacy": 10,
       "md_do": 208
      },
@@ -234,14 +234,14 @@
      {
       "name": "Semaglutide",
       "slug": "semaglutide",
-      "clinics": 484,
+      "clinics": 483,
       "naming_pharmacy": 13,
       "md_do": 236
      },
      {
       "name": "Tirzepatide",
       "slug": "tirzepatide",
-      "clinics": 458,
+      "clinics": 457,
       "naming_pharmacy": 13,
       "md_do": 224
      }
@@ -288,7 +288,7 @@
    "match_reason": "peptide_or_pharmacy_match",
    "clinic_impact": {
     "clinics_total": 721,
-    "clinics_listing_any_peptide": 561,
+    "clinics_listing_any_peptide": 560,
     "clinics_naming_pharmacy": 16,
     "clinics_md_do": 271,
     "clinics_naming_matched_pharmacy": 0,
@@ -303,7 +303,7 @@
      {
       "name": "Tirzepatide",
       "slug": "tirzepatide",
-      "clinics": 458,
+      "clinics": 457,
       "naming_pharmacy": 13,
       "md_do": 224
      }
@@ -337,7 +337,7 @@
    "match_reason": "peptide_or_pharmacy_match",
    "clinic_impact": {
     "clinics_total": 721,
-    "clinics_listing_any_peptide": 458,
+    "clinics_listing_any_peptide": 457,
     "clinics_naming_pharmacy": 13,
     "clinics_md_do": 224,
     "clinics_naming_matched_pharmacy": 0,
@@ -345,7 +345,7 @@
      {
       "name": "Tirzepatide",
       "slug": "tirzepatide",
-      "clinics": 458,
+      "clinics": 457,
       "naming_pharmacy": 13,
       "md_do": 224
      }
@@ -379,7 +379,7 @@
    "match_reason": "peptide_or_pharmacy_match",
    "clinic_impact": {
     "clinics_total": 721,
-    "clinics_listing_any_peptide": 508,
+    "clinics_listing_any_peptide": 507,
     "clinics_naming_pharmacy": 14,
     "clinics_md_do": 250,
     "clinics_naming_matched_pharmacy": 0,
@@ -387,14 +387,14 @@
      {
       "name": "Semaglutide",
       "slug": "semaglutide",
-      "clinics": 484,
+      "clinics": 483,
       "naming_pharmacy": 13,
       "md_do": 236
      },
      {
       "name": "Tirzepatide",
       "slug": "tirzepatide",
-      "clinics": 458,
+      "clinics": 457,
       "naming_pharmacy": 13,
       "md_do": 224
      }

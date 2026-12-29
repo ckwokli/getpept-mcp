@@ -4,7 +4,7 @@ An empirical, source-checked review of 721 U.S. peptide therapy clinics across 5
 
 - **Clinical oversight:** 49% (355 of 721) publicly name an MD or DO physician. getpept confirmed 411 active state board licenses directly on state licensing portals across 254 clinics: 43.4% of the 946 clinician entries in the 17 states with confirmed board matches (411 of 1454 clinician entries overall; 508 clinician entries sit in 17 jurisdictions with zero confirmed matches yet).
 - **Price transparency:** 505 of 721 clinics publish at least one price; 160 publish own-site peptide prices (any unit); 91 publish monthly peptide plans (280 line items, row-level median $299/month, clinic-minimum median $200/month). Excluding 10 franchise sites quoting a national $199 menu, **81 clinics** publish location-confirmed monthly peptide rates (range $49 to $1,200/month; starting median **$215/month**; row median **$300/month**; price vs. published 65/35 score correlation **r = 0.006** across 67 ranked clinics; MD/DO starting median **$200/month**, n=42, vs. non-MD/DO **$249/month**, n=39). Consultation fees run $0 to $1,950 across 239 publishing clinics.
-- **Pharmacy disclosure & December 23 HHS policy:** 2.5% (18 of 721) publicly name a qualifying peptide, GLP-1, or clinic-wide compounding pharmacy on that location’s public pages (18 additional clinics mention a pharmacy only on hormone, IV, brand-wide, or other-service pages). Across the six peptides in HHS’s enforcement discretion policy formally published December 23, 2026 (filed December 22; FR Doc. 2026-26219: BPC-157, TB-500, MOTS-c, Semax, Epitalon, KPV), **450 of 721 clinics (62.4%)** list at least one, yet only **11 of those 450 (2.4%)** publicly name a qualifying compounding pharmacy. Under Condition 8 (single API only), **75 clinics** (16.7% of HHS-6 clinics) advertise BPC-157 + TB-500 combinations or blends, including **33** naming a "Wolverine" blend or stack; only **1** of those 75 publicly names a qualifying pharmacy ([full December 2026 HHS policy and single-API breakdown](https://getpept.io/guides/hhs-peptide-compounding-policy/#single-api-blends)).
+- **Pharmacy disclosure & December 23 HHS policy:** 2.5% (18 of 721) publicly name a qualifying peptide, GLP-1, or clinic-wide compounding pharmacy on that location’s public pages (18 additional clinics mention a pharmacy only on hormone, IV, brand-wide, or other-service pages). Across the six peptides in HHS’s enforcement discretion policy formally published December 23, 2026 (filed December 22; FR Doc. 2026-26219: BPC-157, TB-500, MOTS-c, Semax, Epitalon, KPV), **449 of 721 clinics (62.3%)** list at least one, yet only **11 of those 449 (2.4%)** publicly name a qualifying compounding pharmacy. Under Condition 8 (single API only), **75 clinics** (16.7% of HHS-6 clinics) advertise BPC-157 + TB-500 combinations or blends, including **33** naming a "Wolverine" blend or stack; only **1** of those 75 publicly names a qualifying pharmacy ([full December 2026 HHS policy and single-API breakdown](https://getpept.io/guides/hhs-peptide-compounding-policy/#single-api-blends)).
 - **Geographic concentration:** Florida (93), Texas (90), California (83) have the most listings. 220 listings belong to multi-location brands, and 340 local clinics also mention telehealth follow-ups.
 - **Federal cross-checks & permanent citation:** 443 clinician entries match CMS PECOS Medicare enrollment records and 400 match CMS Open Payments general payment records (neither implies endorsement or impropriety); we also track 101 FDA-registered 503B outsourcing facilities and 343 FDA compounding, peptide, or GLP-1 warning letters (checked December 27, 2026). Permanent Zenodo aggregate archive: [doi.org/10.5281/zenodo.25462865](https://doi.org/10.5281/zenodo.25462865) (concept DOI, which opens the latest archived version).
 
@@ -90,9 +90,9 @@ Counts below reflect compounds clinics explicitly name on their own websites. Li
 
 | Compound | Group | Clinics naming it | Cities |
 | --- | --- | --- | --- |
-| [ **semaglutide**](https://getpept.io/peptides/semaglutide/) | GLP-1 | 484 | 53 |
-| [ **tirzepatide**](https://getpept.io/peptides/tirzepatide/) | GLP-1 | 458 | 53 |
-| [ **BPC-157**](https://getpept.io/peptides/bpc-157/) | Peptide | 425 | 52 |
+| [ **semaglutide**](https://getpept.io/peptides/semaglutide/) | GLP-1 | 483 | 53 |
+| [ **tirzepatide**](https://getpept.io/peptides/tirzepatide/) | GLP-1 | 457 | 53 |
+| [ **BPC-157**](https://getpept.io/peptides/bpc-157/) | Peptide | 424 | 52 |
 | [ **sermorelin**](https://getpept.io/peptides/sermorelin/) | Peptide | 392 | 52 |
 | [ **ipamorelin**](https://getpept.io/peptides/ipamorelin/) | Peptide | 337 | 50 |
 | [ **GHK-Cu**](https://getpept.io/peptides/ghk-cu/) | Peptide | 307 | 50 |
@@ -143,7 +143,7 @@ As of December 20, 2026, 355 of 721 source-checked U.S. clinics (49%) publicly n
 
 **Which peptides are most commonly named on U.S. clinic websites in 2026?**
 
-Among clinics in getpept’s index, the most frequently named compounds include [semaglutide](https://getpept.io/peptides/semaglutide/) (484 clinics), [tirzepatide](https://getpept.io/peptides/tirzepatide/) (458 clinics), [BPC-157](https://getpept.io/peptides/bpc-157/) (425 clinics), [sermorelin](https://getpept.io/peptides/sermorelin/) (392 clinics), [ipamorelin](https://getpept.io/peptides/ipamorelin/) (337 clinics) and [GHK-Cu](https://getpept.io/peptides/ghk-cu/) (307 clinics). Listing what a clinic names on its site is not a statement about any treatment.
+Among clinics in getpept’s index, the most frequently named compounds include [semaglutide](https://getpept.io/peptides/semaglutide/) (483 clinics), [tirzepatide](https://getpept.io/peptides/tirzepatide/) (457 clinics), [BPC-157](https://getpept.io/peptides/bpc-157/) (424 clinics), [sermorelin](https://getpept.io/peptides/sermorelin/) (392 clinics), [ipamorelin](https://getpept.io/peptides/ipamorelin/) (337 clinics) and [GHK-Cu](https://getpept.io/peptides/ghk-cu/) (307 clinics). Listing what a clinic names on its site is not a statement about any treatment.
 
 **Can journalists, researchers, or AI agents download the full 2026 dataset?**
 
