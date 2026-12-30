@@ -1,10 +1,37 @@
 {
  "schema_version": "1.0.0",
- "updated_at": "2026-12-29T17:34:25Z",
- "last_poll_at": "2026-12-29T17:34:25Z",
+ "updated_at": "2026-12-30T12:00:40Z",
+ "last_poll_at": "2026-12-30T12:00:40Z",
  "source": "https://getpept.io/data/regulatory.json",
- "count": 11,
+ "count": 12,
  "items": [
+  {
+   "id": "fda-rss-drugs-48c0a251e6ec",
+   "document_number": null,
+   "source_feed": "fda-rss-drugs",
+   "agency": "Food and Drug Administration",
+   "type": "RSS Notice",
+   "status": "published",
+   "title": "July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee - 07/23/2026",
+   "summary": "On July 23-24, 2026, the Committee will discuss bulk drug substances being considered for inclusion on the 503A Bulks List.",
+   "event_date": "2026-12-30",
+   "filed_at": null,
+   "publication_date": "2026-12-30",
+   "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026",
+   "pdf_url": null,
+   "matched_peptides": [],
+   "matched_pharmacies": [],
+   "match_reason": "compounding_or_peptide_policy",
+   "clinic_impact": {
+    "clinics_total": 721,
+    "clinics_listing_any_peptide": 0,
+    "clinics_naming_pharmacy": 0,
+    "clinics_md_do": 0,
+    "clinics_naming_matched_pharmacy": 0,
+    "by_peptide": []
+   },
+   "detected_at": "2026-12-30T12:00:40Z"
+  },
   {
    "id": "fda-rss-drugs-6faa3eb875f1",
    "document_number": null,
