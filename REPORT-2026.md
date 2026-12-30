@@ -118,18 +118,18 @@ Counts below reflect compounds clinics explicitly name on their own websites. Li
 
 ## 5. Latest tracked federal filings and clinic exposure
 
-Our automated watcher monitors official Federal Register, FDA, and openFDA feeds and joins each tracked item (12 current filings and recalls) against the 721-clinic index. Full machine-readable feeds: [regulatory.json](https://getpept.io/data/regulatory.json) and [press-stats.json](https://getpept.io/data/press-stats.json).
+Our automated watcher monitors official Federal Register, FDA, and openFDA feeds and joins each tracked item (10 current filings and recalls) against the 721-clinic index. Full machine-readable feeds: [regulatory.json](https://getpept.io/data/regulatory.json) and [press-stats.json](https://getpept.io/data/press-stats.json).
 
 | Filing or recall | Agency | Date & status | Clinic overlap |
 | --- | --- | --- | --- |
 | [ **July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee - 07/23/2026**](http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026) | Food and Drug Administration | 2026-12-30 (published) | General / advisory |
 | [ **FDA Approves New Fixed-Dose Combination Therapy for Weight Reduction and Long-Term Maintenance**](http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance) | Food and Drug Administration | 2026-12-29 (published) | 483 clinics |
-| [ **FDA updated its 503A Bulk Drug Substances compounding page**](https://www.fda.gov/drugs/human-drug-compounding/bulk-drug-substances-used-compounding-under-section-503a-fdc-act) | Food and Drug Administration | 2026-12-29 (updated) | General / advisory |
-| [ **FDA updated its 503A Bulk Drug Substances compounding page**](https://www.fda.gov/drugs/human-drug-compounding/bulk-drug-substances-used-compounding-under-section-503a-fdc-act) | Food and Drug Administration | 2026-12-29 (updated) | General / advisory |
 | [ **Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest**](https://www.federalregister.gov/documents/2026/12/28/2026-26363/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest) | International Trade Commission | 2026-12-28 (published) | 484 clinics |
 | [ **Pharmacy Compounding Advisory Committee; Notice of Meeting; Establishment of a Public Docket; R**](https://www.federalregister.gov/documents/2026/12/28/2026-26316/pharmacy-compounding-advisory-committee-notice-of-meeting-establishment-of-a-public-docket-request) | Health and Human Services Department, Food and Drug Administration | 2026-12-28 (published) | General / advisory |
 | [ **HHS Enforcement Discretion Policy Regarding 503A Compounding by Pharmacies Using Certain Peptid**](https://www.federalregister.gov/documents/2026/12/23/2026-26219/hhs-enforcement-discretion-policy-regarding-503a-compounding-by-pharmacies-using-certain-peptide) | Health and Human Services Department | 2026-12-23 (published) | 445 clinics |
 | [ **Agency Information Collection Activities; Submission for Office of Management and Budget Review**](https://federalregister.gov/documents/2026/12/21/2026-25929/agency-information-collection-activities-submission-for-office-of-management-and-budget-review) | Food and Drug Administration | 2026-12-21 (published) | General / advisory |
+| [ **Victory Medical Center Pharmacy recalled 14 compounded/peptide products (Class II)**](https://api.fda.gov/drug/enforcement.json?search=event_id:%22100168%22) | Food and Drug Administration | 2026-11-11 (ongoing) | 616 clinics |
+| [ **Houston Rx LLC recalled 2 compounded/peptide products (Class II)**](https://api.fda.gov/drug/enforcement.json?search=event_id:%2299990%22) | Food and Drug Administration | 2026-10-21 (ongoing) | 562 clinics |
 
 ## Key questions from the 2026 report
 
