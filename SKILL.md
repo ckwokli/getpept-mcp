@@ -41,6 +41,22 @@ Everything is public and read-only: no key, no sign-in.
   clinician", which is not a finding about that clinician. Never estimate either.
 - Do not repeat Google rating figures; link the clinic page, which shows them with their source.
 
+## Regulatory, Licensing & Verification Guides
+
+Each guide is served as HTML at its canonical URL and as Markdown at the matching `.md` twin:
+
+- HHS final peptide compounding policy (Dec. 2026): https://getpept.io/guides/hhs-peptide-compounding-policy/
+- FDA peptide warning letters and recalls: https://getpept.io/guides/fda-peptide-warning-letters-and-recalls/
+- 503A vs. 503B peptide pharmacies: https://getpept.io/guides/503a-vs-503b-peptide-pharmacies/
+- Compounded semaglutide and tirzepatide rules (Dec. 2026): https://getpept.io/guides/compounded-semaglutide-tirzepatide-2026-rules/
+- Who can prescribe peptides by state: https://getpept.io/guides/who-can-prescribe-peptides-by-state/
+- How to check a clinician license: https://getpept.io/guides/check-a-clinician-license/
+- Insurance, HSA/FSA and cash-pay norms: https://getpept.io/guides/peptide-therapy-insurance-hsa-and-sports/
+- Peptides and drug tests (WADA, USADA, NCAA): https://getpept.io/guides/peptides-and-drug-tests-wada-usada-ncaa/
+- How to read a peptide COA: https://getpept.io/guides/how-to-read-a-peptide-coa/
+- TB-500 and KPV FDA status: https://getpept.io/guides/tb-500-and-kpv-fda-status/
+- Research-use-only vs. prescribed peptides: https://getpept.io/guides/research-use-vs-prescribed/
+
 ## Without MCP
 
 ```sh

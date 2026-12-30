@@ -22,7 +22,7 @@
   "n_unchecked_states": 17,
   "n_fda_503b": 101,
   "n_fda_warning_letters": 343,
-  "n_regulatory_tracked": 12
+  "n_regulatory_tracked": 13
  },
  "hhs6": {
   "clinics": 449,
@@ -68,6 +68,18 @@
    "citation": null,
    "title": "July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee - 07/23/2026",
    "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026",
+   "clinic_impact_clinics": 0
+  },
+  {
+   "id": "fda-503a-diff-2026-12-30-640d6b01",
+   "document_number": null,
+   "agency": "Food and Drug Administration",
+   "status": "updated",
+   "event_date": "2026-12-30",
+   "publication_date": "2026-12-30",
+   "citation": null,
+   "title": "FDA updated its 503A Bulk Drug Substances compounding page",
+   "url": "https://www.fda.gov/drugs/human-drug-compounding/bulk-drug-substances-used-compounding-under-section-503a-fdc-act",
    "clinic_impact_clinics": 0
   },
   {
@@ -141,18 +153,6 @@
    "title": "HHS Enforcement Discretion Policy Regarding 503A Compounding by Pharmacies Using Certain Peptide Bulk Drug Substances; Availability",
    "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26219/hhs-enforcement-discretion-policy-regarding-503a-compounding-by-pharmacies-using-certain-peptide",
    "clinic_impact_clinics": 449
-  },
-  {
-   "id": "fr-2026-25929",
-   "document_number": "2026-25929",
-   "agency": "Food and Drug Administration",
-   "status": "published",
-   "event_date": "2026-12-21",
-   "publication_date": "2026-12-21",
-   "citation": null,
-   "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Registration of Human Drug Compounding Outsourcing Facilities Under Section 503B",
-   "url": "https://federalregister.gov/documents/2026/12/21/2026-25929/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-   "clinic_impact_clinics": 0
   }
  ]
 }

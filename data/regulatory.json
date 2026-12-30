@@ -1,9 +1,9 @@
 {
  "schema_version": "1.0.0",
- "updated_at": "2026-12-30T12:00:40Z",
- "last_poll_at": "2026-12-30T12:00:40Z",
+ "updated_at": "2026-12-30T16:34:33Z",
+ "last_poll_at": "2026-12-30T16:34:33Z",
  "source": "https://getpept.io/data/regulatory.json",
- "count": 12,
+ "count": 13,
  "items": [
   {
    "id": "fda-rss-drugs-48c0a251e6ec",
@@ -31,6 +31,33 @@
     "by_peptide": []
    },
    "detected_at": "2026-12-30T12:00:40Z"
+  },
+  {
+   "id": "fda-503a-diff-2026-12-30-640d6b01",
+   "document_number": null,
+   "source_feed": "fda-503a",
+   "agency": "Food and Drug Administration",
+   "type": "Page Update",
+   "status": "updated",
+   "title": "FDA updated its 503A Bulk Drug Substances compounding page",
+   "summary": "Automated snapshot diff detected content changes on FDA’s 503A Bulk Drug Substances page (content current as of: 05/14/2026 Regulated Product). Review the primary FDA page for substance list changes.",
+   "event_date": "2026-12-30",
+   "filed_at": null,
+   "publication_date": "2026-12-30",
+   "url": "https://www.fda.gov/drugs/human-drug-compounding/bulk-drug-substances-used-compounding-under-section-503a-fdc-act",
+   "pdf_url": null,
+   "matched_peptides": [],
+   "matched_pharmacies": [],
+   "match_reason": "compounding_or_peptide_policy",
+   "clinic_impact": {
+    "clinics_total": 721,
+    "clinics_listing_any_peptide": 0,
+    "clinics_naming_pharmacy": 0,
+    "clinics_md_do": 0,
+    "clinics_naming_matched_pharmacy": 0,
+    "by_peptide": []
+   },
+   "detected_at": "2026-12-30T16:34:33Z"
   },
   {
    "id": "fda-rss-drugs-6faa3eb875f1",
