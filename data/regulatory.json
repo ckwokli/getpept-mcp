@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0.0",
- "updated_at": "2026-12-30T16:34:33Z",
+ "updated_at": "2026-12-30T19:03:48Z",
  "last_poll_at": "2026-12-30T16:34:33Z",
  "source": "https://getpept.io/data/regulatory.json",
  "count": 13,
@@ -204,16 +204,63 @@
    "publication_date": "2026-12-28",
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26316/pharmacy-compounding-advisory-committee-notice-of-meeting-establishment-of-a-public-docket-request",
    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26316.pdf",
-   "matched_peptides": [],
+   "citation": "91 FR 86210",
+   "docket_id": "FDA-2026-N-15119",
+   "comments_close_on": "2027-02-10",
+   "meeting_dates": "2027-02-17 to 2027-02-18",
+   "guide_url": "https://getpept.io/guides/fda-pcac-february-2027-peptide-review/",
+   "matched_peptides": [
+    "GHK-Cu",
+    "Dihexa",
+    "Melanotan II",
+    "PEG-MGF",
+    "Ropocamptide"
+   ],
    "matched_pharmacies": [],
-   "match_reason": "compounding_or_peptide_policy",
+   "match_reason": "peptide_or_pharmacy_match",
    "clinic_impact": {
     "clinics_total": 721,
-    "clinics_listing_any_peptide": 0,
-    "clinics_naming_pharmacy": 0,
-    "clinics_md_do": 0,
+    "clinics_listing_any_peptide": 308,
+    "clinics_naming_pharmacy": 3,
+    "clinics_md_do": 156,
     "clinics_naming_matched_pharmacy": 0,
-    "by_peptide": []
+    "by_peptide": [
+     {
+      "name": "GHK-Cu",
+      "slug": "ghk-cu",
+      "clinics": 307,
+      "naming_pharmacy": 3,
+      "md_do": 156
+     },
+     {
+      "name": "Dihexa",
+      "slug": "dihexa",
+      "clinics": 7,
+      "naming_pharmacy": 0,
+      "md_do": 3
+     },
+     {
+      "name": "Melanotan II",
+      "slug": "melanotan-ii",
+      "clinics": 5,
+      "naming_pharmacy": 0,
+      "md_do": 1
+     },
+     {
+      "name": "PEG-MGF",
+      "slug": "peg-mgf",
+      "clinics": 0,
+      "naming_pharmacy": 0,
+      "md_do": 0
+     },
+     {
+      "name": "Ropocamptide",
+      "slug": "ropocamptide",
+      "clinics": 0,
+      "naming_pharmacy": 0,
+      "md_do": 0
+     }
+    ]
    },
    "detected_at": "2026-12-23T13:48:26Z"
   },
