@@ -226,7 +226,7 @@ Source-checked empirical dataset of **{n} brick-and-mortar U.S. peptide therapy 
 - **BPC-157 Safety & FDA Status Guide:** [https://getpept.io/guides/bpc-157-safety-and-fda-status/](https://getpept.io/guides/bpc-157-safety-and-fda-status/)
 - **HHS Final Peptide Compounding Policy (published Dec 23, 2026):** [https://getpept.io/guides/hhs-peptide-compounding-policy/](https://getpept.io/guides/hhs-peptide-compounding-policy/)
 - **FDA-Approved vs. Compounded Peptides (2026):** [https://getpept.io/guides/fda-approved-vs-compounded-peptides/](https://getpept.io/guides/fda-approved-vs-compounded-peptides/)
-- **Patient Safety, Pricing & Regulatory Guides:** [Peptide Clinic Red Flags](https://getpept.io/guides/peptide-clinic-red-flags/) · [Local Clinic vs. Telehealth](https://getpept.io/guides/local-clinic-vs-telehealth-peptides/) · [503A vs. 503B & Recalls](https://getpept.io/guides/503a-vs-503b-peptide-pharmacies/) · [Who Can Prescribe by State](https://getpept.io/guides/who-can-prescribe-peptides-by-state/) · [Insurance, HSA/FSA & WADA Rules](https://getpept.io/guides/peptide-therapy-insurance-hsa-and-sports/) · [Compounded GLP-1 Rules (Dec 2026)](https://getpept.io/guides/compounded-semaglutide-tirzepatide-2026-rules/)
+- **Patient Safety, Pricing & Regulatory Guides:** [Peptide Clinic Red Flags](https://getpept.io/guides/peptide-clinic-red-flags/) · [Local Clinic vs. Telehealth](https://getpept.io/guides/local-clinic-vs-telehealth-peptides/) · [503A vs. 503B & Recalls](https://getpept.io/guides/503a-vs-503b-peptide-pharmacies/) · [FDA Warning Letters & Recalls](https://getpept.io/guides/fda-peptide-warning-letters-and-recalls/) · [Who Can Prescribe by State](https://getpept.io/guides/who-can-prescribe-peptides-by-state/) · [Insurance, HSA/FSA & WADA Rules](https://getpept.io/guides/peptide-therapy-insurance-hsa-and-sports/) · [Compounded GLP-1 Rules (Dec 2026)](https://getpept.io/guides/compounded-semaglutide-tirzepatide-2026-rules/) · [How to Read a Peptide COA](https://getpept.io/guides/how-to-read-a-peptide-coa/) · [WADA, USADA & NCAA Drug Tests](https://getpept.io/guides/peptides-and-drug-tests-wada-usada-ncaa/) · [TB-500 & KPV FDA Status](https://getpept.io/guides/tb-500-and-kpv-fda-status/)
 - **Compounding Pharmacies Named by Clinics:** [https://getpept.io/pharmacies/](https://getpept.io/pharmacies/)
 - **Public MCP Server (Streamable HTTP, no auth):** `https://getpept.io/api/mcp/` ([Developer Docs](https://getpept.io/for-agents/))
 - **Live REST Search API (no auth, CORS `*`):** `https://getpept.io/api/search/?city=chicago&peptide=bpc-157` ([OpenAPI 3.1](https://getpept.io/openapi.json))
@@ -244,10 +244,11 @@ Source-checked empirical dataset of **{n} brick-and-mortar U.S. peptide therapy 
 - `clinics.json`: Full clinic dossiers with source URLs and check dates for every fact.
 - `peptides.json`: Canonical peptides and GLP-1s named across listed clinics, grouped by city.
 - `regulatory.json`: Dated Federal Register Public Inspection, HHS, FDA RSS, openFDA recall, and 503A page diff records cross-joined against listed clinics.
+- `press-stats.json`: Deterministic PII-free summary metrics and counts formatted for citations and press checks.
 - `telehealth.json`: Separate 25-provider national telehealth pricing index (sermorelin, semaglutide, tirzepatide) with zero affiliate links.
 - `schema.json` & `openapi.json`: JSON Schema (draft 2020-12) and OpenAPI 3.1 specification.
 - `REPORT-2026.md`: Full 2026 U.S. Peptide Clinic Pricing & Oversight Report.
-- Canonical guide summary stubs linking directly to live guides on getpept.io (red flags, local vs. telehealth, 503A vs. 503B & recalls, state prescribing scope, insurance/HSA/WADA rules, Dec. 2026 compounded GLP-1 rules, HHS six-peptide policy, BPC-157 FDA status, license verification, RUO vs. prescribed, clinic checker, compounding pharmacies, and telehealth index).
+- Canonical guide summary stubs linking directly to live guides on getpept.io (red flags, local vs. telehealth, 503A vs. 503B & recalls, FDA warning letters & recalls, state prescribing scope, insurance/HSA/WADA rules, Dec. 2026 compounded GLP-1 rules, HHS six-peptide policy, BPC-157 FDA status, TB-500/KPV FDA status, COA reading, WADA/USADA/NCAA drug tests, license verification, RUO vs. prescribed, clinic checker, compounding pharmacies, and telehealth index).
 
 ## Editorial & Citation Policy
 
@@ -266,6 +267,7 @@ def stage_bundle(bundle_dir, stats):
         ('data/aggregates.json', 'aggregates.json'),
         ('data/peptides.json', 'peptides.json'),
         ('data/regulatory.json', 'regulatory.json'),
+        ('data/press-stats.json', 'press-stats.json'),
         ('data/telehealth.json', 'telehealth.json'),
         ('data/schema.json', 'schema.json'),
         ('openapi.json', 'openapi.json'),
@@ -283,6 +285,10 @@ def stage_bundle(bundle_dir, stats):
         ('guides/peptide-therapy-insurance-hsa-and-sports.md', 'peptide-therapy-insurance-hsa-and-sports.md'),
         ('guides/compounded-semaglutide-tirzepatide-2026-rules.md', 'compounded-semaglutide-tirzepatide-2026-rules.md'),
         ('guides/fda-approved-vs-compounded-peptides.md', 'fda-approved-vs-compounded-peptides.md'),
+        ('guides/fda-peptide-warning-letters-and-recalls.md', 'fda-peptide-warning-letters-and-recalls.md'),
+        ('guides/how-to-read-a-peptide-coa.md', 'how-to-read-a-peptide-coa.md'),
+        ('guides/peptides-and-drug-tests-wada-usada-ncaa.md', 'peptides-and-drug-tests-wada-usada-ncaa.md'),
+        ('guides/tb-500-and-kpv-fda-status.md', 'tb-500-and-kpv-fda-status.md'),
         ('guides/telehealth-peptide-index.md', 'telehealth-peptide-index.md'),
         ('CITATION.cff', 'CITATION.cff'),
         ('guides/compounding-pharmacies.md', 'compounding-pharmacies.md'),
