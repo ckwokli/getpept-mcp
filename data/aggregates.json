@@ -17,8 +17,8 @@
   "tier_c_other_doc": 28,
   "tier_d_none_named": 82,
   "clinician_entries": 1454,
-  "confirmed_active_licenses": 411,
-  "clinics_with_confirmed_license": 254,
+  "confirmed_active_licenses": 430,
+  "clinics_with_confirmed_license": 263,
   "states_with_confirmed_matches_count": 17,
   "states_with_confirmed_matches": [
    "AL",
@@ -42,7 +42,7 @@
   "jurisdictions_without_confirmed_matches_count": 17,
   "clinician_entries_in_states_with_confirmed_matches": 946,
   "clinician_entries_in_jurisdictions_without_confirmed_matches": 508,
-  "confirmed_license_rate_in_matched_states_pct": 43.4,
+  "confirmed_license_rate_in_matched_states_pct": 45.5,
   "checked_license_state_count": 17,
   "checked_license_states": [
    "AL",
@@ -66,9 +66,9 @@
   "unchecked_license_state_count": 17,
   "clinician_entries_in_checked_states": 946,
   "clinician_entries_in_unchecked_states": 508,
-  "confirmed_license_rate_checked_states_pct": 43.4,
+  "confirmed_license_rate_checked_states_pct": 45.5,
   "clinics_naming_pharmacy": 18,
-  "clinics_any_price": 505,
+  "clinics_any_price": 504,
   "clinics_peptide_price_any_unit": 160,
   "clinics_monthly_peptide_price": 91,
   "monthly_peptide_price_rows": 280,
@@ -207,8 +207,8 @@
    "monthly_peptide_max_usd": 800.0,
    "monthly_peptide_clinic_min_median_usd": 250,
    "clinician_entries": 162,
-   "confirmed_licenses": 105,
-   "clinics_with_confirmed_license": 61,
+   "confirmed_licenses": 115,
+   "clinics_with_confirmed_license": 65,
    "named_pharmacy_clinics": 3
   },
   {
@@ -222,8 +222,8 @@
    "monthly_peptide_max_usd": 1200.0,
    "monthly_peptide_clinic_min_median_usd": 199,
    "clinician_entries": 167,
-   "confirmed_licenses": 91,
-   "clinics_with_confirmed_license": 53,
+   "confirmed_licenses": 97,
+   "clinics_with_confirmed_license": 55,
    "named_pharmacy_clinics": 4
   },
   {
@@ -231,14 +231,14 @@
    "state_name": "California",
    "clinic_count": 83,
    "tier_a_count": 47,
-   "priced_count": 60,
+   "priced_count": 59,
    "monthly_peptide_clinics": 10,
    "monthly_peptide_min_usd": 100.0,
    "monthly_peptide_max_usd": 1200.0,
    "monthly_peptide_clinic_min_median_usd": 250,
    "clinician_entries": 167,
-   "confirmed_licenses": 62,
-   "clinics_with_confirmed_license": 46,
+   "confirmed_licenses": 63,
+   "clinics_with_confirmed_license": 47,
    "named_pharmacy_clinics": 1
   },
   {
@@ -267,8 +267,8 @@
    "monthly_peptide_max_usd": 675,
    "monthly_peptide_clinic_min_median_usd": 200,
    "clinician_entries": 77,
-   "confirmed_licenses": 46,
-   "clinics_with_confirmed_license": 27,
+   "confirmed_licenses": 47,
+   "clinics_with_confirmed_license": 28,
    "named_pharmacy_clinics": 0
   },
   {
@@ -387,8 +387,8 @@
    "monthly_peptide_max_usd": 500.0,
    "monthly_peptide_clinic_min_median_usd": 350,
    "clinician_entries": 47,
-   "confirmed_licenses": 15,
-   "clinics_with_confirmed_license": 11,
+   "confirmed_licenses": 16,
+   "clinics_with_confirmed_license": 12,
    "named_pharmacy_clinics": 3
   },
   {
@@ -720,8 +720,8 @@
    "monthly_peptide_max_usd": 675,
    "monthly_peptide_clinic_min_median_usd": 200,
    "clinician_entries": 77,
-   "confirmed_licenses": 46,
-   "clinics_with_confirmed_license": 27,
+   "confirmed_licenses": 47,
+   "clinics_with_confirmed_license": 28,
    "named_pharmacy_clinics": 0
   },
   {
@@ -768,8 +768,8 @@
    "monthly_peptide_max_usd": 335.0,
    "monthly_peptide_clinic_min_median_usd": 155,
    "clinician_entries": 56,
-   "confirmed_licenses": 28,
-   "clinics_with_confirmed_license": 18,
+   "confirmed_licenses": 33,
+   "clinics_with_confirmed_license": 20,
    "named_pharmacy_clinics": 0
   },
   {
@@ -800,8 +800,8 @@
    "monthly_peptide_max_usd": 800.0,
    "monthly_peptide_clinic_min_median_usd": 200,
    "clinician_entries": 51,
-   "confirmed_licenses": 32,
-   "clinics_with_confirmed_license": 20,
+   "confirmed_licenses": 36,
+   "clinics_with_confirmed_license": 21,
    "named_pharmacy_clinics": 2
   },
   {
@@ -816,8 +816,8 @@
    "monthly_peptide_max_usd": 700.0,
    "monthly_peptide_clinic_min_median_usd": 275,
    "clinician_entries": 36,
-   "confirmed_licenses": 22,
-   "clinics_with_confirmed_license": 15,
+   "confirmed_licenses": 24,
+   "clinics_with_confirmed_license": 16,
    "named_pharmacy_clinics": 0
   },
   {
@@ -864,8 +864,8 @@
    "monthly_peptide_max_usd": 275.0,
    "monthly_peptide_clinic_min_median_usd": 207,
    "clinician_entries": 39,
-   "confirmed_licenses": 28,
-   "clinics_with_confirmed_license": 15,
+   "confirmed_licenses": 31,
+   "clinics_with_confirmed_license": 16,
    "named_pharmacy_clinics": 1
   },
   {
@@ -896,7 +896,7 @@
    "monthly_peptide_max_usd": 199,
    "monthly_peptide_clinic_min_median_usd": 199,
    "clinician_entries": 52,
-   "confirmed_licenses": 31,
+   "confirmed_licenses": 32,
    "clinics_with_confirmed_license": 13,
    "named_pharmacy_clinics": 1
   },
@@ -1120,8 +1120,8 @@
    "monthly_peptide_max_usd": 249.0,
    "monthly_peptide_clinic_min_median_usd": 249,
    "clinician_entries": 24,
-   "confirmed_licenses": 14,
-   "clinics_with_confirmed_license": 6,
+   "confirmed_licenses": 15,
+   "clinics_with_confirmed_license": 7,
    "named_pharmacy_clinics": 0
   },
   {
@@ -1194,7 +1194,7 @@
    "state": "CA",
    "clinic_count": 9,
    "tier_a_count": 4,
-   "priced_count": 9,
+   "priced_count": 8,
    "monthly_peptide_clinics": 0,
    "monthly_peptide_min_usd": null,
    "monthly_peptide_max_usd": null,
@@ -1216,8 +1216,8 @@
    "monthly_peptide_max_usd": 500.0,
    "monthly_peptide_clinic_min_median_usd": 350,
    "clinician_entries": 20,
-   "confirmed_licenses": 2,
-   "clinics_with_confirmed_license": 2,
+   "confirmed_licenses": 3,
+   "clinics_with_confirmed_license": 3,
    "named_pharmacy_clinics": 1
   },
   {
@@ -1440,8 +1440,8 @@
    "monthly_peptide_max_usd": 250.0,
    "monthly_peptide_clinic_min_median_usd": 250,
    "clinician_entries": 6,
-   "confirmed_licenses": 2,
-   "clinics_with_confirmed_license": 1,
+   "confirmed_licenses": 3,
+   "clinics_with_confirmed_license": 2,
    "named_pharmacy_clinics": 0
   },
   {
