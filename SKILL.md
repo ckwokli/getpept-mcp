@@ -45,6 +45,14 @@ Everything is public and read-only: no key, no sign-in.
 
 Each guide is served as HTML at its canonical URL and as Markdown at the matching `.md` twin:
 
+- How to choose a peptide clinic (10 vetting checks): https://getpept.io/guides/how-to-choose-a-peptide-clinic/
+- Questions to ask a peptide clinic before booking: https://getpept.io/guides/questions-to-ask/
+- How to read clinic reviews: https://getpept.io/guides/how-to-read-clinic-reviews/
+- Peptide therapy clinic costs (2026 monthly, consult & lab budgets): https://getpept.io/guides/peptide-clinic-costs/
+- Local peptide clinic vs. online telehealth (2026): https://getpept.io/guides/local-clinic-vs-telehealth-peptides/
+- Peptide clinic red flags (pharmacy silence, unlabeled vials, COAs): https://getpept.io/guides/peptide-clinic-red-flags/
+- BPC-157 safety and FDA status (Dec. 2026 HHS policy & WADA): https://getpept.io/guides/bpc-157-safety-and-fda-status/
+- FDA-approved vs. compounded peptides (2026): https://getpept.io/guides/fda-approved-vs-compounded-peptides/
 - HHS final peptide compounding policy (Dec. 2026): https://getpept.io/guides/hhs-peptide-compounding-policy/
 - FDA peptide warning letters and recalls: https://getpept.io/guides/fda-peptide-warning-letters-and-recalls/
 - 503A vs. 503B peptide pharmacies: https://getpept.io/guides/503a-vs-503b-peptide-pharmacies/

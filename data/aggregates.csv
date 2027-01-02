@@ -1,7 +1,7 @@
 scope,code,label,state,clinic_count,tier_a_md_do,priced_any_count,monthly_peptide_clinics,monthly_peptide_clinic_min_median_usd,clinician_entries,confirmed_active_licenses,clinics_with_confirmed_license,clinics_naming_pharmacy
-national,US,33 states and D.C.,,721,355,504,91,200,1454,430,263,18
-state,FL,Florida,FL,93,50,64,12,250,162,115,65,3
-state,TX,Texas,TX,90,55,69,11,199,167,97,55,4
+national,US,33 states and D.C.,,721,355,504,91,200,1454,461,275,18
+state,FL,Florida,FL,93,50,64,12,250,162,129,71,3
+state,TX,Texas,TX,90,55,69,11,199,167,114,61,4
 state,CA,California,CA,83,47,59,10,250,167,63,47,1
 state,AZ,Arizona,AZ,46,10,32,4,225,74,0,0,1
 state,IL,Illinois,IL,38,19,26,10,200,77,47,28,0
@@ -37,19 +37,19 @@ state,SC,South Carolina,SC,2,1,2,2,250,4,0,0,0
 city,chicago,"Chicago, IL",IL,38,19,26,10,200,77,47,28,0
 city,new-york,"New York, NY",NY,38,25,20,3,250,70,19,15,0
 city,phoenix,"Phoenix, AZ",AZ,33,7,21,0,,59,0,0,1
-city,dallas,"Dallas, TX",TX,27,21,20,4,155,56,33,20,0
+city,dallas,"Dallas, TX",TX,27,21,20,4,155,56,38,21,0
 city,nashville,"Nashville, TN",TN,27,13,14,0,,72,0,0,0
-city,tampa,"Tampa, FL",FL,27,14,18,5,200,51,36,21,2
-city,miami,"Miami, FL",FL,26,14,18,4,275,36,24,16,0
+city,tampa,"Tampa, FL",FL,27,14,18,5,200,51,39,22,2
+city,miami,"Miami, FL",FL,26,14,18,4,275,36,26,17,0
 city,atlanta,"Atlanta, GA",GA,24,16,16,3,199,52,0,0,1
 city,los-angeles,"Los Angeles, CA",CA,24,17,15,4,250,45,18,14,1
-city,orlando,"Orlando, FL",FL,22,11,15,2,207,39,31,16,1
-city,san-antonio,"San Antonio, TX",TX,22,10,17,4,260,28,18,10,1
-city,austin,"Austin, TX",TX,21,11,13,1,199,52,32,13,1
+city,orlando,"Orlando, FL",FL,22,11,15,2,207,39,36,18,1
+city,san-antonio,"San Antonio, TX",TX,22,10,17,4,260,28,21,11,1
+city,austin,"Austin, TX",TX,21,11,13,1,199,52,38,15,1
 city,charlotte,"Charlotte, NC",NC,21,5,19,6,250,32,0,0,0
 city,denver,"Denver, CO",CO,21,10,16,3,174,50,27,14,0
 city,philadelphia,"Philadelphia, PA",PA,21,11,13,2,187,28,0,0,1
-city,houston,"Houston, TX",TX,20,13,19,2,224,31,14,12,2
+city,houston,"Houston, TX",TX,20,13,19,2,224,31,17,14,2
 city,washington,"Washington, DC",DC,20,9,16,3,249,47,2,2,1
 city,detroit,"Detroit, MI",MI,17,10,11,2,154,32,7,6,0
 city,riverside,"Riverside, CA",CA,17,7,12,1,199,24,12,9,0
@@ -59,7 +59,7 @@ city,baltimore,"Baltimore, MD",MD,13,3,11,3,100,41,10,5,2
 city,san-francisco,"San Francisco, CA",CA,13,8,11,4,316,28,12,9,0
 city,scottsdale,"Scottsdale, AZ",AZ,13,3,11,4,225,15,0,0,0
 city,boston,"Boston, MA",MA,12,5,11,2,238,25,2,1,0
-city,palm-beach,"Palm Beach, FL",FL,12,7,8,1,249,24,15,7,0
+city,palm-beach,"Palm Beach, FL",FL,12,7,8,1,249,24,17,9,0
 city,kansas-city,"Kansas City, MO",MO,11,4,6,0,,30,2,2,0
 city,seattle,"Seattle, WA",WA,10,1,6,0,,13,4,3,1
 city,columbus,"Columbus, OH",OH,9,8,6,1,200,25,9,7,1
@@ -73,7 +73,7 @@ city,raleigh,"Raleigh, NC",NC,7,5,5,1,250,22,0,0,0
 city,salt-lake-city,"Salt Lake City, UT",UT,7,1,5,0,,9,0,0,0
 city,san-jose,"San Jose, CA",CA,7,5,5,0,,25,5,3,0
 city,virginia-beach,"Virginia Beach, VA",VA,7,2,3,1,360,8,0,0,0
-city,jacksonville,"Jacksonville, FL",FL,6,4,5,0,,12,9,5,0
+city,jacksonville,"Jacksonville, FL",FL,6,4,5,0,,12,11,5,0
 city,pittsburgh,"Pittsburgh, PA",PA,6,4,4,0,,13,0,0,0
 city,boulder,"Boulder, CO",CO,5,2,5,2,270,7,0,0,0
 city,cleveland,"Cleveland, OH",OH,5,3,3,0,,7,4,2,1
